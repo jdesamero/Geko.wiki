@@ -48,6 +48,114 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
+## Layout Templates
+
+```php
+<?php
+
+//
+class Gloc_Layout_Main extends Gloc_Layout
+{
+	
+	//
+	public function echoMain() {
+		
+		// register templates
+		$this
+			->addTemplate( 'page_template:homepage.php', 'custom', 'public' )
+			->addTemplate( 'page_template:nosidebar.php', 'no_sidebar', 'public' )
+			->addTemplate( 'page_template:page_login_update_profile.php', 'no_sidebar', 'protected' )
+			->addTemplate( 'page_template:page_login.php', 'no_sidebar', 'unprotected' )
+			->addTemplate( 'page_template:page_login_register.php', 'no_sidebar', 'unprotected' )
+		;
+				
+		?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+		<html xmlns="http://www.w3.org/1999/xhtml" <?php language_attributes() ?>>
+		
+		<head profile="http://gmpg.org/xfn/11">
+		
+		</head>
+		
+		<body ... >
+			
+			...
+			
+			<?php if ( $this->isTemplateList( 'custom' ) ): ?>
+				
+				<!-- custom page layout -->
+				<?php $this->_echoContent( 'custom' ); ?>
+				
+			<?php elseif ( $this->isTemplateList( 'no_sidebar' ) ): ?>
+				
+				<!-- no sidebar page layout -->
+				<div id="container">
+					<?php $this->_echoContent( 'no_sidebar' ); ?>
+					<div class="clear"></div>
+				</div>
+
+			<?php else: ?>
+				
+				<!-- default page layout -->
+				<div id="container">
+					<div id="leftnavbox"><?php $this->doSidebar(); $this->doGetSidebar(); ?></div>
+					<div id="content">
+						
+						<div class="breadcrumbs"><?php $this->doNavBreadcrumb( 'main' ); ?></div>
+						
+						<?php $this->_echoContent( 'default' ); ?>
+						
+						<div class="breadcrumbs"><?php $this->doNavBreadcrumb( 'main' ); ?></div>
+					
+					</div>
+					<div class="clear"></div>
+				</div>
+				
+			<?php endif; ?>
+			
+			...
+			
+		</body>
+		
+		</html>
+		<?php
+	}
+	
+	//
+	public function _echoContent( $sPageLayout ) {
+		// route content display
+		if ( $this->isTemplateList( $sPageLayout, 'protected' ) ):
+			if ( $this->isLoggedIn() ):
+				// show protected page, since user is logged-in
+				$this->doContent();
+			else:
+				// do not show protected page, user is NOT logged-in
+				?>
+				<div>
+					<!-- show error message -->
+				</div>
+				<?php
+			endif;
+		elseif ( $this->isTemplateList( $sPageLayout, 'unprotected' ) ):
+			if ( $this->isLoggedIn() ):
+				// do not show unprotected page, user is ALREADY logged-in
+				?>
+				<div>
+					<!-- show error message -->
+				</div>
+				<?php
+			else:
+				// show unprotected page, since user is NOT logged-in
+				$this->doContent();
+			endif;
+		else:
+			// page is public, so show
+			$this->doContent();
+		endif;
+	}
+	
+}
+```
+
 ## With Ajax Output
 
 The main layout class can be configured to generate Ajax output.
