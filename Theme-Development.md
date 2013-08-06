@@ -1,4 +1,4 @@
-Foo
+Geek Oracle enhances Wordpress theme development by implementing a class-based layout rendering strategy that allows complex code to be structured in a more easy to maintain manner.
 
 ## Directory Structure
 
