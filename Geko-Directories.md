@@ -56,21 +56,23 @@ The `conf/register.xml` contains mappings to Javascript and CSS files, to be use
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <data version-flags="jquery-ui" default-jquery-ui-version="1.9.2">
 	
-	
 	<!-- JavaScript -->
 	<scripts>
-		
-		<!-- non-jquery libraries -->
-		
-		<file id="geko-backbone" src="/js/backbone-min.js" dependencies="geko-underscore jquery" />
+		...
+		<file id="geko-jquery-anythingslider" src="/js/jquery.anythingslider.js" dependencies="jquery geko-jquery-easing" />
+		<file id="geko-jquery-bgiframe" src="/js/jquery.bgiframe.js" dependencies="jquery" />
+		<file id="geko-jquery-cookie" src="/js/jquery.cookie.js" dependencies="jquery" />
+		...
 	</scripts>
-	
 	
 	<!-- CSS -->
 	<styles>
-		
+		...
 		<file id="geko-jquery-jcarousel" src="/styles/jquery.jcarousel.css" />
-		
+		<file id="geko-jquery-jscrollpane" src="/styles/jquery.jscrollpane.css" />
+		<file id="geko-jquery-mobilymap" src="/styles/mobilymap/style.css" />
+		...
 	</styles>
 
+</data>
 ```
