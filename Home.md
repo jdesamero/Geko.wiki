@@ -1,5 +1,37 @@
 Welcome to the Geko wiki!
 
+Theme directory structure
+
+```
+wp-content/
+	themes/
+		<theme name>/
+			...
+			includes/
+				...
+				functions.inc.php
+				library/
+					Gloc/
+			layout_main.php
+			layout_widgets.php
+			...
+```
+
+Initialization `includes/functions.inc.php`
+
+```php
+<?php
+
+...
+
+function geko_render_template() {
+	include( TEMPLATEPATH . '/render.php' );
+}
+
+...
+
+```
+
 Content renderer `render.php`
 
 ```php
@@ -164,5 +196,7 @@ class Gloc_Layout_Template extends Gloc_Layout
 	}
 
 }
+
+geko_render_template();
 
 ```
