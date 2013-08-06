@@ -49,4 +49,28 @@ The loader does the following:
 
 ## `conf/register.xml`
 
-Content to come...
+The `conf/register.xml` contains mappings to Javascript and CSS files, to be used with 
+`wp_enqueue_script()` and `wp_enqueue_style()`.
+
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<data version-flags="jquery-ui" default-jquery-ui-version="1.9.2">
+	
+	
+	<!-- JavaScript -->
+	<scripts>
+		
+		<!-- non-jquery libraries -->
+		
+		<file id="geko-backbone" src="/js/backbone-min.js" dependencies="geko-underscore jquery" />
+	</scripts>
+	
+	
+	<!-- CSS -->
+	<styles>
+		
+		<file id="geko-jquery-jcarousel" src="/styles/jquery.jcarousel.css" />
+		
+	</styles>
+
+```
