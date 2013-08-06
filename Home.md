@@ -1,4 +1,8 @@
 Welcome to the Geko wiki!
+=========================
+
+Directory Structure
+-------------------
 
 Theme directory structure
 
@@ -27,6 +31,10 @@ Theme directory structure
 				style.css
 				...
 
+
+Initialization
+--------------
+
 Initialization `includes/functions.inc.php`
 
 ```php
@@ -41,6 +49,9 @@ function geko_render_template() {
 ...
 
 ```
+
+Render
+------
 
 Content renderer `render.php`
 
@@ -63,6 +74,9 @@ Wp_Layout_Template::getInstance()->init();
 Wp_Layout_Renderer::getInstance()->render();
 
 ```
+
+Main Layout
+-----------
 
 Main layout class `layout_main.php`.
 
@@ -113,6 +127,9 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
+Widgets
+-------
+
 The widgets class `layout_widgets.php`.
 
 ```php
@@ -141,6 +158,9 @@ class Gloc_Layout_Widgets extends Gloc_Layout
 
 }
 ```
+
+Page Templates
+--------------
 
 A template class.
 
