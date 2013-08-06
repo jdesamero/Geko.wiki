@@ -11,12 +11,12 @@ class Gloc_Layout_Main extends Gloc_Layout
 
 	//
 	public function init( $bUnshift = FALSE ) {
-		
+		...
 	}
 	
 	//
 	public function echoEnqueue() {
-		
+		...
 	}
 
 	//
@@ -39,7 +39,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 		</head>
 		
 		<body class="<?php echo $this->applyBodyClass( $sBodyClass ); ?>">
-		
+			...
 		</body>
 		
 		</html>
