@@ -40,7 +40,7 @@ class Wp_Layout_Template extends Wp_Layout
 			} );
 			
 		</script>
-    	<?php	
+    		<?php	
 	}
 	
 	//
