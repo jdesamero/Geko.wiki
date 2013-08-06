@@ -2,20 +2,25 @@ Welcome to the Geko wiki!
 
 Theme directory structure
 
-```
-wp-content/
-	themes/
-		<theme name>/
-			...
-			includes/
+	wp-content/
+		themes/
+			[theme name]/
 				...
-				functions.inc.php
-				library/
-					Gloc/
-			layout_main.php
-			layout_widgets.php
-			...
-```
+				homepage.php
+				images/
+				includes/
+					...
+					functions.inc.php
+					library/
+						Gloc/
+				layout_main.php
+				layout_widgets.php
+				page.php
+				single.php
+				styles/
+					...
+				style.css
+				...
 
 Initialization `includes/functions.inc.php`
 
