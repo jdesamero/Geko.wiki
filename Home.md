@@ -1,6 +1,28 @@
 Welcome to the Geko wiki!
 
-Main layout class.
+Content renderer `render.php`
+
+```php
+<?php
+
+require_once( TEMPLATEPATH . '/layout_main.php' );
+require_once( TEMPLATEPATH . '/layout_widgets.php' );
+
+// initialize the various layout classes
+// layout classes are an instance of Geko_Layout
+Wp_Layout_Main::getInstance()->init();
+Wp_Layout_Widgets::getInstance()->init();
+
+// loads the current Wordpress page template
+Wp_Layout_Template::getInstance()->init();
+
+// render the final layout
+// the layout renderer class is an instance of Geko_Layout_Renderer
+Wp_Layout_Renderer::getInstance()->render();
+
+```
+
+Main layout class `layout_main.php`.
 
 ```php
 <?php
@@ -45,10 +67,11 @@ class Gloc_Layout_Main extends Gloc_Layout
 		</html>
 		<?php
 	}
-		
+
+}
 ```
 
-The widgets class.
+The widgets class `layout_widgets.php`.
 
 ```php
 <?php
