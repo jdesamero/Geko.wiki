@@ -127,7 +127,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
-More details [here](Wiki layout_main.php).
+More details [here](wiki/layout_main.php).
 
 Widgets
 -------
