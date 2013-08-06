@@ -4,7 +4,7 @@ Welcome to the Geko wiki!
 <?php
 
 //
-class Wp_Layout_Template extends Wp_Layout
+class Gloc_Layout_Template extends Gloc_Layout
 {
 	private $oPost;
 		
