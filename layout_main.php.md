@@ -50,6 +50,9 @@ class Gloc_Layout_Main extends Gloc_Layout
 
 ## Layout Templates
 
+The `addTemplate()` method can be used to group related page templates together. The needed layout 
+variations can then be applied to each group by using the `isTemplateList()` method.
+
 ```php
 <?php
 
