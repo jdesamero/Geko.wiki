@@ -34,6 +34,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 			<?php $this->doWpHead(); ?>
 			...
 			<?php $this->doHeadLate(); ?>
+			...
 		</head>
 		
 		<body class="<?php echo $this->applyBodyClass( $sBodyClass ); ?>">
