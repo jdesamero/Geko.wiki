@@ -86,6 +86,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 			</body>
 			
 			</html>
+			<?php
 		}
 	}
 	
@@ -151,7 +152,8 @@ class Gloc_Layout_Main extends Gloc_Layout
 				
 			} );
 			
-		</script>	
+		</script>
+		<?php
 	}
 	
 	// main content
@@ -185,3 +187,4 @@ class Gloc_Layout_Main extends Gloc_Layout
 	
 }
 ```
+
