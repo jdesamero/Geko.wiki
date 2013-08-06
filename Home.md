@@ -1,6 +1,7 @@
 Welcome to the Geko wiki!
 
 ```php
+<?php
 
 //
 class Wp_Layout_Template extends Wp_Layout
