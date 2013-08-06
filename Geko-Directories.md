@@ -88,7 +88,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 {
 	//
 	public function echoEnqueue() {
-		wp_enqueue_script( 'geko-jquery-jcarousel' );
+		wp_enqueue_script( 'geko-jquery-anythingslider' );
 	}
 	
 	//
