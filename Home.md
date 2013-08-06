@@ -13,6 +13,11 @@ Theme directory structure
 					functions.inc.php
 					library/
 						Gloc/
+							...
+							Layout/
+								Render.php
+							Layout.php
+							...
 				layout_main.php
 				layout_widgets.php
 				page.php
