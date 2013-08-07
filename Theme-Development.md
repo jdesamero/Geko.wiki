@@ -2,8 +2,13 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 ## Index
 
-* [[Main Layout|Theme Development#main layout]]
+* [[Directory Structure|Theme Development#directory-structure]]
+* [[Initialization|Theme Development#initialization]]
+* [[Rendering|Theme Development#rendering]]
+* [[Main Layout|Theme Development#main-layout]]
 	* [[layout_main.php]]
+* [[Widgets|Theme Development#widgets]]
+* [[Page Templates|Theme Development#page-templates]]
 
 ## Directory Structure
 
@@ -52,7 +57,7 @@ function geko_render_template() {
 
 ```
 
-## Render
+## Rendering
 
 Content renderer `render.php`
 
