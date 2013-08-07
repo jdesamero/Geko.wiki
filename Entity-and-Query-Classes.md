@@ -1,4 +1,4 @@
-Entity and query classes can be likened to the model/collection paradigm for MVC frameworks.
+Entity and query classes can be likened to the model/collection paradigm for MVC frameworks. It provides a true object-oriented way of working with Wordpress posts, pages, categories, etc.
 
 ## Working with Wordpress Posts
 
