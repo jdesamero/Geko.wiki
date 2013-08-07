@@ -4,6 +4,7 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 * [[Directory Structure|Theme Development#directory-structure]]
 * [[Initialization|Theme Development#initialization]]
+* [[Layout Classes Explained|Theme Development#layout-classes-explained]]
 * [[Rendering|Theme Development#rendering]]
 * [[Main Layout|Theme Development#main-layout]]
 	* [[layout_main.php]]
@@ -98,6 +99,99 @@ Gloc_Layout_Foo::getInstance()->init();
 Gloc_Layout_Bar::getInstance()->init();
 Gloc_Layout_Baz::getInstance()->init();
 ...
+
+```
+
+## Layout Classes Explained
+
+A layout class is a singleton class, which is an instance of `Geko_Layout`. Layout classes work by 
+implementing methods that begin with `echo`, like `echoOutputSomething`. Calling the corresponding 
+`do` method, which would be `doOutputSomething` invokes the corresponding `echo` methods in the 
+stack of initialized/registered layout classes if it exists.
+
+```php
+<?php
+
+//
+class Gloc_Layout_Main extends Gloc_Layout
+{
+	//
+	public function echoMain() {
+		?>
+		<div class="container">
+			<?php $this->doOutputSomething(); ?>
+		</div>
+		<?php
+	}
+}
+
+//
+class Gloc_Layout_Foo extends Gloc_Layout
+{
+	//
+	public function echoOutputSomething() {
+		?>
+		<p>Foo</p>
+		<?php
+	}
+}
+
+//
+class Gloc_Layout_Bar extends Gloc_Layout
+{
+	//
+	public function echoOutputSomething() {
+		?>
+		<p>Bar</p>
+		<?php
+	}
+}
+
+//
+class Gloc_Layout_Baz extends Gloc_Layout
+{
+	// has no echoOutputSomething(), so nothing happens here
+}
+
+// initialize
+Gloc_Layout_Main::getInstance()->init();
+Gloc_Layout_Foo::getInstance()->init();
+Gloc_Layout_Bar::getInstance()->init();
+Gloc_Layout_Baz::getInstance()->init();
+
+// render
+Gloc_Layout_Renderer::getInstance()->render();
+
+```
+
+The output in the above example would be:
+
+```html
+<div class="container">
+	<p>Foo</p>
+	<p>Bar</p>
+</div>
+```
+
+Note that the layouts are rendered in the order in which they are loaded. Also, 
+`Gloc_Layout_Renderer::getInstance()->render()` will attempt to call `doMain()` on the "stacked" 
+layouts, therefor, `echoMain()` should be called in at least one of the layout classes.
+
+Be careful to not call a `do` method within its corresponding `echo` method as this will cause an 
+infinite loop.
+
+```php
+<?php
+
+//
+class Gloc_Layout_Main extends Gloc_Layout
+{
+	//
+	public function echoMain() {
+		// Will cause an infinite loop!!!
+		$this->doMain();
+	}
+}
 
 ```
 
