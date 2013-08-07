@@ -134,6 +134,13 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
+## Detecting the Current Page Template
+
+_TO DO:_
+
+* _Overview of Wordpress templates (file naming/routing/rewrites/etc...)_
+* _Explain `is()` method_
+
 ## Layout Templates
 
 The `addTemplate()` method can be used to group related page templates together. The needed layout 
