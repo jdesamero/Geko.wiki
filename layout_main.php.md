@@ -80,17 +80,17 @@ class Gloc_Layout_Main extends Gloc_Layout
 			
 			<?php $this->doBodyHeader(); ?>
 							
-			<?php if ( [custom layout] ): ?>
+			<?php if ( [current page template matches this] ): ?>
 				
 				<?php $this->doContent(); ?>
 								
-			<?php elseif ( [no sidebar] ): ?>
+			<?php elseif ( [current page template matches this] ): ?>
 				
 				<div class="no_sidebar">
 					<?php $this->doContent(); ?>				
 				</div>
 								
-			<?php else ( [default layout] ): ?>
+			<?php else ( [current page template matches this] ): ?>
 				
 				<div class="with_sidebar">
 					<div class="left_column">
