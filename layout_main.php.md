@@ -10,7 +10,34 @@ Back to [[Theme Development]]
 
 ## Method Naming Conventions
 
-(Content to come...)
+You can pretty much define any arbitrary `echo` and corresponding `do` methods to suite your particular needs. 
+
+There are, however, a number of Wordpress actions that are invoked when calling certain `do` methods:
+
+```php
+<?php
+
+class Gloc_Layout_Main extends Gloc_Layout
+{	
+
+	//
+	public function echoMain() {
+		...
+		$this->doWpHead();					// calls 'wp_head'
+		$this->doGetHeader();				// calls 'get_header'
+		$this->doWpFooter();				// calls 'wp_footer'
+		$this->doGetFooter();				// calls 'get_footer'
+		...
+	}
+	
+	...
+	
+}
+
+```
+
+The file `layout_main.php` is usually the first in the stack of layout classes, and usually implements an 
+`echoMain()` method, which typically contains the structure of the rendered pages.
 
 ```php
 <?php
@@ -82,6 +109,8 @@ class Gloc_Layout_Main extends Gloc_Layout
 		
 		</html>
 		<?php
+		
+		$this->doWpFooter();
 	}
 	
 	//
