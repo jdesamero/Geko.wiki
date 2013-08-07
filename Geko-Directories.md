@@ -5,8 +5,8 @@ CSS files.
 ## Index
 
 * [[Directory Structure|Geko Directories#directory-structure]]
-* [[loader.inc.php|Geko Directories#loader.inc.php]]
-* [[conf/register.xml|Geko Directories#conf/register.xml]]
+* [[loader.inc.php|Geko Directories#loaderincphp]]
+* [[conf/register.xml|Geko Directories#confregisterxml]]
 
 ## Directory Structure
 
