@@ -1,4 +1,16 @@
-Geek Oracle adds a number of other directories to an existing Wordpress deployment.
+Geek Oracle adds a number of other directories to an existing Wordpress deployment. These directories 
+contain other PHP libraries, particularly Zend Framework, Javascript files (lots of jQuery plugins), and 
+CSS files.
+
+## Index
+
+* [[Directory Structure|Geko Directories#directory-structure]]
+* [[loader.inc.php|Geko Directories#loader.inc.php]]
+* [[conf/register.xml|Geko Directories#conf/register.xml]]
+
+## Directory Structure
+
+A sample Wordpress deployment with Geek Oracle enhancements.
 
 	[wordpress root]/
 		...
