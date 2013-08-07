@@ -15,7 +15,11 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 ## The Problem with Wordpress Template Files
 
-_For background, see [Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
+_For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
+
+A basic Wordpress page template usually has the following structure:
+
+
 
 ## Directory Structure
 
@@ -291,6 +295,8 @@ class Gloc_Layout_Widgets extends Gloc_Layout
 More details [here](layout_widgets.php).
 
 ## Page Templates
+
+_For background, see [Wordpress: Template Hierarchy](http://codex.wordpress.org/Template_Hierarchy)._
 
 A template class. Can be `homepage.php`, `page.php`, `single.php`, etc.
 
