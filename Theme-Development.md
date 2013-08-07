@@ -2,7 +2,8 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 ## Index
 
-* layout_main.php - [Intro](Theme Development#layout_main.php) [Main](layout_main.php)
+* [[Theme Development#Main Layout]]
+** [[layout_main.php]]
 
 ## Directory Structure
 
