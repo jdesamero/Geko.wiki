@@ -76,50 +76,6 @@ A basic Wordpress page template usually has the following structure:
 This type of structure is usually sufficient for simple websites. But it makes it pretty cumbersome in 
 implementing layout variations (eg: wide, 2 column, 3 column, etc...). 
 
-## Rendering
-
-The `render.php` file includes the classes from `layout_main.php`, `layout_widgets.php`, and the current 
-page template.
-
-The `init()` method is called on each layout class, which in turn registers it to another class (an 
-instance of `Geko_Layout_Renderer`), which basically outputs a page by calling its `render()` method.
-
-```php
-<?php
-
-require_once( TEMPLATEPATH . '/layout_main.php' );
-require_once( TEMPLATEPATH . '/layout_widgets.php' );
-
-// initialize the various layout classes
-// layout classes are an instance of Geko_Layout
-Gloc_Layout_Main::getInstance()->init();
-Gloc_Layout_Widgets::getInstance()->init();
-
-// loads the current Wordpress page template
-Gloc_Layout_Template::getInstance()->init();
-
-// render the final layout
-// the layout renderer class is an instance of Geko_Layout_Renderer
-Gloc_Layout_Renderer::getInstance()->render();
-
-```
-
-In the above example, there is essentially a "stack" of three layout classes (`Gloc_Layout_Main`, 
-`Gloc_Layout_Widgets`, and `Gloc_Layout_Template`). It's possible to add more, if need be.
-
-```php
-<?php
-...
-Gloc_Layout_Template::getInstance()->init();
-
-// additional layouts
-Gloc_Layout_Foo::getInstance()->init();
-Gloc_Layout_Bar::getInstance()->init();
-Gloc_Layout_Baz::getInstance()->init();
-...
-
-```
-
 ## Layout Classes Explained
 
 A layout class is a singleton class, which is an instance of `Geko_Layout`. Layout classes work by 
@@ -210,6 +166,50 @@ class Gloc_Layout_Main extends Gloc_Layout
 		$this->doMain();
 	}
 }
+
+```
+
+## Rendering
+
+The `render.php` file includes the classes from `layout_main.php`, `layout_widgets.php`, and the current 
+page template.
+
+The `init()` method is called on each layout class, which in turn registers it to another class (an 
+instance of `Geko_Layout_Renderer`), which basically outputs a page by calling its `render()` method.
+
+```php
+<?php
+
+require_once( TEMPLATEPATH . '/layout_main.php' );
+require_once( TEMPLATEPATH . '/layout_widgets.php' );
+
+// initialize the various layout classes
+// layout classes are an instance of Geko_Layout
+Gloc_Layout_Main::getInstance()->init();
+Gloc_Layout_Widgets::getInstance()->init();
+
+// loads the current Wordpress page template
+Gloc_Layout_Template::getInstance()->init();
+
+// render the final layout
+// the layout renderer class is an instance of Geko_Layout_Renderer
+Gloc_Layout_Renderer::getInstance()->render();
+
+```
+
+In the above example, there is essentially a "stack" of three layout classes (`Gloc_Layout_Main`, 
+`Gloc_Layout_Widgets`, and `Gloc_Layout_Template`). It's possible to add more, if need be.
+
+```php
+<?php
+...
+Gloc_Layout_Template::getInstance()->init();
+
+// additional layouts
+Gloc_Layout_Foo::getInstance()->init();
+Gloc_Layout_Bar::getInstance()->init();
+Gloc_Layout_Baz::getInstance()->init();
+...
 
 ```
 
