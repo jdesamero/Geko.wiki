@@ -48,13 +48,58 @@ class Gloc_Layout_Main extends Gloc_Layout
 		</head>
 		
 		<body class="<?php echo $this->applyBodyClass( $sBodyClass ); ?>">
-			...
+			
+			<?php $this->doBodyHeader(); ?>
+							
+			<?php if ( [custom layout] ): ?>
+				
+				<?php $this->doContent(); ?>
+								
+			<?php elseif ( [no sidebar] ): ?>
+				
+				<div class="no_sidebar">
+					<?php $this->doContent(); ?>				
+				</div>
+								
+			<?php else ( [default layout] ): ?>
+				
+				<div class="with_sidebar">
+					<div class="left_column">
+						<!-- do nav stuff here -->
+					</div>
+					<div class="main_column">
+						<?php $this->doContent(); ?>				
+					</div>
+				</div>
+				
+			<?php endif; ?>
+			
+			<?php $this->doBodyFooter(); ?>
+			
 		</body>
 		
 		</html>
 		<?php
 	}
-
+	
+	//
+	public function echoBodyHeader() {
+		?>
+		<div id="header">
+			...
+		</div>
+		<?php
+	}
+	
+	//
+	public function echoBodyFooter() {
+		?>
+		<div id="footer">
+			...
+		</div>
+		<?php
+	}
+	
 }
 ```
 
