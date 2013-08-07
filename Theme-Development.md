@@ -106,8 +106,8 @@ Gloc_Layout_Baz::getInstance()->init();
 
 A layout class is a singleton class, which is an instance of `Geko_Layout`. Layout classes work by 
 implementing methods that begin with `echo`, like `echoOutputSomething`. Calling the corresponding 
-`do` method, which would be `doOutputSomething` invokes the corresponding `echo` methods in the 
-stack of initialized/registered layout classes if it exists.
+`do` method (which would be `doOutputSomething`) invokes the corresponding `echo` methods in the 
+stack of initialized/registered layout classes, if it exists.
 
 ```php
 <?php
