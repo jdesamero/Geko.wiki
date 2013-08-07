@@ -2,24 +2,16 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 ## Index
 
-* [[The Problem with Wordpress Template Files|Theme Development#the-problem-with-wordpress-template-files]]
 * [[Directory Structure|Theme Development#directory-structure]]
 * [[Initialization|Theme Development#initialization]]
-* [[Layout Classes Explained|Theme Development#layout-classes-explained]]
+* [[The Problem with Wordpress Template Files|Theme Development#the-problem-with-wordpress-template-files]]
 * [[Rendering|Theme Development#rendering]]
+* [[Layout Classes Explained|Theme Development#layout-classes-explained]]
 * [[Main Layout|Theme Development#main-layout]]
 	* [[layout_main.php]]
 * [[Widgets|Theme Development#widgets]]
 	* [[layout_widgets.php]]
 * [[Page Templates|Theme Development#page-templates]]
-
-## The Problem with Wordpress Template Files
-
-_For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
-
-A basic Wordpress page template usually has the following structure:
-
-
 
 ## Directory Structure
 
@@ -66,6 +58,23 @@ function geko_render_template() {
 ...
 
 ```
+## The Problem with Wordpress Template Files
+
+_For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
+
+A basic Wordpress page template usually has the following structure:
+
+```php
+<?php get_header(); ?>
+
+<!-- template code goes here -->
+
+<?php get_sidebar(); ?>
+<?php get_footer(); ?>
+```
+
+This type of structure is usually sufficient for simple websites. But it makes it pretty cumbersome in 
+implementing layout variations (eg: wide, 2 column, 3 column, etc...). 
 
 ## Rendering
 
