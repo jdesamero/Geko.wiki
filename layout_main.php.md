@@ -23,7 +23,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 	//
 	public function echoMain() {
 		...
-		$this->doWpHead();					// calls 'wp_head'
+		$this->doWpHead();				// calls 'wp_head'
 		$this->doGetHeader();				// calls 'get_header'
 		$this->doWpFooter();				// calls 'wp_footer'
 		$this->doGetFooter();				// calls 'get_footer'
