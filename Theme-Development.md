@@ -5,8 +5,8 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 * [[Directory Structure|Theme Development#directory-structure]]
 * [[Initialization|Theme Development#initialization]]
 * [[The Problem with Wordpress Template Files|Theme Development#the-problem-with-wordpress-template-files]]
-* [[Rendering|Theme Development#rendering]]
 * [[Layout Classes Explained|Theme Development#layout-classes-explained]]
+* [[Rendering|Theme Development#rendering]]
 * [[Main Layout|Theme Development#main-layout]]
 	* [[layout_main.php]]
 * [[Widgets|Theme Development#widgets]]
@@ -73,8 +73,17 @@ A basic Wordpress page template usually has the following structure:
 <?php get_footer(); ?>
 ```
 
-This type of structure is usually sufficient for simple websites. But it makes it pretty cumbersome in 
+This type of structure is usually sufficient for simple layouts. But it makes it pretty cumbersome in 
 implementing layout variations (eg: wide, 2 column, 3 column, etc...). 
+
+For instance, the code for the header and footer are located in different files, `header.php` and `footer.php` 
+respectively, making it hard to see the full layout structure in one go. _(Other issues, structural variations, 
+custom Javascript code for each page, optional information, sections...)_
+
+We attempt solve this problem through the use of layout classes. This basically allows you to define 
+the general layout structure in one class, and then define "hooks" where specific content should be 
+rendered. Other layout classes can then implement these hooks as needed, depending on what content and 
+functionality should be shown.
 
 ## Layout Classes Explained
 
