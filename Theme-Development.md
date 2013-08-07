@@ -2,6 +2,7 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 ## Index
 
+* [[The Problem with Wordpress Template Files|Theme Development#the-problem-with-wordpress-template-files]]
 * [[Directory Structure|Theme Development#directory-structure]]
 * [[Initialization|Theme Development#initialization]]
 * [[Layout Classes Explained|Theme Development#layout-classes-explained]]
@@ -11,6 +12,10 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 * [[Widgets|Theme Development#widgets]]
 	* [[layout_widgets.php]]
 * [[Page Templates|Theme Development#page-templates]]
+
+## The Problem with Wordpress Template Files
+
+_For background, see [Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
 
 ## Directory Structure
 
@@ -40,7 +45,6 @@ Theme directory structure
 					...
 				style.css
 				...
-
 
 ## Initialization
 
@@ -198,7 +202,8 @@ class Gloc_Layout_Main extends Gloc_Layout
 
 ## Main Layout
 
-Main layout class `layout_main.php`.
+The `layout_main.php` file has the code for the `Gloc_Layout_Main` class, which is the first layout class 
+that gets loaded. It should define an `echoMain()` method which is called by `Gloc_Layout_Renderer::getInstance()->render()`.
 
 ```php
 <?php
@@ -251,7 +256,9 @@ More details [here](layout_main.php).
 
 ## Widgets
 
-The widgets class `layout_widgets.php`.
+The `layout_widgets.php` file has the code for the `Gloc_Layout_Widgets` class. As the name suggests, 
+it's a class where you can place code for re-useable widgets such as navigation menus, pagination links, 
+breadcrumb trails, etc.
 
 ```php
 <?php
@@ -278,7 +285,10 @@ class Gloc_Layout_Widgets extends Gloc_Layout
 	}
 
 }
+
 ```
+
+More details [here](layout_widgets.php).
 
 ## Page Templates
 
