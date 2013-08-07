@@ -317,28 +317,20 @@ More details [here](layout_widgets.php).
 
 _For background, see [Wordpress: Template Hierarchy](http://codex.wordpress.org/Template_Hierarchy)._
 
-A template class. Can be `homepage.php`, `page.php`, `single.php`, etc.
+Instead of implementing calls to `get_header()`, `get_footer()`, etc., a page template, such as 
+`homepage.php`, `page.php`, `single.php`, etc. now has a class definition for `Gloc_Layout_Template`. 
+This class now implements the "hooks" which get called in `Gloc_Layout_Main`.
 
 At the end of the class declaration, `geko_render_template()` is called which renders the final page output.
+
+Below is a rough class definition for `page.php`, which displays the content of a Wordpress page.
 
 ```php
 <?php
 
 //
 class Gloc_Layout_Template extends Gloc_Layout
-{
-	private $oPost;
-		
-	//
-	public function init( $bUnshift = FALSE ) {
-		
-		parent::init( $bUnshift );
-		
-		$this->oPost = $this->newPost();
-		...
-		
-		return $this;
-	}
+{	
 	
 	//
 	public function echoEnqueue() {
@@ -387,3 +379,46 @@ class Gloc_Layout_Template extends Gloc_Layout
 geko_render_template();
 
 ```
+
+Below is a rough class definition for `index.php`, which displays a list of the most recent Wordpress 
+posts.
+
+```php
+<?php
+
+//
+class Gloc_Layout_Template extends Gloc_Layout
+{	
+	//
+	public function echoContent() {
+		
+		$aPosts = $this->newPost_Query();
+				
+		?>
+		<h1><a href="<?php bloginfo( 'url' ); ?>" title="<?php bloginfo( 'name' ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a></h1>
+		<h2>Total Posts: <?php echo $aPosts->getTotalRows(); ?></h2>
+		
+		<?php $this->doPagination(); ?>
+		
+		<?php foreach ( $aPosts as $oPost ): ?>
+			<div id="post-<?php $oPost->echoId(); ?>" class="<?php echo $this->applyPostClass( '' ); ?>">
+				<div class="entry-content">
+					<h2><a href="<?php $oPost->echoUrl(); ?>" title="<?php $this->pw( $this->l_103(), $oPost->escgetTitle() ); ?>" rel="bookmark"><?php $oPost->echoTitle(); ?></a></h2>
+					<p><?php $oPost->echoDateCreated(); ?> - <?php $oPost->echoTimeCreated(); ?></p>
+					<p><?php $oPost->echoTheExcerpt( 300 ); ?></p>
+					...
+				</div>
+			</div>
+		<?php endforeach; ?>
+		
+		<?php $this->doPagination(); ?>
+		
+		<?php
+	}
+	
+}
+
+geko_render_template();
+
+```
+
