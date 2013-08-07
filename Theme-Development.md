@@ -2,10 +2,10 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 
 ## Index
 
-* [[Directory Structure|Theme Development#directory-structure]]
-* [[Initialization|Theme Development#initialization]]
 * [[The Problem with Wordpress Template Files|Theme Development#the-problem-with-wordpress-template-files]]
 * [[Layout Classes Explained|Theme Development#layout-classes-explained]]
+* [[Directory Structure|Theme Development#directory-structure]]
+* [[Initialization|Theme Development#initialization]]
 * [[Rendering|Theme Development#rendering]]
 * [[Main Layout|Theme Development#main-layout]]
 	* [[layout_main.php]]
@@ -13,51 +13,6 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 	* [[layout_widgets.php]]
 * [[Page Templates|Theme Development#page-templates]]
 
-## Directory Structure
-
-Theme directory structure
-
-	wp-content/
-		themes/
-			[theme name]/
-				...
-				homepage.php
-				images/
-				includes/
-					...
-					functions.inc.php
-					library/
-						Gloc/
-							...
-							Layout/
-								Render.php
-							Layout.php
-							...
-				layout_main.php
-				layout_widgets.php
-				page.php
-				single.php
-				styles/
-					...
-				style.css
-				...
-
-## Initialization
-
-Initialization `includes/functions.inc.php`
-
-```php
-<?php
-
-...
-
-function geko_render_template() {
-	include( TEMPLATEPATH . '/render.php' );
-}
-
-...
-
-```
 ## The Problem with Wordpress Template Files
 
 _For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
@@ -175,6 +130,52 @@ class Gloc_Layout_Main extends Gloc_Layout
 		$this->doMain();
 	}
 }
+
+```
+
+## Directory Structure
+
+Theme directory structure
+
+	wp-content/
+		themes/
+			[theme name]/
+				...
+				homepage.php
+				images/
+				includes/
+					...
+					functions.inc.php
+					library/
+						Gloc/
+							...
+							Layout/
+								Render.php
+							Layout.php
+							...
+				layout_main.php
+				layout_widgets.php
+				page.php
+				single.php
+				styles/
+					...
+				style.css
+				...
+
+## Initialization
+
+Initialization `includes/functions.inc.php`
+
+```php
+<?php
+
+...
+
+function geko_render_template() {
+	include( TEMPLATEPATH . '/render.php' );
+}
+
+...
 
 ```
 
