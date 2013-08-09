@@ -100,4 +100,11 @@ There are a number of entity and query classes which correspond to the various W
 
 | Wordpress Table | Entity Class | Query Class |
 | --- | --- | --- |
-| `wp_posts` | `Geko_Wp_Post` | `Geko_Wp_Post_Query` |
+| `wp_posts`, `wp_postmeta` | `Geko_Wp_Post` | `Geko_Wp_Post_Query` |
+| `wp_posts`, `wp_postmeta` | `Geko_Wp_Page` | `Geko_Wp_Page_Query` |
+| `wp_posts`, `wp_postmeta` | `Geko_Wp_Media` | `Geko_Wp_Media_Query` |
+| `wp_terms`, `wp_term_taxonomy` | `Geko_Wp_Category` | `Geko_Wp_Category_Query` |
+| `wp_terms`, `wp_term_taxonomy` | `Geko_Wp_Tag` | `Geko_Wp_Tag_Query` |
+| `wp_users`, `wp_usermeta` | `Geko_Wp_User` | `Geko_Wp_User_Query` |
+| `wp_users`, `wp_usermeta` | `Geko_Wp_Author` | `Geko_Wp_Author_Query` |
+| `wp_comments`, `wp_commentmeta` | `Geko_Wp_Comment` | `Geko_Wp_Comment_Query` |
