@@ -1,5 +1,13 @@
 Entity and query classes can be likened to the model/collection paradigm for MVC frameworks. It provides a true object-oriented way of working with Wordpress posts, pages, categories, etc.
 
+## Index
+
+* [[Working with Wordpress Posts|Entity and Query Classes#working-with-wordpress-posts]]
+* [[Method Naming Conventions|Entity and Query Classes#method-naming-conventions]]
+* [[Standard Entity and Query Classes|Entity and Query Classes#standard-entity-and-query-classes]]
+* [[Entity Object Methods|Entity and Query Classes#entity-object-methods]]
+* [[Query Object Methods|Entity and Query Classes#query-object-methods]]
+
 ## Working with Wordpress Posts
 
 _For background, see [Wordpress: The Loop](http://codex.wordpress.org/The_Loop)._
