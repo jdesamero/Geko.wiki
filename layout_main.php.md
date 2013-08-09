@@ -6,7 +6,7 @@ Main layout class `layout_main.php`.
 * [[Layout Templates|layout_main.php#layout-templates]]
 * [[With Ajax Output|layout_main.php#with-ajax-output]]
 
-Back to [Index](wiki) > [[Theme Development]]
+Back to [Index](/wiki) > [[Theme Development]]
 
 ## Method Naming Conventions
 
