@@ -141,6 +141,9 @@ Theme directory structure
 		themes/
 			[theme name]/
 				...
+				etc/
+					register.xml
+				functions.php
 				homepage.php
 				images/
 				includes/
