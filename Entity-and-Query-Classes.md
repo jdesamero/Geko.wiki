@@ -117,6 +117,36 @@ There are a number of entity and query classes which correspond to the various W
 | `wp_users`, `wp_usermeta` | `Geko_Wp_Author` | `Geko_Wp_Author_Query` |
 | `wp_comments`, `wp_commentmeta` | `Geko_Wp_Comment` | `Geko_Wp_Comment_Query` |
 
+The object oriented approach provides an intuitive and consistent manner of working Wordpress data.
+
+```php
+<?php
+
+// a bunch of posts
+$aPosts = new Geko_Wp_Post_Query( ... );
+foreach ( $aPosts as $oPost ) {
+	
+	$oPost->echoId();
+	$oPost->echoTitle();
+	$oPost->echoUrl();
+	
+	// the categories which the post belongs to
+	$aCats = $oPost->getCategories();
+	foreach ( $aCats as $oCat ) {
+		...
+	}
+}
+
+// sub-categories belonging to a main category 
+$aCats = new Geko_Wp_Category_Query( 'parent=20' );
+foreach ( $aCats as $oCat ) {
+	$oCat->echoId();
+	$oCat->echoTitle();
+	$oCat->echoUrl();
+}
+
+```
+
 ## Entity Object Methods
 
 _(Content to come...)_
