@@ -84,3 +84,10 @@ In the examples above, there are a number of methods that begin with `echo`, suc
 echo strtoupper( $oPost->getTitle() );
 ...
 ```
+
+For convenience, you can use methods that begin with `escecho` and `escget` when outputting HTML attributes.
+
+```php
+<a href="..." title="Link to <?php $oPost->escechoTitle(); ?>">...</a>
+<a href="..." title="Link to <?php echo strtoupper( $oPost->escgetTitle() ); ?>">...</a>
+```
