@@ -8,6 +8,8 @@ CSS files.
 * [[loader.inc.php|Geko Directories#loaderincphp]]
 * [[conf/register.xml|Geko Directories#confregisterxml]]
 
+Back to [Home](/jdesamero/Geko/wiki)
+
 ## Directory Structure
 
 A sample Wordpress deployment with Geek Oracle enhancements.
