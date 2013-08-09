@@ -4,7 +4,7 @@ Entity and query classes can be likened to the model/collection paradigm for MVC
 
 _For background, see [Wordpress: The Loop](http://codex.wordpress.org/The_Loop)._
 
-Output a list of posts.
+Below is some code, using standard Wordpress functions, that displays posts that excludes certain categories.
 
 ```php
 <?php query_posts( $query_string . '&cat=-3,-8' ); ?>
@@ -30,6 +30,45 @@ Output a list of posts.
 		</div>   <!-- closes the first div box -->
 	
 	<?php endwhile; ?>
+	
+<?php else: ?>
+	
+	<p>Sorry, no posts matched your criteria.</p>
+
+<?php endif; ?>
+```
+
+The example below performs the same functionality above, but instead uses entity and query classes.
+
+```php
+<?php $aPosts = new Geko_Wp_Post_Query( $query_string . '&cat=-3,-8' ); ?>
+
+<?php if ( $aPosts->count() > 0 ): ?>
+
+	<!-- $oPost is an instance of Geko_Wp_Post -->
+	<?php foreach ( $aPosts as $oPost ):
+		
+		$oAuthor = $oPost->getAuthor();
+		
+		?>
+	
+		<div class="post">
+			
+			<!-- Display the Title as a link to the Post's permalink. -->
+			<h2><a href="<?php $oPost->echoUrl(); ?>" rel="bookmark" title="Permanent Link to <?php $oPost->escechoTitle(); ?>"><?php $oPost->echoTitle(); ?></a></h2>
+			
+			<!-- Display the date (November 16th, 2009 format) and a link to other posts by this posts author. -->
+			<small><?php $oPost->echoDateTimeCreated( 'F jS, Y' ); ?> by <?php $oAuthor->echoLink(); ?></small>
+			
+			<div class="entry">
+				<?php $oPost->echoTheContent(); ?>
+			</div>
+			
+			<p class="postmetadata">Posted in <?php  $oPost->echoCategories(); ?></p>
+			
+		</div>   <!-- closes the first div box -->
+	
+	<?php endforeach; ?>
 	
 <?php else: ?>
 	
