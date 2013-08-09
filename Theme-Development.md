@@ -13,6 +13,8 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 	* [[layout_widgets.php]]
 * [[Page Templates|Theme Development#page-templates]]
 
+Back to [Home](/jdesamero/Geko/wiki)
+
 ## The Problem with Wordpress Template Files
 
 _For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
