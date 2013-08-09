@@ -108,3 +108,11 @@ There are a number of entity and query classes which correspond to the various W
 | `wp_users`, `wp_usermeta` | `Geko_Wp_User` | `Geko_Wp_User_Query` |
 | `wp_users`, `wp_usermeta` | `Geko_Wp_Author` | `Geko_Wp_Author_Query` |
 | `wp_comments`, `wp_commentmeta` | `Geko_Wp_Comment` | `Geko_Wp_Comment_Query` |
+
+## Entity Object Methods
+
+_(Content to come...)_
+
+## Query Object Methods
+
+_(Content to come...)_
