@@ -94,7 +94,7 @@ For convenience, you can use methods that begin with `escecho` and `escget` when
 
 ## Standard Entity and Query Classes
 
-_For background, see [Wordpress: Database_Description](http://codex.wordpress.org/Database_Description)._
+_For background, see [Wordpress: Database Description](http://codex.wordpress.org/Database_Description)._
 
 There are a number of entity and query classes which correspond to the various Wordpress database tables. These classes provide a uniform way to work with this data.
 
