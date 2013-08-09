@@ -74,3 +74,13 @@ The example below performs the same functionality above, but instead uses entity
 
 <?php endif; ?>
 ```
+## Method Naming Conventions
+
+In the examples above, there are a number of methods that begin with `echo`, such as `echoTitle()`. There may be instances where you want to manipulate the value further. You can use a corresponding `get` method to accomplish this. Using `echoTitle()` as an example, you can do the following:
+
+```php
+<?php
+...
+echo strtoupper( $oPost->getTitle() );
+...
+```
