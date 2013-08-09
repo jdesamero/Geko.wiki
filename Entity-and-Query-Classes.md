@@ -8,6 +8,8 @@ Entity and query classes can be likened to the model/collection paradigm for MVC
 * [[Entity Object Methods|Entity and Query Classes#entity-object-methods]]
 * [[Query Object Methods|Entity and Query Classes#query-object-methods]]
 
+Back to [Home](/jdesamero/Geko/wiki)
+
 ## Working with Wordpress Posts
 
 _For background, see [Wordpress: The Loop](http://codex.wordpress.org/The_Loop)._
