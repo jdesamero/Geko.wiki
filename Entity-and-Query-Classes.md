@@ -47,9 +47,7 @@ The example below performs the same functionality above, but instead uses entity
 
 	<!-- $oPost is an instance of Geko_Wp_Post -->
 	<?php foreach ( $aPosts as $oPost ):
-		
 		$oAuthor = $oPost->getAuthor();
-		
 		?>
 	
 		<div class="post">
