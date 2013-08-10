@@ -157,6 +157,15 @@ _(Content to come...)_
 
 _(Content to come...)_
 
+### `gather()` Method
+
+```php
+<?php
+echo '<br /><br />';
+$aItemTypes = new Geko_Wp_Form_ItemType_Query();
+var_dump( $aItemTypes->gather( '##Id##' ) );
+```
+
 ### `implode()` Method
 
 ```php
