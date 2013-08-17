@@ -4,4 +4,6 @@ Welcome to the Geko wiki!
 
 * [Geko Directories](wiki/Geko Directories)
 * [Theme Development](wiki/Theme Development)
+	* [[layout_main.php]]
+	* [[layout_widgets.php]]
 * [Entity and Query Classes](wiki/Entity and Query Classes)
