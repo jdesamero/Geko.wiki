@@ -8,3 +8,21 @@ Gloc_Page_Meta::getInstance()->init();
 
 ```
 
+## Page Meta
+
+```php
+```
+
+## Post Meta
+
+```php
+<?php
+
+class Gloc_Post_Meta extends Geko_Wp_Post_Meta
+{
+	...
+
+}
+```
+
+
