@@ -11,6 +11,7 @@ Gloc_Page_Meta::getInstance()->init();
 ## Page Meta
 
 ```php
+// hello
 ```
 
 ## Post Meta
