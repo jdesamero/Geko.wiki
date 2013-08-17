@@ -7,4 +7,4 @@ Welcome to the Geko wiki!
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
 * [Entity and Query Classes](wiki/Entity and Query Classes)
-	* [Working with Post and Page Attachments](wiki/Working with Post and Page Attachments)
+* [Working with Post and Page Attachments](wiki/Working with Post and Page Attachments)
