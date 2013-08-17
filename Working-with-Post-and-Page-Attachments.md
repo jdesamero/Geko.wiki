@@ -43,6 +43,54 @@ class Gloc_Page_Meta extends Geko_Wp_Page_Meta
 
 ```
 
+The example above creates an multiple image picker on the Wordpress edit screen for `homepage.php`. The 
+`id` attribute (which happens to be "slideshow_images") is used in the template to access the picked 
+images. When using the `getAttachments()` method on the page entity object, supply a `file_group` parameter 
+with "slideshow_images" as a value.
+
+```php
+<?php
+/*
+Template Name: Homepage
+*/
+
+//
+class Gloc_Layout_Template extends Gloc_Layout
+{
+	...
+
+	//
+	public function echoContent() {		
+		
+		$oPage = $this->newPage();
+		
+		//
+		$aAtts = $oPage->getAttachments( array(
+			'file_group' => 'slideshow_images',
+			'orderby' => 'file_menu_order'
+		) );
+
+		?>
+		...
+		<div class="gallery">
+			<?php foreach ( $aAtts as $oAtt ): ?>
+				...
+				<img class="slide_image" src="<?php $oAtt->echoUrl(); ?>" />
+				...
+			<?php endforeach; ?>
+		</div>
+		...
+		<?php
+		
+	}
+	
+}
+
+```
+
+You can create multiple image picker instances in `Gloc_Page_Meta`, allowing you to configure the use 
+of images in your template however you see fit.
+
 ## Post Meta
 
 ```php
