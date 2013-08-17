@@ -46,7 +46,7 @@ class Gloc_Page_Meta extends Geko_Wp_Page_Meta
 The example above creates an multiple image picker on the Wordpress edit screen for `homepage.php`. The 
 `id` attribute (which happens to be "slideshow_images") is used in the template to access the picked 
 images. When using the `getAttachments()` method on the page entity object, supply a `file_group` parameter 
-with "slideshow_images" as a value.
+with "slideshow_images" as a value. In the example below, the images are used in a hypothetical slideshow.
 
 ```php
 <?php
@@ -73,6 +73,7 @@ class Gloc_Layout_Template extends Gloc_Layout
 		?>
 		...
 		<div class="gallery">
+			<!-- iterate through multiple images -->
 			<?php foreach ( $aAtts as $oAtt ): ?>
 				...
 				<img class="slide_image" src="<?php $oAtt->echoUrl(); ?>" />
@@ -85,6 +86,8 @@ class Gloc_Layout_Template extends Gloc_Layout
 	}
 	
 }
+
+geko_render_template();
 
 ```
 
@@ -127,4 +130,56 @@ class Gloc_Post_Meta extends Geko_Wp_Post_Meta
 
 ```
 
+The example above creates a single image picker, with "main_image" as the `id` value. The picker is only 
+present when the post is set to the "news" category. It can now be accessed in the Wordpress theme template 
+(`category.php` in the example below), when using the `getAttachments()` method on the post item.
 
+In the example below, the images are thumbnails beside the post excerpts. The image will only be present 
+if there is one specified.
+
+```php
+<?php
+
+// this is category.php
+class Gloc_Layout_Template extends Gloc_Layout
+{
+	...
+
+	//
+	public function echoContent() {
+		
+		$oCat = $this->newCategory();
+		$aPosts = $this->newPost_Query();
+		
+		?>
+		...
+		<?php foreach ( $aPosts as $oPost ):
+			
+			//
+			$oImg = $oPost->getAttachments( array(
+				'file_group' => 'main_image'
+			) )->getOne();
+			
+			?><div id="post-<?php $oPost->echoId(); ?>" class="<?php echo $this->applyPostClass(''); ?>">
+				<div class="entry-content">
+					<h2><a href="<?php $oPost->echoUrl(); ?>"><?php $oPost->echoTitle(); ?></a></h2>
+					<p><?php $oPost->echoDateCreated(); ?> - <?php $oPost->echoTimeCreated(); ?></p>
+					<p>
+						<?php if ( $oImg->isValid() ): ?>
+							<img src="<?php $oImg->echoTheImageUrl( array( 'w' => 200, 'h' => 125 ) ); ?>" class="main_image" />
+						<?php endif; ?>
+						<?php $oPost->echoTheExcerpt( 600 ); ?>
+					</p>
+					...
+				</div>
+			</div>
+		<?php endforeach; ?>
+		...		
+		<?php
+	}
+
+}
+
+geko_render_template();
+
+```
