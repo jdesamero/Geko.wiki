@@ -1,11 +1,13 @@
-Geek Oracle adds a number of other directories to an existing Wordpress deployment. These directories 
-contain other PHP libraries, particularly Zend Framework, Javascript files (lots of jQuery plugins), and 
+The Geko Core Plugin contains shared libraries/code for other Geek Oracle themes and plugins. This is 
+where PHP classes prefixed with `Geko_` can be found, as well as a number of correspoding jQuery plugins. 
+It also includes a number of third-party libraries/code in which the Geko Core Plugin depends on. This 
+includes: Zend Framework, phpQuery, some PEAR libraries, Javascript files (lots of jQuery plugins), and 
 CSS files.
 
 ## Index
 
 * [[Directory Structure|Geko Core Plugin#directory-structure]]
-* [[loader.inc.php|Geko Core Plugin#loaderincphp]]
+* [[index.php|Geko Core Plugin#loaderincphp]]
 * [[conf/register.xml|Geko Core Plugin#confregisterxml]]
 
 Back to [Home](/jdesamero/Geko/wiki)
@@ -14,43 +16,34 @@ Back to [Home](/jdesamero/Geko/wiki)
 
 A sample Wordpress deployment with Geek Oracle enhancements.
 
-	[wordpress root]/
-		...
+	.../wp-content/plugins/geko_core/
 		conf/
 			register.xml
+		external/
+			js/
+			libs/
+			styles/
+			swf/
+		index.php
 		js/
-			...
-		loader.inc.php
+		library/
+			Geko/
+			GekoTest/
+			GekoX/
+			Zend/
 		srv/
-			...
+			export.php
+			pdf.php
+			process.php
+			thumb.php
+			upload.php
 		styles/
-			...
-		swf/
-			...
-		libs/
-			GeekOracleExtensions-TRUNK/
-				library/
-					Geko/
-					...
-			...
-			mpdf/
-			pearpkgs/
-				...
-				Spreadsheet_Excel_Writer-0.9.1/
-				WideImage-11.02.19/
-			phpQuery-0.9.5.386/
-			...
-			ZendFramework-1.10.6-geko/
-				library/
-					Zend/
-		wp-config.php
-		wp-content/
-			...
-		...
+		testing/
 	
-## `loader.inc.php`
 
-The `loader.inc.php` file is called once, when a Geek Oracle theme or plug-in is loaded.
+## `index.php`
+
+The `index.php` file is called once, when a Geek Oracle theme or plug-in is loaded.
 
 The loader does the following:
 
