@@ -43,7 +43,8 @@ A sample Wordpress deployment with Geek Oracle enhancements.
 
 ## `index.php`
 
-The `index.php` file is called once, when a Geek Oracle theme or plug-in is loaded.
+The `index.php` file is the main plugin file and essentially "bootstraps" the necessary libraries by 
+setting the correct paths and URLs to the various script directories.
 
 The loader does the following:
 
@@ -52,6 +53,7 @@ The loader does the following:
 * Sets include paths to auto-load library directories
 * Loads a bunch of other third-party libraries
 * Reads data from `conf/register.xml` which is used in `wp_enqueue_script()` and `wp_enqueue_style()`
+* Sets the path of service scripts via `Geko_Uri::setUrl( ... )`
 * Creates an instance of `Zend_Log`, accessible via `Zend_Registry::get( 'logger' )`
 
 ## `conf/register.xml`
@@ -66,18 +68,18 @@ The `conf/register.xml` contains mappings to Javascript and CSS files, to be use
 	<!-- JavaScript -->
 	<scripts>
 		...
-		<file id="geko-jquery-anythingslider" src="/js/jquery.anythingslider.js" dependencies="jquery geko-jquery-easing" />
-		<file id="geko-jquery-bgiframe" src="/js/jquery.bgiframe.js" dependencies="jquery" />
-		<file id="geko-jquery-cookie" src="/js/jquery.cookie.js" dependencies="jquery" />
+		<file id="geko-jquery-anythingslider" src="##geko_core_uri##/external/js/jquery.anythingslider.js" dependencies="jquery geko-jquery-easing" />
+		<file id="geko-jquery-bgiframe" src="##geko_core_uri##/external/js/jquery.bgiframe.js" dependencies="jquery" />
+		<file id="geko-jquery-cookie" src="##geko_core_uri##/external/js/jquery.cookie.js" dependencies="jquery" />
 		...
 	</scripts>
 	
 	<!-- CSS -->
 	<styles>
 		...
-		<file id="geko-jquery-jcarousel" src="/styles/jquery.jcarousel.css" />
-		<file id="geko-jquery-jscrollpane" src="/styles/jquery.jscrollpane.css" />
-		<file id="geko-jquery-mobilymap" src="/styles/mobilymap/style.css" />
+		<file id="geko-jquery-jcarousel" src="##geko_core_uri##/external/styles/jquery.jcarousel.css" />
+		<file id="geko-jquery-jscrollpane" src="##geko_core_uri##/external/styles/jquery.jscrollpane.css" />
+		<file id="geko-jquery-mobilymap" src="##geko_core_uri##/external/styles/mobilymap/style.css" />
 		...
 	</styles>
 
