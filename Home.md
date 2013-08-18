@@ -2,7 +2,7 @@ Welcome to the Geko wiki!
 
 ## Index
 
-* [Geko Directories](wiki/Geko Directories)
+* [Geko Core Plugin](wiki/Geko Core Plugin)
 * [Theme Development](wiki/Theme Development)
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
