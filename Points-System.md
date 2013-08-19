@@ -51,15 +51,15 @@ if ( TRUE === $mRes ) {
 
 ## Get Point Event Value
 
-Post or page content:
+You can use a shortcode on a post or page content:
 
 ```
 Sign up now and get [pointevent slug="sign-up"] Free Progressive Points to put towards awesome rewards!
 ```
 
-Result: Sign up now and get 1000 Free Progressive Points to put towards awesome rewards!
+*Result:* Sign up now and get 1000 Free Progressive Points to put towards awesome rewards!
 
-If hard coding in a .php script:
+If hard coding in a `.php` script:
 
 ```php
 <?php
@@ -67,9 +67,12 @@ If hard coding in a .php script:
 echo 'Submit story has ' . Geko_Wp_Point_Event::getPointValue( 'story-submission' ) . ' points' );
 ```
 
-Result: Submit story has 20 points
+*Result:* Submit story has 20 points
 
 ## Related Enumerations
+
+There are two related enumerations to the points system, that can be accessed using `Geko_Wp_Enumeration_Query::getSet( ... )`. 
+The slugs of the enumerations are:
 
 * `geko-point-status`
 * `geko-point-award-error`
