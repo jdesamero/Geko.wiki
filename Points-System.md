@@ -76,6 +76,12 @@ if ( TRUE === $mRes ) {
 
 ```
 
+| Action | Point Event Slug | Usage |
+| --- | --- | --- |
+| `Redeem Points`, `redeem` | Use when points are used towards a product purchase |
+| `Deduct Points`, `deduct` | Used to arbitrarily adjust a user's points for whatever reason |
+| `Award Points`, `award` | Used to arbitrarily adjust a user's points for whatever reason |
+
 ## Get Current Points
 
 Use the `getPoints()` method of the `Geko_Wp_Point_Manage` class get how many points are currently awarded 
