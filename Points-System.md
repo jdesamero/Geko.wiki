@@ -53,9 +53,9 @@ if ( TRUE === $mRes ) {
 
 You can use a shortcode on a post or page content:
 
-	Sign up now and get [pointevent slug="sign-up"] Free Progressive Points to put towards awesome rewards!
+> Sign up now and get [pointevent slug="sign-up"] Free Progressive Points to put towards awesome rewards!
 
-*Result:* Sign up now and get 1000 Free Progressive Points to put towards awesome rewards!
+__Result:__ Sign up now and get 1000 Free Progressive Points to put towards awesome rewards!
 
 If hard coding in a `.php` script:
 
@@ -65,7 +65,7 @@ If hard coding in a `.php` script:
 echo 'Submit story has ' . Geko_Wp_Point_Event::getPointValue( 'story-submission' ) . ' points' );
 ```
 
-*Result:* Submit story has 20 points
+__Result:__ Submit story has 20 points
 
 ## Related Enumerations
 
