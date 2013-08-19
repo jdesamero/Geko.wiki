@@ -14,11 +14,11 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user. The method 
 takes an associative array as an argument, with the following possible values:
 
-* `user_id` _(int)_ or `email` _(string)_ - 
-* `point_event_slug` _(string)_ - 
-* `point_value` _(int)_ - 
-* `meta` _(associative array)_ - 
-* `comments` _(string)_ - 
+* `user_id` _(int)_ or `email` _(string)_ - _(required)_ The user id or email of a Wordpress user.
+* `point_event_slug` _(string)_ - _(required)_ The slug of a point event.
+* `point_value` _(int)_ - _(optional)_ Specify if providing an arbitrary point value
+* `meta` _(associative array)_ - _(optional)_ Meta-data associated with the awarded point
+* `comments` _(string)_ - _(optional)_ Comments associated with the awarded point
 
 ```php
 <?php
@@ -49,6 +49,9 @@ if ( TRUE === $mRes ) {
 
 
 ## Related Enumerations
+
+* `geko-point-status`
+* `geko-point-award-error`
 
 ```php
 <?php
