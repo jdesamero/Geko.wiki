@@ -9,6 +9,12 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 * `Geko_Wp_Point_Event_Query` - Query class for `Geko_Wp_Point_Event`
 * `Geko_Wp_Point_Event_Manage` - Management class for `Geko_Wp_Point_Event`
 
+## Point Status
+
+[![Point Listing](http://dev.geekoracle.com/wiki_images/Geko/point_listing.png)](http://dev.geekoracle.com/wiki_images/Geko/point_listing.png)
+
+[![Point Approval](http://dev.geekoracle.com/wiki_images/Geko/point_approval.png)](http://dev.geekoracle.com/wiki_images/Geko/point_approval.png)
+
 ## Point Events
 
 [![Point Event Listing](http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png)](http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png)
