@@ -15,6 +15,16 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 
 [![Point Event Details](http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png)](http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png)
 
+Description of point event options:
+
+* __Meta Keys__ - 
+* __Requires Approval__ - 
+* __One-Time Only__ - 
+* __Max Times__ - 
+* __Time Limit__ - 
+* __Arbitrary Points__ - 
+* __Deduct Points__ - 
+
 ## Awarding/Deducting Points
 
 Awarding/deducting points to/from a user can be done manually, via the Wordpress admin backend, or programatically.
