@@ -54,11 +54,13 @@ if ( TRUE === $mRes ) {
 // get instance of point management class
 $oPtMng = Geko_Wp_Point_Manage::getInstance();
 
-// returns the current points the user has, or FALSE if an invalid user id or email is provided
-
 $iUserId = ... ;
-// user email will also work below
+
+// returns the current points the user has, or FALSE if an invalid user id or email is provided
 $mRes = $oPtMng->getPoints( $iUserId );
+// or
+// $mRes = $oPtMng->getPoints( $sEmail );
+
 if ( FALSE === $mRes ) {
 	// invalid user id or email was given
 } else {
