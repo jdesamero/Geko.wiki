@@ -16,9 +16,9 @@ takes an associative array as an argument, with the following possible values:
 
 * `user_id` _(int)_ or `email` _(string)_ - _(required)_ The user id or email of a Wordpress user.
 * `point_event_slug` _(string)_ - _(required)_ The slug of a point event.
-* `point_value` _(int)_ - _(optional)_ Specify if providing an arbitrary point value
-* `meta` _(associative array)_ - _(optional)_ Meta-data associated with the awarded point
-* `comments` _(string)_ - _(optional)_ Comments associated with the awarded point
+* `point_value` _(int)_ - _(optional)_ Specify if providing an arbitrary point value.
+* `meta` _(associative array)_ - _(optional)_ Meta-data associated with the awarded point.
+* `comments` _(string)_ - _(optional)_ Comments associated with the awarded point.
 
 ```php
 <?php
@@ -47,6 +47,27 @@ if ( TRUE === $mRes ) {
 
 ## Get Current Points
 
+
+
+## Get Point Event Value
+
+Post or page content:
+
+```
+Sign up now and get [pointevent slug="sign-up"] Free Progressive Points to put towards awesome rewards!
+```
+
+Result: Sign up now and get 1000 Free Progressive Points to put towards awesome rewards!
+
+If hard coding in a .php script:
+
+```php
+<?php
+...
+echo 'Submit story has ' . Geko_Wp_Point_Event::getPointValue( 'story-submission' ) . ' points' );
+```
+
+Result: Submit story has 20 points
 
 ## Related Enumerations
 
