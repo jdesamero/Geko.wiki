@@ -47,7 +47,26 @@ if ( TRUE === $mRes ) {
 
 ## Get Current Points
 
+```php
+<?php
+...
 
+// get instance of point management class
+$oPtMng = Geko_Wp_Point_Manage::getInstance();
+
+// returns the current points the user has, or FALSE if an invalid user id or email is provided
+
+$iUserId = ... ;
+// user email will also work below
+$mRes = $oPtMng->getPoints( $iUserId );
+if ( FALSE === $mRes ) {
+	// invalid user id or email was given
+} else {
+	// the number of points the user has
+	echo $mRes;
+}
+
+```
 
 ## Get Point Event Value
 
