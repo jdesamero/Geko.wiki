@@ -15,13 +15,16 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 <?php
 ...
 
-// 
+// get instance of point management class
 $oPtMng = Geko_Wp_Point_Manage::getInstance();
+
+// returns TRUE when successful, and a numerical error code if it fails
 $mRes = $oPtMng->awardPoints( $aPoints );
+
 if ( TRUE === $mRes ) {
-	$this->triggerNotifyMsg( 'm101' );
+	// do stuff
 } else {
-	$this->triggerErrorMsg( $mRes );
+	// point could not be awarded due to error
 }
 
 ```
@@ -29,3 +32,25 @@ if ( TRUE === $mRes ) {
 ## Get Current Points
 
 
+## Related Enumerations
+
+```php
+<?php
+...
+
+// 
+$mRes = $oPtMng->awardPoints( $aPoints );
+
+if ( TRUE === $mRes ) {
+	// do stuff
+} else {
+	
+	$aErrors = Geko_Wp_Enumeration_Query::getSet( 'geko-point-award-error' );
+	
+	// echo the error
+	echo $aErrors->getTitleFromValue( $mRes );
+	
+}
+
+
+```
