@@ -53,9 +53,7 @@ if ( TRUE === $mRes ) {
 
 You can use a shortcode on a post or page content:
 
-```
-Sign up now and get [pointevent slug="sign-up"] Free Progressive Points to put towards awesome rewards!
-```
+	Sign up now and get [pointevent slug="sign-up"] Free Progressive Points to put towards awesome rewards!
 
 *Result:* Sign up now and get 1000 Free Progressive Points to put towards awesome rewards!
 
