@@ -11,6 +11,15 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 
 ## Awarding/Deducting Points
 
+Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user. The method 
+takes an associative array as an argument, with the following possible values:
+
+* `user_id` _(int)_ or `email` _(string)_ - 
+* `point_event_slug` _(string)_ - 
+* `point_value` _(int)_ - 
+* `meta` _(associative array)_ - 
+* `comments` _(string)_ - 
+
 ```php
 <?php
 ...
