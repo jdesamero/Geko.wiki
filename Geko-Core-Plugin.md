@@ -4,6 +4,8 @@ It also includes a number of third-party libraries/code in which the Geko Core P
 includes: Zend Framework, phpQuery, some PEAR libraries, Javascript files (lots of jQuery plugins), and 
 CSS files.
 
+![Geko Core Plugin Activation](http://dev.geekoracle.com/wiki_images/Geko/geko_core_plugin.jpg)
+
 ## Index
 
 * [[Directory Structure|Geko Core Plugin#directory-structure]]
