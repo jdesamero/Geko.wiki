@@ -18,6 +18,13 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 // get instance of point management class
 $oPtMng = Geko_Wp_Point_Manage::getInstance();
 
+// specify parameters for awarding the points
+$aPoints = array(
+	'user_id' => ... ,
+	'point_event_slug' => ... ,
+	'meta' => array( ... )
+);
+
 // returns TRUE when successful, and a numerical error code if it fails
 $mRes = $oPtMng->awardPoints( $aPoints );
 
