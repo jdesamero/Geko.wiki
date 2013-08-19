@@ -119,7 +119,7 @@ There are a number of entity and query classes which correspond to the various W
 | `wp_users`, `wp_usermeta` | `Geko_Wp_Author` | `Geko_Wp_Author_Query` |
 | `wp_comments`, `wp_commentmeta` | `Geko_Wp_Comment` | `Geko_Wp_Comment_Query` |
 
-The object oriented approach provides an intuitive and consistent manner of working Wordpress data.
+The object oriented approach provides an intuitive and consistent manner of working with Wordpress data.
 
 ```php
 <?php
