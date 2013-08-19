@@ -9,9 +9,19 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 * `Geko_Wp_Point_Event_Query` - Query class for `Geko_Wp_Point_Event`
 * `Geko_Wp_Point_Event_Manage` - Management class for `Geko_Wp_Point_Event`
 
+## Point Events
+
+[![Point Event Listing](http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png)](http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png)
+
+[![Point Event Details](http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png)](http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png)
+
 ## Awarding/Deducting Points
 
-Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user. The method 
+Awarding/deducting points to/from a user can be done manually, via the Wordpress admin backend, or programatically.
+
+[![Point Adjustments](http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png)](http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png)
+
+Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user programatically. The method 
 takes an associative array as an argument, with the following possible values:
 
 * `user_id` _(int)_ or `email` _(string)_ - _(required)_ The user id or email of a Wordpress user.
