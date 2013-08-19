@@ -22,7 +22,7 @@ In a hypothetical scenario, a user earns points by submitting a story. The metad
 * __Requires Approval__ - _(checkbox)_ The point must first be approved before being awarded to the user.
 * __One-Time Only__ - _(checkbox)_ The point will be awarded for one time only for the particular point event.
 * __Max Times__ - _(text field)_ The maximum number of allowed times a user can be awarded points for the particular point event.
-* __Time Limit__ - _(text field)_ and _(droplist)_ - This mechanism allows for rules allowing a user to get awarded _n_ times for the given time limit.
+* __Time Limit__ - _(text field)_ and _(droplist)_ This mechanism allows for rules allowing a user to get awarded _n_ times for the given time limit.
 In a hypothetical scenario, a user may earn points by voting once per day.
 * __Arbitrary Points__ - _(checkbox)_ Award a variable number of points to the user.
 * __Deduct Points__ - _(checkbox)_ The point value is deducted from the user instead.
