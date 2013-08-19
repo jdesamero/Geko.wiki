@@ -47,6 +47,9 @@ if ( TRUE === $mRes ) {
 
 ## Get Current Points
 
+Use the `getPoints()` method of the `Geko_Wp_Point_Manage` class get how many points are currently awarded 
+to a user. You can specify either a Wordpress user id or email as a value.
+
 ```php
 <?php
 ...
