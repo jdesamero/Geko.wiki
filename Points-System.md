@@ -9,12 +9,6 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 * `Geko_Wp_Point_Event_Query` - Query class for `Geko_Wp_Point_Event`
 * `Geko_Wp_Point_Event_Manage` - Management class for `Geko_Wp_Point_Event`
 
-## Point Status
-
-[![Point Listing](http://dev.geekoracle.com/wiki_images/Geko/point_listing.png)](http://dev.geekoracle.com/wiki_images/Geko/point_listing.png)
-
-[![Point Approval](http://dev.geekoracle.com/wiki_images/Geko/point_approval.png)](http://dev.geekoracle.com/wiki_images/Geko/point_approval.png)
-
 ## Point Events
 
 [![Point Event Listing](http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png)](http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png)
@@ -32,6 +26,15 @@ In a hypothetical scenario, a user earns points by submitting a story. The metad
 In a hypothetical scenario, a user may earn points by voting once per day.
 * __Arbitrary Points__ - _(checkbox)_ Award a variable number of points to the user.
 * __Deduct Points__ - _(checkbox)_ The point value is deducted from the user instead.
+
+## Point Status
+
+Points that require approval will have an initial status of "Not Reviewed". It can the be marked as either "Approved" or "Denied". 
+Only "Approved" points and points not requiring approval will be counted towards the users total points.
+
+[![Point Listing](http://dev.geekoracle.com/wiki_images/Geko/point_listing.png)](http://dev.geekoracle.com/wiki_images/Geko/point_listing.png)
+
+[![Point Approval](http://dev.geekoracle.com/wiki_images/Geko/point_approval.png)](http://dev.geekoracle.com/wiki_images/Geko/point_approval.png)
 
 ## Awarding/Deducting Points
 
