@@ -7,6 +7,7 @@ Welcome to the Geko wiki!
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
 	* [Working with Post and Page Attachments](wiki/Working with Post and Page Attachments)
+	* [Populate a Form](wiki/Populate a Form)
 * [Entity and Query Classes](wiki/Entity and Query Classes)
 * [Management Classes](wiki/Management Classes)
 * [Enumerations](wiki/Enumerations)
