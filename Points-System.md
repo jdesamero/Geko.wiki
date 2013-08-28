@@ -11,7 +11,7 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 
 ## Point Events
 
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" width="200" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" width="200" /></a> |
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" width="277" /></a> |
 | --- | --- |
 | Listing Page | Details Page |
 
