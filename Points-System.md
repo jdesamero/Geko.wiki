@@ -15,6 +15,8 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 | --- | --- |
 | -> Listing Page <- | -> Details Page <- |
 
+-> Listing Page <-
+
 Description of point event options:
 
 * __Value__ - _(int)_ _(text field)_ Number of points earned for the particular event
