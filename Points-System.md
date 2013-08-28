@@ -37,17 +37,25 @@ In a hypothetical scenario, a user may earn points by voting once per day.
 Points that require approval will have an initial status of "Not Reviewed". It can the be marked as either "Approved" or "Denied". 
 Only "Approved" points and points not requiring approval will be counted towards the users total points.
 
+<center>
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_listing.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_approval.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_approval.png" width="277" /></a> |
 | :---: | :---: |
 | __Listing Page__ | __Approval Page__ |
+
+</center>
 
 ## Awarding/Deducting Points
 
 Awarding/deducting points to/from a user can be done manually, via the Wordpress admin backend, or programatically.
 
+<center>
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png" width="277" /></a> |
 | :---: |
 | __Point Adjustments__ |
+
+</center>
 
 Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user programatically. The method 
 takes an associative array as an argument, with the following possible values:
