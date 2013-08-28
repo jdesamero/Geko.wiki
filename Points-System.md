@@ -62,6 +62,7 @@ $oPtMng = Geko_Wp_Point_Manage::getInstance();
 $aPoints = array(
 	'user_id' => ... ,
 	'point_event_slug' => ... ,
+	'point_value' => ... ,
 	'meta' => array( ... )
 );
 
