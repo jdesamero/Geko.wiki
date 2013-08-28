@@ -41,7 +41,9 @@ Only "Approved" points and points not requiring approval will be counted towards
 
 Awarding/deducting points to/from a user can be done manually, via the Wordpress admin backend, or programatically.
 
-[![Point Adjustments](http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png)](http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png)
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_adjustments.png" width="277" /></a> |
+| :---: |
+| Point Adjustments |
 
 Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user programatically. The method 
 takes an associative array as an argument, with the following possible values:
