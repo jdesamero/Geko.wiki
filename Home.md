@@ -11,4 +11,5 @@ Welcome to the Geko wiki!
 * [Entity and Query Classes](wiki/Entity and Query Classes)
 * [Management Classes](wiki/Management Classes)
 * [Enumerations](wiki/Enumerations)
+* [Email Notifications](wiki/Email Notifications)
 * [Points System](wiki/Points System)
