@@ -18,6 +18,19 @@ The email notification system API is handled by the `Geko_Wp_EmailMessage*` clas
 
 </center>
 
+## Formatting
+
+The email notification can be formatted as plain text, HTML, or both. When using the HTML option, line breaks (`<br />`) and paragraph (`<p></p>`) tags are applied automatically. But if you want to explicitly set line breaks and paragraph tags, then check the "Body HTML is Raw" option and not auto-formatting will be applied.
+
+<center>
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" width="277" /></a> |
+| :---: |
+| __Select Plain Text or HTML Formatting__ |
+
+</center>
+
+
 ## Sending Notifications
 
 ```php
@@ -113,20 +126,6 @@ $oDeliverMail->addRecipients( array(
 ) );
 
 ```
-
-
-
-## Formatting
-
-The email notification can be formatted as plain text, HTML, or both. When using the HTML option, line breaks (`<br />`) and paragraph (`<p></p>`) tags are applied automatically. But if you want to explicitly set line breaks and paragraph tags, then check the "Body HTML is Raw" option and not auto-formatting will be applied.
-
-<center>
-
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" width="277" /></a> |
-| :---: |
-| __Select Plain Text or HTML Formatting__ |
-
-</center>
 
 ## Placeholder Replacements
 
