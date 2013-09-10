@@ -165,6 +165,7 @@ Below is a list of some auto-placeholders:
 
 |
 | --- | --- |
+| a | b |
 
 </td></tr></table>
 
