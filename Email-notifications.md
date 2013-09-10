@@ -31,46 +31,6 @@ The email notification can be formatted as plain text, HTML, or both. When using
 </center>
 
 
-## Sending Notifications
-
-```php
-<?php
-...
-
-try {
-	
-	// values for $sEmail, $sFirstName and $sLastName might come from a form submission
-	$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( 'activate-account-notification' );
-	$oDeliverMail
-		->addRecipient( $sEmail, $sFirstName . ' ' . $sLastName )
-		->setMergeParams( array(
-			'first_name' => $sFirstName,
-			'last_name' => $sLastName,
-			'activation_link' => get_bloginfo( 'url' ) . '/login/activate-account/?key=' . $sActivationKey
-		) )
-		->send()
-	;
-	
-	$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( 'admin-user-register-notification' );
-	$oDeliverMail
-		->setMergeParams( array(
-			'user_profile_link' => get_bloginfo( 'url' ) . '/wp-admin/user-edit.php?user_id=' . $iUserId
-		) )
-		->send()
-	;
-	
-	// emails were sent okay
-	...
-	
-} catch ( Zend_Mail_Transport_Exception $e ) {
-	
-	// failed to send emails
-	...
-	
-}
-
-```
-
 ## Recipients
 
 Recipients of the notification can be set in two ways: 1) from the management interface, and 2) programmatically.
@@ -179,3 +139,72 @@ $oDeliverMail->setMergeParams( array(
 ```
 
 __NOTE:__ The beginning and ending hash marks should not be included when using the `setMergeParam()` or `setMergeParams()` function.
+
+## Sending the Notification
+
+Once the recipients and placeholders have been set up, the `send()` method can be called on the `Geko_Wp_EmailMessage_Delivery` instance to send out the notification.
+
+```php
+<?php
+...
+
+$oDeliverMail->send();
+
+```
+
+An exception will be triggered if the notification cannot be sent.
+
+```php
+<?php
+...
+
+try {
+	$oDeliverMail->send();
+} catch ( Exception $e ) {
+	// failed to send notification
+}
+
+```
+
+## A Full Example
+
+Below is a full example showing two notification messages being sent, one to the person filling up a hypothetical form, and the other notifying an admin that someone just registered.
+
+```php
+<?php
+...
+
+try {
+	
+	// values for $sEmail, $sFirstName and $sLastName might come from a form submission
+	$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( 'activate-account-notification' );
+	$oDeliverMail
+		->addRecipient( $sEmail, $sFirstName . ' ' . $sLastName )
+		->setMergeParams( array(
+			'first_name' => $sFirstName,
+			'last_name' => $sLastName,
+			'activation_link' => get_bloginfo( 'url' ) . '/login/activate-account/?key=' . $sActivationKey
+		) )
+		->send()
+	;
+	
+	$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( 'admin-user-register-notification' );
+	$oDeliverMail
+		->setMergeParams( array(
+			'user_profile_link' => get_bloginfo( 'url' ) . '/wp-admin/user-edit.php?user_id=' . $iUserId
+		) )
+		->send()
+	;
+	
+	// emails were sent okay
+	...
+	
+} catch ( Zend_Mail_Transport_Exception $e ) {
+	
+	// failed to send emails
+	...
+	
+}
+
+```
+
