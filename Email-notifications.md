@@ -113,7 +113,7 @@ The email notification can be formatted as plain text, HTML, or both. When using
 
 ## Placeholder Replacements
 
-Placeholder values can used in the subject and body fields of the email notification.
+Placeholder values can used in the subject and body fields of the email notification. A placeholder begins with two hash symbols, followed by the placeholder name, and then ends with two hash symbols (eg: `##placeholder_name##`).
 
 <center>
 
