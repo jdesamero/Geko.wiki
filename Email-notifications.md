@@ -62,7 +62,7 @@ try {
 
 Recipients of the notification can be set in two ways: 1) from the management interface, and 2) programmatically.
 
-Setting the "default recipients" via the management interface is used when the intended recipients of the notification is known and constant, such as for admin notifications. This is done by calling the `addRecipient()` on the `Geko_Wp_EmailMessage_Delivery` instance.
+Setting the "default recipients" via the management interface is used when the intended recipients of the notification is known and constant, such as for admin notifications. This is done by calling the `addRecipient()` or `addRecipients()` on the `Geko_Wp_EmailMessage_Delivery` instance.
 
 <center>
 
@@ -139,3 +139,43 @@ Placeholder values can used in the subject and body fields of the email notifica
 | __Specify Placeholder Values__ |
 
 </center>
+
+The value can then be set by calling the `setMergeParam()` or `setMergeParams()` method on the `Geko_Wp_EmailMessage_Delivery` instance.
+
+```php
+<?php
+...
+
+$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( ... );
+$oDeliverMail->setMergeParam( 'first_name', 'John' );
+
+```
+
+The object instance implements a _fluent interface_, and multiple recipients can be added as follows:
+
+```php
+<?php
+...
+
+$oDeliverMail
+	->setMergeParam( 'first_name', 'John' )
+	->setMergeParam( 'last_name', 'Smith' )
+	->setMergeParam( 'city', 'Toronto' )
+;
+
+```
+
+The `setMergeParams()` method takes an associative array as an argument, so you can easily specify an arbitrary number of values.
+
+```php
+<?php
+...
+
+$oDeliverMail->setMergeParams( array(
+	'first_name' => 'John',
+	'last_name' => 'Smith',
+	'city' => 'Toronto'
+) );
+
+```
+
