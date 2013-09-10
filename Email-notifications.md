@@ -144,6 +144,8 @@ __NOTE:__ The beginning and ending hash marks should not be included when using 
 
 Below is a list of some auto-placeholders:
 
+<table><tr><td>
+
 * `__sender_email`
 * `__sender_name`
 * `__recipient_email`
@@ -151,12 +153,18 @@ Below is a list of some auto-placeholders:
 * `__bloginfo_url`
 * `__bloginfo_name`
 * `__bloginfo_description`
+
+</td><td>
+
 * `__bloginfo_admin_email`
 * `__bloginfo_stylesheet_url`
 * `__bloginfo_stylesheet_directory`
 * `__bloginfo_template_url`
 * `__bloginfo_template_directory`
 * `__bloginfo_server`
+
+</td></tr></table>
+
 
 ## Sending the Notification
 
