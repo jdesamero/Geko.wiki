@@ -115,5 +115,10 @@ The email notification can be formatted as plain text, HTML, or both. When using
 
 Placeholder values can used in the subject and body fields of the email notification.
 
-`##placeholder##`
+<center>
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_placeholders.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_placeholders.png" width="277" /></a> |
+| :---: |
+| __Specify Placeholder Values__ |
+
+</center>
