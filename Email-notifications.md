@@ -144,28 +144,26 @@ __NOTE:__ The beginning and ending hash marks should not be included when using 
 
 Below is a list of some auto-placeholders:
 
-|
-
-* `__sender_email`
-* `__sender_name`
-* `__recipient_email`
-* `__recipient_name`
-* `__bloginfo_url`
-* `__bloginfo_name`
-* `__bloginfo_description`
-
-|
-
-* `__bloginfo_admin_email`
-* `__bloginfo_stylesheet_url`
-* `__bloginfo_stylesheet_directory`
-* `__bloginfo_template_url`
-* `__bloginfo_template_directory`
-* `__bloginfo_server`
-
-|
-| --- | --- |
-
+<table><tr><td>
+<ul>
+<li>`__sender_email`</li>
+<li>`__sender_name`</li>
+<li>`__recipient_email`</li>
+<li>`__recipient_name`</li>
+<li>`__bloginfo_url`</li>
+<li>`__bloginfo_name`</li>
+<li>`__bloginfo_description`</li>
+</ul>
+</td><td>
+<ul>
+<li>`__bloginfo_admin_email`</li>
+<li>`__bloginfo_stylesheet_url`</li>
+<li>`__bloginfo_stylesheet_directory`</li>
+<li>`__bloginfo_template_url`</li>
+<li>`__bloginfo_template_directory`</li>
+<li>`__bloginfo_server`</li>
+</ul>
+</td></tr></table>
 
 ## Sending the Notification
 
