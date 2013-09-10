@@ -2,7 +2,7 @@
 
 <center>
 
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_details.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" width="277" /></a> |
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_listing.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_details.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_details.png" width="277" /></a> |
 | :---: | :---: |
 | __Listing Page__ | __Details Page__ |
 
