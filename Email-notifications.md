@@ -101,7 +101,7 @@ $oDeliverMail
 
 ## Formatting
 
-The email notification can be formatted as plain text, HTML, or both. When using the HTML option, line breaks (&lt;br /&gt;) and paragraph (&lt;p&gt;&lt;/p&gt;) tags are applied automatically. But if you want to explicitly set line breaks and paragraph tags, then check the "Body HTML is Raw" option and not auto-formatting will be applied.
+The email notification can be formatted as plain text, HTML, or both. When using the HTML option, line breaks (`&lt;br /&gt;`) and paragraph (`&lt;p&gt;&lt;/p&gt;`) tags are applied automatically. But if you want to explicitly set line breaks and paragraph tags, then check the "Body HTML is Raw" option and not auto-formatting will be applied.
 
 <center>
 
