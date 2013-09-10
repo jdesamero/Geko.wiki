@@ -140,6 +140,24 @@ $oDeliverMail->setMergeParams( array(
 
 __NOTE:__ The beginning and ending hash marks should not be included when using the `setMergeParam()` or `setMergeParams()` function.
 
+### Auto-Placeholders
+
+Below is a list of some auto-placeholders:
+
+* `__sender_email`
+* `__sender_name`
+* `__recipient_email`
+* `__recipient_name`
+* `__bloginfo_url`
+* `__bloginfo_name`
+* `__bloginfo_description`
+* `__bloginfo_admin_email`
+* `__bloginfo_stylesheet_url`
+* `__bloginfo_stylesheet_directory`
+* `__bloginfo_template_url`
+* `__bloginfo_template_directory`
+* `__bloginfo_server`
+
 ## Sending the Notification
 
 Once the recipients and placeholders have been set up, the `send()` method can be called on the `Geko_Wp_EmailMessage_Delivery` instance to send out the notification.
