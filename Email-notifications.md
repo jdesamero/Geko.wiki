@@ -75,7 +75,7 @@ try {
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" width="277" /></a> |
 | :---: |
-| __Default Recipients__ |
+| __Select Plain Text or HTML Formatting__ |
 
 </center>
 
