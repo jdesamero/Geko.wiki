@@ -60,6 +60,10 @@ try {
 
 ## Recipients
 
+Recipients of the notification can be set in two ways: 1) from the management interface, and 2) programmatically.
+
+Setting the _default recipients_ via the management interface is used when the intended recipients of the notification is known and constant, such as for admin notifications. This is done by calling the `addRecipient()` on the `Geko_Wp_EmailMessage_Delivery` instance.
+
 <center>
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_default_recipients.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_default_recipients.png" width="277" /></a> |
@@ -68,6 +72,7 @@ try {
 
 </center>
 
+The programmatic method is used when the recipient is not known beforehand, such as for welcome and registration notifications.
 
 ## Formatting
 
