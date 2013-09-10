@@ -4,7 +4,7 @@
 
 try {
 	
-	// values for $sEmail, $sFirstName and $sLastName might come from a form
+	// values for $sEmail, $sFirstName and $sLastName might come from a form submission
 	$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( 'activate-account-notification' );
 	$oDeliverMail
 		->addRecipient( $sEmail, $sFirstName . ' ' . $sLastName )
