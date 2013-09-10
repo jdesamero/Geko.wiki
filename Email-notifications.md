@@ -178,3 +178,4 @@ $oDeliverMail->setMergeParams( array(
 
 ```
 
+__NOTE:__ The beginning and ending hash marks should not be included when using the `setMergeParam()` or `setMergeParams()` function.
