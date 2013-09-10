@@ -60,8 +60,13 @@ try {
 
 ## Setting-up Recipients
 
-_(content to come)_
+<center>
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_default_recipients.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_default_recipients.png" width="277" /></a> |
+| :---: |
+| __Default Recipients__ |
+
+</center>
 
 ## Setting-up Formatting
 
