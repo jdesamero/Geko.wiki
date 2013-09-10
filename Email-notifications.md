@@ -144,24 +144,24 @@ __NOTE:__ The beginning and ending hash marks should not be included when using 
 
 Below is a list of some auto-placeholders:
 
-<table><tr><td>
+<table><tr><td valign="top">
 <ul>
-<li>`__sender_email`</li>
-<li>`__sender_name`</li>
-<li>`__recipient_email`</li>
-<li>`__recipient_name`</li>
-<li>`__bloginfo_url`</li>
-<li>`__bloginfo_name`</li>
-<li>`__bloginfo_description`</li>
+<li><pre>__sender_email</pre></li>
+<li><pre>__sender_name</pre></li>
+<li><pre>__recipient_email</pre></li>
+<li><pre>__recipient_name</pre></li>
+<li><pre>__bloginfo_url</pre></li>
+<li><pre>__bloginfo_name</pre></li>
+<li><pre>__bloginfo_description</pre></li>
 </ul>
-</td><td>
+</td><td valign="top">
 <ul>
-<li>`__bloginfo_admin_email`</li>
-<li>`__bloginfo_stylesheet_url`</li>
-<li>`__bloginfo_stylesheet_directory`</li>
-<li>`__bloginfo_template_url`</li>
-<li>`__bloginfo_template_directory`</li>
-<li>`__bloginfo_server`</li>
+<li><pre>__bloginfo_admin_email</pre></li>
+<li><pre>__bloginfo_stylesheet_url</pre></li>
+<li><pre>__bloginfo_stylesheet_directory</pre></li>
+<li><pre>__bloginfo_template_url</pre></li>
+<li><pre>__bloginfo_template_directory</pre></li>
+<li><pre>__bloginfo_server</pre></li>
 </ul>
 </td></tr></table>
 
