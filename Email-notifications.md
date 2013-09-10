@@ -62,7 +62,7 @@ try {
 
 Recipients of the notification can be set in two ways: 1) from the management interface, and 2) programmatically.
 
-Setting the _default recipients_ via the management interface is used when the intended recipients of the notification is known and constant, such as for admin notifications. This is done by calling the `addRecipient()` on the `Geko_Wp_EmailMessage_Delivery` instance.
+Setting the "default recipients" via the management interface is used when the intended recipients of the notification is known and constant, such as for admin notifications. This is done by calling the `addRecipient()` on the `Geko_Wp_EmailMessage_Delivery` instance.
 
 <center>
 
@@ -85,7 +85,7 @@ $oDeliverMail->addRecipient( $sEmail, $sFullName );
 
 ```
 
-The object instance implements a fluent interface, and multiple recipients can be added as follows:
+The object instance implements a _fluent interface_, and multiple recipients can be added as follows:
 
 ```php
 <?php
@@ -110,4 +110,10 @@ The email notification can be formatted as plain text, HTML, or both. When using
 | __Select Plain Text or HTML Formatting__ |
 
 </center>
+
+## Placeholder Replacements
+
+Placeholder values can used in the subject and body fields of the email notification.
+
+`##placeholder##`
 
