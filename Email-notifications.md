@@ -58,7 +58,7 @@ try {
 
 ```
 
-## Setting-up Recipients
+## Recipients
 
 <center>
 
@@ -68,8 +68,14 @@ try {
 
 </center>
 
-## Setting-up Formatting
 
-_(content to come)_
+## Formatting
 
+<center>
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/email_notification_formatting.png" width="277" /></a> |
+| :---: |
+| __Default Recipients__ |
+
+</center>
 
