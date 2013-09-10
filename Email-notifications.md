@@ -99,6 +99,23 @@ $oDeliverMail
 
 ```
 
+The `addRecipients()` method takes an array as an argument, so you can easily specify an arbitrary number of recipients.
+
+```php
+<?php
+...
+
+$oDeliverMail->addRecipients( array(
+	array( $sEmail1, $sFullName1 ),
+	array( $sEmail2, $sFullName2 ),
+	array( $sEmail3, $sFullName3 ),
+	$sEmail4				// email only, no name
+) );
+
+```
+
+
+
 ## Formatting
 
 The email notification can be formatted as plain text, HTML, or both. When using the HTML option, line breaks (`<br />`) and paragraph (`<p></p>`) tags are applied automatically. But if you want to explicitly set line breaks and paragraph tags, then check the "Body HTML is Raw" option and not auto-formatting will be applied.
