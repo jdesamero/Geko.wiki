@@ -74,6 +74,31 @@ Setting the _default recipients_ via the management interface is used when the i
 
 The programmatic method is used when the recipient is not known beforehand, such as for welcome and registration notifications.
 
+```php
+<?php
+...
+
+$oDeliverMail = new Geko_Wp_EmailMessage_Delivery( 'activate-account-notification' );
+$oDeliverMail->addRecipient( $sEmail, $sFullName );
+
+// $sFullName can be omitted
+
+```
+
+The object instance implements a fluent interface, and multiple recipients can be added as follows:
+
+```php
+<?php
+...
+
+$oDeliverMail
+	->addRecipient( $sEmail1, $sFullName1 )
+	->addRecipient( $sEmail2, $sFullName2 )
+	->addRecipient( $sEmail3, $sFullName3 )
+;
+
+```
+
 ## Formatting
 
 <center>
