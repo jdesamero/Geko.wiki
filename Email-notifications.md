@@ -144,8 +144,7 @@ __NOTE:__ The beginning and ending hash marks should not be included when using 
 
 Below is a list of some auto-placeholders:
 
-<table><tr><td>
-
+|
 
 * `__sender_email`
 * `__sender_name`
@@ -155,9 +154,7 @@ Below is a list of some auto-placeholders:
 * `__bloginfo_name`
 * `__bloginfo_description`
 
-
-</td><td>
-
+|
 
 * `__bloginfo_admin_email`
 * `__bloginfo_stylesheet_url`
@@ -166,6 +163,8 @@ Below is a list of some auto-placeholders:
 * `__bloginfo_template_directory`
 * `__bloginfo_server`
 
+|
+| --- | --- |
 
 </td></tr></table>
 
