@@ -35,3 +35,6 @@ Some French guy said:
 
 ~~Mistaken text.~~
 
+	var oSome = function() {
+		return false;
+	};
