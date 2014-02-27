@@ -19,12 +19,9 @@ This is a test
 | 3 | Grape | Purple |
 
 
-== Level 2 ==
+## Level 2
 
-=== Level 3 ===
+### Level 3
 
-==== Level 4 ====
+#### Level 4
 
-===== Level 5 =====
-
-====== Level 6 ======
