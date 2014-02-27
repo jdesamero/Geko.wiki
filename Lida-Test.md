@@ -4,6 +4,12 @@ This is a test
 * Banana
 * Orange
 
+<ul>
+<li>Apple</li>
+<li>Apple</li>
+<li>Apple</li>
+</ul>
+
 <center>
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_details.png" width="277" /></a> |
