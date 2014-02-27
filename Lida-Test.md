@@ -12,8 +12,8 @@ This is a test
 
 </center>
 
-| Fruit | Color |
-| :---: | :---: |
-| Apple | Red |
-| Lemon | Yellow |
-| Grape | Purple |
+| Col | Fruit | Color |
+| :---: | :---: | :---: |
+| 1 | Apple | Red |
+| 2 | Lemon | Yellow |
+| 3 | Grape | Purple |
