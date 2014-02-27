@@ -2,7 +2,7 @@ The Geko Core Plugin contains shared libraries/code for other Geek Oracle themes
 where PHP classes prefixed with `Geko*` can be found, as well as a number of correspoding jQuery plugins. 
 It also includes a number of third-party libraries/code in which the Geko Core Plugin depends on. This 
 includes: Zend Framework, phpQuery, some PEAR libraries, Javascript files (lots of jQuery plugins), and 
-CSS files.
+CSS files. This is new content.
 
 [![Geko Core Plugin Activation](http://dev.geekoracle.com/wiki_images/Geko/geko_core_plugin.jpg)](http://dev.geekoracle.com/wiki_images/Geko/geko_core_plugin.jpg)
 
