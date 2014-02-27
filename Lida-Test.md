@@ -35,6 +35,16 @@ Some French guy said:
 
 ~~Mistaken text.~~
 
+This is Javascript:
+
 	var oSome = function() {
 		return false;
 	};
+
+This is PHP
+
+	$sTitle = 'This is a test';
+	foreach ( $aFoo as $oBar ) {
+		$oBar->doStuff();
+		$oBar->doMoreStuff();
+	}
