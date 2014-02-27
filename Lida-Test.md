@@ -32,3 +32,6 @@ Some stuff
 Some French guy said:
 
 > Pardon my french
+
+~~Mistaken text.~~
+
