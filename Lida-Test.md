@@ -48,3 +48,15 @@ This is PHP
 		$oBar->doStuff();
 		$oBar->doMoreStuff();
 	}
+
+
+
+```php
+
+$sTitle = 'This is a test';
+foreach ( $aFoo as $oBar ) {
+	$oBar->doStuff();
+	$oBar->doMoreStuff();
+}
+
+```
