@@ -18,6 +18,11 @@ This is a test
 | 2 | Lemon | Yellow |
 | 3 | Grape | Purple |
 
+| First Name | Last Name |
+| ---------- | --------- |
+|   Lida     | Jabbari   |
+|   Karen    | Read      |
+
 
 ## Level 2
 
