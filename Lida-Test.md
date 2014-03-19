@@ -1,5 +1,5 @@
 This is a test
-~~SADNESS~~
+~~TODAY~~
 * Apple
 * Banana
 * Orange
