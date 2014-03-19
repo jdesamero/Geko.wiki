@@ -61,6 +61,15 @@ foreach ( $aFoo as $oBar ) {
 
 ```
 
+Here's an example:
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
+
 
 
 Back to [Home](/jdesamero/Geko/wiki)
