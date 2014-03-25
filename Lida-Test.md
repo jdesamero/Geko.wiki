@@ -82,7 +82,7 @@ Back to [Home](/jdesamero/Geko/wiki)
 
 ## How to Clone a Wordpress Dev Site in 8 Steps
 
-In order to clone a wordpress dev site for use in another location, firs you need to connect to your terminal and then follow the *8* quick steps:
+In order to clone a wordpress dev site for use in another location, firs you need to connect to your terminal and then follow the **8** quick steps:
 
 1. **_Step1 (Dump Database)_**
 
