@@ -102,8 +102,9 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 1. **_Step2 ( Copy Directories )_**
 
 
-First of all go to your destination path which is `/destination.geekoracle.com/destination.geekoracle.com`
-and then run this command:
-```
-cp -R /var/www/vhosts/geekoracle.com/dev.geekoracle.com/template geko
-```
+   First of all go to your destination path which is `/destination.geekoracle.com/destination.geekoracle.com`
+   and then run this command:
+
+   ```
+   cp -R /var/www/vhosts/geekoracle.com/dev.geekoracle.com/template geko
+   ```
