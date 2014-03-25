@@ -90,6 +90,7 @@ You have to go to your source path which is `/var/www/vhosts/geekoracle.com/dev.
 [root@mt2 template]# /var/www/bin/wordpress.sh.php -s dumpdb
 ```
 
+By running this command you will have a file like `wpgeekoracle_dev_template.2014-03-25.sql` in your source path, so if you are still in your path, by `ls` command you will easily find the file.
 
 
 
