@@ -82,10 +82,10 @@ Back to [Home](/jdesamero/Geko/wiki)
 
 ## How to Clone a Wordpress Dev Site in 8 Steps
 
-Connect to your terminal and follow the steps:
+In order to clone a wordpress dev site for use in another location, firs you need to connect to your terminal and then follow the 8 quick steps:
 
 ###Step1 (Dump Database)
-You have to go to the your source path which is '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template' then do the following command:
+You have to go to your source path which is `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template` then do the following command:
 ```
 [root@mt2 template]# /var/www/bin/wordpress.sh.php -s dumpdb
 ```
