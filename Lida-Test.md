@@ -103,5 +103,4 @@ First of all go to your destination path which is `/destination.geekoracle.com/d
 and then run this command:
 ```
 cp -R /var/www/vhosts/geekoracle.com/dev.geekoracle.com/template geko
-
 ```
