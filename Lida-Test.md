@@ -171,8 +171,9 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    Finally:
 
    ```
-   /var/www/bin/wordpress.sh.php -s migratedb -f '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template' -f 'http://dev.geekoracle.com/template' -t '/var/www/vhosts/lida.geekoracle.com/lida.geekoracle.com/geko' -t 'http://lida.geekoracle.com/geko'
-
+   /var/www/bin/wordpress.sh.php -s migratedb \
+      -f '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template' -f 'http://dev.geekoracle.com/template' \
+      -t '/var/www/vhosts/lida.geekoracle.com/lida.geekoracle.com/geko' -t 'http://lida.geekoracle.com/geko'
    ```
 
 1. **_Step6 ( Remove Dump File )_**
