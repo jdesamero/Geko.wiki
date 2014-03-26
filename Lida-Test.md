@@ -115,8 +115,25 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 1. **_Step3 ( Edit Config file )_**
 
 
-   You will need to make some changes in config file, so you have to go to your destination path which is     `/destination.geekoracle.com/destination.geekoracle.com/geko`, and then edit your config file which is `wp-   config.php` 
+   You will need to make some changes in config file, so you have to go to your destination path which is     `/destination.geekoracle.com/destination.geekoracle.com/geko`, and then edit your config file which is `wp-config.php` 
 
    ```
    nano wp-config.php
    ```
+   and then make the following changes in the file:
+
+   ```
+   define('DB_NAME', 'Your DB Name'); 
+   ```
+
+   and then you need to put your database username:
+
+   ```
+   define('DB_USER', 'Your DB Username');
+   ```
+   and then you need to put your database password:
+
+   ```
+   define('DB_PASSWORD', 'Your DB Password');
+   ```
+   Then you can save your changes by `CTRL+X`
