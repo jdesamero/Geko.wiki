@@ -248,3 +248,12 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    scp proressive.tar.bz2 root@mt2.geekoracle.com:
    ```
    By running this command you can see that `proressive.tar.bz2` will be transfered to the destination server    which is `root@mt2.geekoracle.com`. `:` means that transfer the file to the home directory in the    destination server. It is better to have two terminals opened at the same time, one for source server and the    other one for destination server.
+
+1. **_Step4 ( UnZip Your File )_**
+
+
+   while you are in your destination terminal, run this command:
+
+   ```
+   tar -jxvf progressive.tar.bz2
+   ```
