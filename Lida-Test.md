@@ -227,7 +227,7 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    /var/www/bin/wordpress.sh.php -s dumpdb
    ```
 
-   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls` command you will easily find the file.
+   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls -lh` command you will easily find the file.
 
 
 1. **_Step2 ( Copy Directories )_**
