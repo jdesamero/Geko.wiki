@@ -111,3 +111,12 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
    By running this command you will copy directories recursively in your destination and in a new folder of            `geko`
    
+
+1. **_Step3 ( Edit Config file )_**
+
+
+   You will need to make some changes in config file, so you have to go to your destination path which is     `/destination.geekoracle.com/destination.geekoracle.com/geko`, and then edit your config file which is `wp-   config.php` 
+
+   ```
+   nano wp-config.php
+   ```
