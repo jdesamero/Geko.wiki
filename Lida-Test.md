@@ -206,3 +206,29 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
 </center>
 
+## How to Clone a Site in Different Servers
+
+In order to clone a site which is in a source server to a new destination server, firs you need to find the primary domain of your site and its path and then you need to connect to your source server by a terminal and then follow the **8** quick steps:
+
+For instance:
+From : 
+Source Server  http://website1.com   /var/www/vhosts/primary.domain1/second.domain1
+To:  
+Destination Server  http://website2.com   /var/www/vhosts/primary.domain2/second.domain2
+
+1. **_Step1 (Dump Database)_**
+
+
+   You have to go to your source path which is `/var/www/vhosts/primary.domain1/second.domain1` 
+
+   then do the following command:
+
+   ```
+   /var/www/bin/wordpress.sh.php -s dumpdb
+   ```
+
+   By running this command you will have a file like `wpgeekoracle_dev_template.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls` command you will easily find the file.
+
+
+1. **_Step2 ( Copy Directories )_**
+
