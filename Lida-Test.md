@@ -150,7 +150,7 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
    By means of this command `wpgeekoracle-dev-template.date.sql` will be copied in your destination path.
 
-1. **_Step6 ( Migrate Database )_**
+1. **_Step5 ( Migrate Database )_**
 
 
    ```
@@ -180,4 +180,20 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
    ```
    rm wpgeekoracle-dev-template.date.sql
+   ```
+
+1. **_Step7 ( Clone Theme )_**
+
+   It is better to clone your base theme, inorder to do that just run the following command:
+   
+   ```
+   /var/www/bin/migrate_geko.sh.php -s clone -c '' -n '' -p ''
+   ```
+
+1. **_Step8 ( Allocate Authority )_**
+
+   To give the authority, you need to run the following command:
+   
+   ```
+   chown -R ljabbari:psaserv geko
    ```
