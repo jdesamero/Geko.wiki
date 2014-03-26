@@ -257,3 +257,33 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    ```
    tar -jxvf progressive.tar.bz2
    ```
+   By running this command, you will see a folder of `progressivenutritional.com` in home directory.
+
+1. **_Step5 ( Change the path to our Destination )_**
+
+
+   Now we change our path to our destination which is `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/`, but if you do `ls` you will see that we have already have a folder with the name of `progressive`, so we have to rename this folder to `progressive_old` by running this command:
+
+   ```
+   mv progressive progressive_old
+   ```
+1. **_Step6 ( Move files to our Destination )_**
+
+
+   We have to change our path to `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` and then run this command:
+
+   ```
+   mv /root/progressivenutritunal.com progressive
+   ```
+   By running this command all the files in `progressivenutritunal.com` in root will be moved to the folder progresive in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` 
+
+1. **_Step7 ( Change the Config file )_**
+
+   
+   
+
+
+
+
+
+
