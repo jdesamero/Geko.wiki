@@ -137,3 +137,19 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    define('DB_PASSWORD', 'Your DB Password');
    ```
    Then you can save your changes by `CTRL+X`
+
+1. **_Step5 ( Copy Database )_**
+
+
+   While you are in your destination path which is    `/destination.geekoracle.com/destination.geekoracle.com/geko`
+   , run this command:
+   
+   ```
+   /var/www/bin/wordpress.sh.php -s copydb -f 1
+   ```
+
+   By means of this command `wpgeekoracle-dev-template-date.sql` will be copied in your destination path.
+
+1. **_Step6 ( Migrate Database )_**
+
+
