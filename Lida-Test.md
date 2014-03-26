@@ -212,14 +212,14 @@ In order to clone a site which is in a source server to a new destination server
 
 For instance:
 From : 
-Source Server  http://website1.com   /var/www/vhosts/primary.domain1/second.domain1
+mt1  http://progressivenutritional.com   /var/www/vhosts/absituation.com/progressivenutritional.com
 To:  
-Destination Server  http://website2.com   /var/www/vhosts/primary.domain2/second.domain2
+mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive
 
 1. **_Step1 (Dump Database)_**
 
 
-   You have to go to your source path which is `/var/www/vhosts/primary.domain1/second.domain1` 
+   You have to go to your source path which is `/var/www/vhosts/absituation.com/progressivenutritional.com` 
 
    then do the following command:
 
@@ -227,7 +227,7 @@ Destination Server  http://website2.com   /var/www/vhosts/primary.domain2/second
    /var/www/bin/wordpress.sh.php -s dumpdb
    ```
 
-   By running this command you will have a file like `wpgeekoracle_dev_template.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls` command you will easily find the file.
+   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls` command you will easily find the file.
 
 
 1. **_Step2 ( Copy Directories )_**
