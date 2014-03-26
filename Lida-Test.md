@@ -227,8 +227,16 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    /var/www/bin/wordpress.sh.php -s dumpdb
    ```
 
-   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls -lh` command you will easily find the file.
+   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls -lh` command you will easily find the file. As you can see this file is a big file. For the big files it's not good to use cat to display the file.
 
 
-1. **_Step2 ( Copy Directories )_**
+1. **_Step2 ( Make a Zip File )_**
+
+
+   Inorder to make a zip file of the folder containing your dump file, you need to go one step back, so while we are in `/var/www/vhosts/absituation.com`, we can make a zip file of folder `progressivenutritional.com` by running the following command:
+
+   ```
+   tar -jcvf progressive.tar.bz2 progressivenutritional.com
+   ```
+   
 
