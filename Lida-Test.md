@@ -306,8 +306,9 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    While we are in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive` run this command:
  
    ```
-   /var/www/bin/wordpress.sh.php -s migratedb -f '/var/www/vhosts/absituation.com/
-progressivenutritional.com' -f 'http://progressivenutritional.com' -t '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive' -t 'http://dev.geekoracle.com/progressive'
+   /var/www/bin/wordpress.sh.php -s migratedb \
+      -f '/var/www/vhosts/absituation.com/progressivenutritional.com' -f 'http://progressivenutritional.com' \
+      -t '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive' -t 'http://dev.geekoracle.com/progressive'
    ```
 
 1. **_Step10 ( Check the New Site and Remove Dump File )_**
