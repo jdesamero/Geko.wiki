@@ -108,3 +108,6 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    ```
    cp -R /var/www/vhosts/geekoracle.com/dev.geekoracle.com/template geko
    ```
+
+   By running this command, you will copy directories recursively in your destination and in a new folder of            `geko`
+   
