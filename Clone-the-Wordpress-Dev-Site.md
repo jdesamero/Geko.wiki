@@ -1,0 +1,126 @@
+## How to Clone a Wordpress Dev Site in 8 Steps
+
+In order to clone a wordpress dev site for use in another location, firs you need to connect to your server by a terminal and then follow the **8** quick steps:
+
+
+1. **_Step1 (Dump Database)_**
+
+
+   You have to go to your source path which is `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template` 
+
+   then do the following command:
+
+   ```
+   [root@mt2 template]# /var/www/bin/wordpress.sh.php -s dumpdb
+   ```
+
+   By running this command you will have a file like `wpgeekoracle_dev_template.2014-03-25.sql` in your source                    path, so if you are still in your path, by `ls` command you will easily find the file.
+
+
+1. **_Step2 ( Copy Directories )_**
+
+
+   While you are in your destination path which is `/destination.geekoracle.com/destination.geekoracle.com`
+   , run this command:
+
+   ```
+   cp -R /var/www/vhosts/geekoracle.com/dev.geekoracle.com/template geko
+   ```
+
+   By running this command you will copy directories recursively in your destination and in a new folder of            `geko`
+   
+
+1. **_Step3 ( Edit Config file )_**
+
+
+   You will need to make some changes in config file, so you have to go to your destination path which is     `/destination.geekoracle.com/destination.geekoracle.com/geko`, and then edit your config file which is `wp-config.php` 
+
+   ```
+   nano wp-config.php
+   ```
+   and then make the following changes in the file:
+
+   ```
+   define('DB_NAME', 'Your DB Name'); 
+   ```
+
+   and then you need to put your database username:
+
+   ```
+   define('DB_USER', 'Your DB Username');
+   ```
+   and then you need to put your database password:
+
+   ```
+   define('DB_PASSWORD', 'Your DB Password');
+   ```
+   Then you can save your changes by `CTRL+X`
+
+1. **_Step4 ( Copy Database )_**
+
+
+   While you are in your destination path which is    `/destination.geekoracle.com/destination.geekoracle.com/geko`
+   , run this command:
+   
+   ```
+   /var/www/bin/wordpress.sh.php -s copydb -f 1
+   ```
+
+   By means of this command `wpgeekoracle-dev-template.date.sql` will be copied in your destination path.
+
+1. **_Step5 ( Migrate Database )_**
+
+
+   ```
+   /var/www/bin/wordpress.sh.php -s migratedb -f '' -f '' -t '' -t ''
+   ```
+   For instance:
+   
+   From:
+   
+   `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template
+   http://dev.geekoracle.com/template`
+
+   To:
+
+   `/var/www/vhosts/lida.geekoracle.com/lida.geekoracle.com/geko
+   http://lida.geekoracle.com/geko`
+   
+   Finally:
+
+   ```
+   /var/www/bin/wordpress.sh.php -s migratedb -f '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template'    -f 'http://dev.geekoracle.com/template' -t '/var/www/vhosts/lida.geekoracle.com/lida.geekoracle.com/geko' -t    'http://lida.geekoracle.com/geko'
+   ```
+
+1. **_Step6 ( Remove Dump File )_**
+
+   While you are in your destination path, you have to run the following command:
+
+   ```
+   rm wpgeekoracle-dev-template.date.sql
+   ```
+
+1. **_Step7 ( Clone Theme )_**
+
+   It is better to clone your base theme, inorder to do that just run the following command:
+   
+   ```
+   /var/www/bin/migrate_geko.sh.php -s clone -c '' -n '' -p ''
+   ```
+
+1. **_Step8 ( Allocate Authority )_**
+
+   To give the authority, you need to run the following command:
+   
+   ```
+   chown -R username:psaserv geko
+   ```
+
+<center>
+
+| <a href="http://dev.geekoracle.com/wiki_images/wp-config-php.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/wp-config-php.png" width="277" /></a> |
+| :---: |
+| __Some Title__ |
+
+</center>
+
