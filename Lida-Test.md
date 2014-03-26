@@ -138,7 +138,7 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    ```
    Then you can save your changes by `CTRL+X`
 
-1. **_Step5 ( Copy Database )_**
+1. **_Step4 ( Copy Database )_**
 
 
    While you are in your destination path which is    `/destination.geekoracle.com/destination.geekoracle.com/geko`
@@ -150,6 +150,22 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
    By means of this command `wpgeekoracle-dev-template-date.sql` will be copied in your destination path.
 
-1. **_Step6 ( Migrate Database )_**
+1. **_Step5 ( Migrate Database )_**
 
+
+   ```
+   /var/www/bin/wordpress.sh.php -s migratedb -f '' -f '' -t '' -t ''
+   ```
+   For instance:
+   
+   From:
+   
+   `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/template
+   http://dev.geekoracle.com/template`
+
+   To:
+
+   `/var/www/vhosts/lida.geekoracle.com/lida.geekoracle.com/geko
+   http://lida.geekoracle.com/geko`
+   
 
