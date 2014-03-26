@@ -96,7 +96,7 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    [root@mt2 template]# /var/www/bin/wordpress.sh.php -s dumpdb
    ```
 
-   By running this command you will have a file like `wpgeekoracle_dev_template.2014-03-25.sql` in your source                 path, so if you are still in your path, by `ls` command you will easily find the file.
+   By running this command you will have a file like `wpgeekoracle_dev_template.2014-03-25.sql` in your source                    path, so if you are still in your path, by `ls` command you will easily find the file.
 
 
 1. **_Step2 ( Copy Directories )_**
@@ -109,5 +109,5 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    cp -R /var/www/vhosts/geekoracle.com/dev.geekoracle.com/template geko
    ```
 
-   By running this command, you will copy directories recursively in your destination and in a new folder of            `geko`
+   By running this command you will copy directories recursively in your destination and in a new folder of            `geko`
    
