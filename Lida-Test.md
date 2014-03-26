@@ -195,5 +195,5 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    To give the authority, you need to run the following command:
    
    ```
-   chown -R ljabbari:psaserv geko
+   chown -R username:psaserv geko
    ```
