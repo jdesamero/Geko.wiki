@@ -278,6 +278,52 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    By running this command all the files in `progressivenutritunal.com` in root will be moved to the folder progresive in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` 
 
 1. **_Step7 ( Change the Config file )_**
+   
+
+   Now we are going to our destination path which is `/var/www/vhosts/geekoracle.com/dev.geekoracle.com   /progressive` and run this command:
+
+   ```
+   nano wp-config.php
+   ```
+   For DB name, we can go to `progressive_old` folder and take a look at is wp-config.php, and get its DB name, username, and password. It is better to make a dump from DB of progressive_old, while we are in this folder, in case of any problem. So we change our path to `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive_old` and run this command:
+
+   ```
+   /var/www/bin/wordpress.sh.php -s dumpdb
+   ```  
+1. **_Step8 ( Copy DB )_**
+
+
+   While we are in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive` run this command:
+ 
+   ```
+   /var/www/bin/wordpress.sh.php -s copydb -f 1
+   ```
+
+1. **_Step9 ( Migrate DB )_**
+
+
+   While we are in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive` run this command:
+ 
+   ```
+   /var/www/bin/wordpress.sh.php -s migratedb -f '/var/www/vhosts/absituation.com/
+progressivenutritional.com' -f 'http://progressivenutritional.com' -t '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive' -t 'http://dev.geekoracle.com/progressive'
+   ```
+
+1. **_Step10 ( Check the New Site and Remove Dump File )_**
+
+
+   We have to check the new clone site to make sure that everything is all right, we have to check links also to make sure that they are working properly. Once the site is good we can remove the dump file by running this command:
+
+   ```
+   rm wpprogressivenutritional.2014-03-26.sql
+   ``` 
+
+   and then if the links in the site did not work properly, you have to go to check the authority of the folder `progressive` by going to `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` do `ls -lh` and then check the authority of the folder `progressive` it should be the same as other folders, inorder to change it, do this command:
+
+   ```
+   chown -R geekoracle:psaserv progressive
+   ```
+   If it did not work, go to your clone site which is `http://dev.geekoracle.com/progressive/wp-admin` and then go to `setting` and then `permalinks`and press `save` without any changes in this page. It cause the `htaccess` file get the correct parameters.
 
    
    
