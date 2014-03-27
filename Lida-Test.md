@@ -120,6 +120,16 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    ```
    nano wp-config.php
    ```
+
+<center>
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/wp-config-php.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/wp-config-php.png" width="277" /></a> |
+| :---: |
+| __Some Title__ |
+
+</center>
+
+
    and then make the following changes in the file:
 
    ```
@@ -200,13 +210,6 @@ In order to clone a wordpress dev site for use in another location, firs you nee
    chown -R username:psaserv geko
    ```
 
-<center>
-
-| <a href="http://dev.geekoracle.com/wiki_images/wp-config-php.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/wp-config-php.png" width="277" /></a> |
-| :---: |
-| __Some Title__ |
-
-</center>
 
 ## How to Clone a Site in Different Servers in 10 Steps
 
