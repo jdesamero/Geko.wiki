@@ -208,9 +208,9 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
 </center>
 
-## How to Clone a Site in Different Servers
+## How to Clone a Site in Different Servers in 10 Steps
 
-In order to clone a site which is in a source server to a new destination server, firs you need to find the primary domain of your site and its path and then you need to connect to your source server by a terminal and then follow the **8** quick steps:
+In order to clone a site which is in a source server to a new destination server, firs you need to find the primary domain of your site and its path and then you need to connect to your source server by a terminal and then follow the **10** quick steps:
 
 For instance:
 From : 
