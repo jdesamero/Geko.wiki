@@ -125,7 +125,7 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/wp-config-php.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/wp-config-php.png" width="277" /></a> |
 | :---: |
-| __Some Title__ |
+| __nano wp-config.php__ |
 
 </center>
 
