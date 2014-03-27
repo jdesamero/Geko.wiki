@@ -213,10 +213,15 @@ In order to clone a wordpress dev site for use in another location, firs you nee
 In order to clone a site which is in a source server to a new destination server, firs you need to find the primary domain of your site and its path and then you need to connect to your source server by a terminal and then follow the **10** quick steps:
 
 For instance:
+
 From : 
+
 mt1  http://progressivenutritional.com   /var/www/vhosts/absituation.com/progressivenutritional.com
+
 To:  
+
 mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive
+
 
 1. **_Step1 (Dump Database)_**
 
