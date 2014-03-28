@@ -374,8 +374,110 @@ mt3 http://shopmanulifecentre.com      /var/www/vhosts/manulifecentre.com/shopma
 
 
    Inorder to make a zip file of the folder containing your dump file, you need to go one step back, so while 
+we are in `/home/shopmanulifecentre.com`, we can make a zip file of folder `public_html` by running the following command:
+
+   ```
+   tar -jcvf shopmanulifecentre.tar.bz2 public_html
+   ```
+   
+1. **_Step3 ( Transfer to Destination Server )_**
+
+
+   While you are in `/home/shopmanulifecentre.com`, run the following command:
+
+   ```
+   scp shopmanulifecentre.tar.bz2 root@mt3.geekoracle.com:
+   ```
+   By running this command you can see that `shopmanulifecentre.tar.bz2` will be transfered to the destination server    which is `root@mt3.geekoracle.com`. `:` means that transfer the file to the home directory in the    destination server. It is better to have two terminals opened at the same time, one for source server and the    other one for destination server.
+
+1. **_Step4 ( UnZip Your File )_**
+
+   
+   Before unzip the file, we have to make sure that on mt3 all the config of shopmanulifecentre.com is good on plesk,so we connect to mt3 plesk an then go to customer tab, and find manulifecentre.com in subscription, then go to manage hosting and then websites and domains tab and then you can see all the second and third domain of that, but unfortunatelly we just see manulifecentre.com, se we have to add two new domains, shopmanulifecentre.com and livemanulifecentre.com with the following options:
+
+<center>
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/mt3-plesk.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/mt3-plesk.png" width="277" /></a> |
+| :---: |
+| __mt3 Plesk__ |
+
+</center>
 
 
 
+
+   while you are in your destination terminal, run this command:
+
+   ```
+   tar -jxvf shopmanulifecentre.tar.bz2
+   ```
+   By running this command, you will see a folder of `progressivenutritional.com` in home directory.
+
+1. **_Step5 ( Change the path to our Destination )_**
+
+
+   Now we change our path to our destination which is `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/`, but if you do `ls` you will see that we have already have a folder with the name of `progressive`, so we have to rename this folder to `progressive_old` by running this command:
+
+   ```
+   mv progressive progressive_old
+   ```
+1. **_Step6 ( Move files to our Destination )_**
+
+
+   We have to change our path to `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` and then run this command:
+
+   ```
+   mv /root/progressivenutritunal.com progressive
+   ```
+   By running this command all the files in `progressivenutritunal.com` in root will be moved to the folder progressive in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` 
+
+1. **_Step7 ( Change the Config file )_**
+   
+
+   Now we are going to our destination path which is `/var/www/vhosts/geekoracle.com/dev.geekoracle.com   /progressive` and run this command:
+
+   ```
+   nano wp-config.php
+   ```
+   For DB name, we can go to `progressive_old` folder and take a look at is wp-config.php, and get its DB name, username, and password. It is better to make a dump from DB of progressive_old, while we are in this folder, in case of any problem. So we change our path to `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive_old` and run this command:
+
+   ```
+   /var/www/bin/wordpress.sh.php -s dumpdb
+   ```  
+1. **_Step8 ( Copy DB )_**
+
+
+   While we are in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive` run this command:
+ 
+   ```
+   /var/www/bin/wordpress.sh.php -s copydb -f 1
+   ```
+
+1. **_Step9 ( Migrate DB )_**
+
+
+   While we are in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive` run this command:
+ 
+   ```
+   /var/www/bin/wordpress.sh.php -s migratedb \
+      -f '/var/www/vhosts/absituation.com/progressivenutritional.com' -f 'http://progressivenutritional.com' \
+      -t '/var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive' -t 'http://dev.geekoracle.com/progressive'
+   ```
+
+1. **_Step10 ( Check the New Site and Remove Dump File )_**
+
+
+   We have to check the new clone site to make sure that everything is all right, we have to check links also to make sure that they are working properly. Once the site is good we can remove the dump file by running this command:
+
+   ```
+   rm wpprogressivenutritional.2014-03-26.sql
+   ``` 
+
+   and then if the links in the site did not work properly, you have to go to check the authority of the folder `progressive` by going to `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` do `ls -lh` and then check the authority of the folder `progressive` it should be the same as other folders, inorder to change it, do this command:
+
+   ```
+   chown -R geekoracle:psaserv progressive
+   ```
+   If it did not work, go to your clone site which is `http://dev.geekoracle.com/progressive/wp-admin` and then go to `setting` and then `permalinks`and press `save` without any changes in this page. It cause the `htaccess` file get the correct parameters.
 
 
