@@ -285,7 +285,7 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    ```
    mv /root/progressivenutritunal.com progressive
    ```
-   By running this command all the files in `progressivenutritunal.com` in root will be moved to the folder progresive in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` 
+   By running this command all the files in `progressivenutritunal.com` in root will be moved to the folder progressive in `/var/www/vhosts/geekoracle.com/dev.geekoracle.com/` 
 
 1. **_Step7 ( Change the Config file )_**
    
@@ -336,9 +336,41 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    ```
    If it did not work, go to your clone site which is `http://dev.geekoracle.com/progressive/wp-admin` and then go to `setting` and then `permalinks`and press `save` without any changes in this page. It cause the `htaccess` file get the correct parameters.
 
-   
-   
 
+## How to migrate 3 Sites to Another Server (Media Tempo3) in 10 Steps
+   
+   
+In order to clone a site which is in a source server to a new destination server, firs you need to find the primary domain of your site and its path and then you need to connect to your source server by a terminal and then follow the **10** quick steps:
+
+For instance:
+
+From : 
+
+mt1  http://progressivenutritional.com   /var/www/vhosts/absituation.com/progressivenutritional.com
+
+To:  
+
+mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive
+
+
+1. **_Step1 (Dump Database)_**
+
+
+   You have to go to your source path which is `/var/www/vhosts/absituation.com/progressivenutritional.com` 
+
+   then do the following command:
+
+   ```
+   /var/www/bin/wordpress.sh.php -s dumpdb
+   ```
+
+   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls -lh` command you will easily find the file. As you can see this file is a big file. For the big files it's not good to use cat to display the file.
+
+
+1. **_Step2 ( Make a Zip File )_**
+
+
+   Inorder to make a zip file of the folder containing your dump file, you need to go one step back, so while 
 
 
 
