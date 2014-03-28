@@ -340,32 +340,35 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
 ## How to migrate 3 Sites to Another Server (Media Tempo3) in 10 Steps
    
    
-In order to clone a site which is in a source server to a new destination server, firs you need to find the primary domain of your site and its path and then you need to connect to your source server by a terminal and then follow the **10** quick steps:
+In order to migrate a site with all its second domains which is in a source server (sevenl) to a new destination server (mt3), first of all it is good to know that each domain has its own username and password to connect to terminal on sevenl, so you need to know their username and password.
 
-For instance:
+Primary domain: manulifecentre.com
+Second Domain: shopmanulifecentre.com
+Third domain: livemanulifecentre.com
 
-From : 
+they are all in sevenl server, now we want to migrate them to mt3, so first of all we need to know their path by ftp, so need to know their username and password for each of them to connect to each of them by ftp.
+First we want to migrate shopmanulifecentre.com to mt3, so:
 
-mt1  http://progressivenutritional.com   /var/www/vhosts/absituation.com/progressivenutritional.com
+From:
+sevenl http://shopmanulifecentre.com     /home/shopmanulifecentre.com/public_html
 
-To:  
+To:
+mt3 http://shopmanulifecentre.com      /var/www/vhosts/manulifecentre.com/shopmanulifecentre.com
 
-mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.geekoracle.com/progressive
 
 
 1. **_Step1 (Dump Database)_**
 
 
-   You have to go to your source path which is `/var/www/vhosts/absituation.com/progressivenutritional.com` 
+   You have to go to your source path which is `/home/shopmanulifecentre.com/public_html` 
 
    then do the following command:
 
    ```
-   /var/www/bin/wordpress.sh.php -s dumpdb
+   mysqldump -u shopmanulifecentre -p --default-character-set=latin1 -N database name(shopmanulifecentre) > \    backup.sql
    ```
 
-   By running this command you will have a file like `wpprogressivenutritional.2014-03-26.sql` in your source                    path, so if you are still in your path, by `ls -lh` command you will easily find the file. As you can see this file is a big file. For the big files it's not good to use cat to display the file.
-
+   By running this command you will have a file like `backup.sql` in your source path, so if you are still in your path, by `ls -lh` command you will easily find the file. 
 
 1. **_Step2 ( Make a Zip File )_**
 
