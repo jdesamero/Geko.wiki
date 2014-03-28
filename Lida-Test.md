@@ -490,11 +490,11 @@ we are in `/home/shopmanulifecentre.com`, we can make a zip file of folder `publ
    rm backup.sql
    ``` 
 
-   and then if the links in the site did not work properly, you have to go to check the authority of the folder `progressive` by going to `/var/www/vhosts/manulifecentre.com/` do `ls -lh` and then check the authority of the folder `progressive` it should be the same as other folders, inorder to change it, do this command:
+   and then if the links in the site did not work properly, you have to go to check the authority of the folder `shopmanulifecentre.com` by going to `/var/www/vhosts/manulifecentre.com/` do `ls -lh` and then check the authority of the folder `progressive` it should be the same as other folders, inorder to change it, do this command:
 
    ```
    chown -R geekoracle:psaserv shopmanulifecentre.com
    ```
    If it did not work, go to your clone site which is `http://dev.geekoracle.com/progressive/wp-admin` and then go to `setting` and then `permalinks`and press `save` without any changes in this page. It cause the `htaccess` file get the correct parameters.
-
+   In order to check that the site is migrating properly, go to ftp and connect to mt3, go to `/var/www/vhosts/manulifecentre.com/shopmanulifecentre.com` and go to wp-content and then go to theme and find the theme that this site is using, then open file`layout.main.php` and under title tag insert `<!-- mt3 -->` then type url in browser and view the source code to make sure that you see the comment you have already inserted.
 
