@@ -508,7 +508,7 @@ Imagine that we have the webpage like `http://productiondev.com/pepsi/` consists
 
 <center>
 
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-1.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-1.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-2.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/Pepsie-2.png" width="277" /></a> |
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-1.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-1.png" width="277" /></a> | <a href="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-2.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/Pepsi-2.png" width="277" /></a> |
 | :---: | :---: |
 | __Pepsi-login__ | __Pepsi-Form1__ |
 
