@@ -503,6 +503,19 @@ we are in `/home/shopmanulifecentre.com`, we can make a zip file of folder `publ
 
 
 In order to meet the needs of customers, we have to customize wordpress and make some changes to the base theme in a way that customers could find their desirable fields while working with wordpress and accordingly these changes would affect the customers webpages. 
+Imagine that we have the webpage like `http://productiondev.com/pepsi/` consists of the pin number in the first page and then in the second page which we call it `Form1` there is the information of customer and then in the third page which we call it `Form2` there is the message that thanks the customer for their joining to the site. Here is the picture of the first, and second pages.
+
+<center>
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/Page-1.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/Page-2.png" width="277" /></a> |
+| :---: |
+| __Pepsi__ |
+
+</center>
+
+
+  
+Imagine that we want to add `suite No` field to the address section of the webpage.
 
 
 
