@@ -534,6 +534,7 @@ we add `var_dump (  'contest_user_id' )` in `layout_widgets.php` to trace the pr
 Note: we have specific api for Enumeration and special api for language. You can add more status in status section and add more items to Form1, Form2, Completed by the `Enumeration` tab and then editing `Contest Entry Status`.You have also fill out slug field. If you pay attention to the slug of Form1, Form2, and Completed, you willfind that all of them have ces at the begining, it means that all of them belong to the same table.
 
 Have in your mind that `page_entrydetails.php` is the same as Enumeration. You can find the list in the `Favourit NHL` by the means of this Query `Geko_Wp_Enumeration_Query` which is in the `page_entrydetails.php`.
+There is also ajax in this program `geko-jquery-geko_ajax_form` for the ajax part.
 
 Pay attention that in this path in ftp:
 `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi/includes/library/Gloc/user` has `meta.php`. this is arbitrary, you can add to DB (to Favourite NHL) by this program. we have also `meta.php` in   
