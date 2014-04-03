@@ -337,7 +337,7 @@ mt2  http://dev.geekoracle.com/progressive   /var/www/vhosts/geekoracle.com/dev.
    If it did not work, go to your clone site which is `http://dev.geekoracle.com/progressive/wp-admin` and then go to `setting` and then `permalinks`and press `save` without any changes in this page. It cause the `htaccess` file get the correct parameters.
 
 
-## How to migrate 3 Sites to Another Server (Media Tempo3) in 10 Steps
+## How to migrate 3 Sites to Another Server (Media Temple3) in 10 Steps
    
    
 In order to migrate a site with all its second domains which is in a source server (sevenl) to a new destination server (mt3), first of all it is good to know that each domain has its own username and password to connect to terminal on sevenl, so you need to know their username and password.
