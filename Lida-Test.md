@@ -516,7 +516,7 @@ Imagine that we have the webpage like `http://productiondev.com/pepsi/` consists
 
 
 
-In order to test the accuracy of performing this three pages, we are planning to do some tests.Imagine that user 1000102 wants to enter its pin number in the first page and enter to second page(form 1) and fill out this form and next page then suddenly close the page, so the status of this user is complete - we can find the status of a specific user by login into `http://productiondev.com/pepsi/wp-admin/` and then go to `user` tab and check the status there, but whenever this user login to the system next time(system is not going to build the new user, acyually system is using the same user in the second attempt to login to the system) he is not leading to the thank you page(form 2), he is leading to second(form1). so we have to trace the program.
+In order to test the accuracy of performing this three pages, we are planning to do some tests.Imagine that user 1000102 wants to enter its pin number in the first page and enter to second page(form 1) and fill out this form and next page then suddenly close the page, so the status of this user is complete - we can find the status of a specific user by login into `http://productiondev.com/pepsi/wp-admin/` and then go to `user` tab and check the status there, but whenever this user login to the system next time(system is not going to build the new user, actually system is using the same user in the second attempt to login to the system) he is not leading to the thank you page(form 2), he is leading to second(form1). so we have to trace the program.
 You can also check the status of a web page by left click on the webpage and then go to `view source` and then find `status`. 
 
 It is better to open a chrome for your wp-admin and then have firefox for your test. 
@@ -528,7 +528,12 @@ From: `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productionde
 
 From: `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi/includes/library/Gloc/page` we open `meta.php`
 
+we add `var_dump (  'contest_user_id' )` in `layout_widgets.php` to trace the program and find out about the value of that. we should check the trend of the program by the means of `var_dump ( '$sContStatusSlug' )` command. By tracing the program we will find that there is a line which `elseif ( 'ces-completed' == $sContStatusSlug )` when we check the `slug` in `Enumeration` we will find that it has written `ces-complete` instead of `ces-completed`! so the program couldn't execute this line: 
+`elseif ( 'ces-completed' == $sContStatusSlug )`
 
+Note: we have specific api for Enumeration and special api for language. You can add more status in status section and add more items to Form1, Form2, Completed by the `Enumeration` tab and then editing `Contest Entry Status`.You have also fill out slug field. If you pay attention to the slug of Form1, Form2, and Completed, you willfind that all of them have ces at the begining, it means that all of them belong to the same table.
+
+Have in your mind that `page_entrydetails.php` is the same as Enumeration. You can find the list in the `Favourit NHL` by the means of this Query `Geko_Wp_Enumeration_Query` which is in the `page_entrydetails.php`.
 Imagine that we want to add `suite No` field to the standard wordpress in the address section of the webpage.
 
 
