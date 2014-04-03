@@ -517,15 +517,16 @@ Imagine that we have the webpage like `http://productiondev.com/pepsi/` consists
 
 
 In order to test the accuracy of performing this three pages, we are planning to do some tests.Imagine that user 1000102 wants to enter its pin number in the first page and enter to second page(form 1) and fill out this form and next page then suddenly close the page, so the status of this user is complete - we can find the status of a specific user by login into `http://productiondev.com/pepsi/wp-admin/` and then go to `user` tab and check the status there, but whenever this user login to the system next time(system is not going to build the new user, acyually system is using the same user in the second attempt to login to the system) he is not leading to the thank you page(form 2), he is leading to second(form1). so we have to trace the program.
+You can also check the status of a web page by left click on the webpage and then go to `view source` and then find `status`. 
 
-It is better to open a chrome for your wp-admin and then have firefox for your test. so 
-From this path:
+It is better to open a chrome for your wp-admin and then have firefox for your test. 
+
+so From this path:
 `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi/includes/library/Gloc/service` we open `ContestEntry.php`
 
-From `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi` we open `layout_widgets.php`, `page_entrydetails.php`, `homepage-php`, layout_main.php' and `page_thankyou.php`
+From: `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi` we open `layout_widgets.php`, `page_entrydetails.php`, `homepage-php`, `layout_main.php' and `page_thankyou.php`
 
-From 
-`ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi/includes/library/Gloc/page` we open `meta.php`
+From: `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi/includes/library/Gloc/page` we open `meta.php`
 
 
 Imagine that we want to add `suite No` field to the standard wordpress in the address section of the webpage.
