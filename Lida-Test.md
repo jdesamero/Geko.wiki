@@ -545,3 +545,6 @@ so in order to add `suite No` field to the standard wordpress in the address sec
 `ssh://root@mt2.geekoracle.com//var/www/vhosts/geekoracle.com/productiondev.com/pepsi/wp-content/themes/pepsi/includes/library/Gloc/user/location` and `manage.php`
 
 
+If you pay attention to Gloc in ftp, you will find that there are a regulation for each Entity:
+each Entity has three parts:
+Entity-Query
