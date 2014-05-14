@@ -314,7 +314,7 @@ This allows related code to be placed in the same template class. Say the main c
 
 Ajax content methods follow the format `get[SomeSection]Ajax()`, where the method name is camelized. 
 So for instance, the method `getThingDetailsAjax()` will correspond to 
-`.../?ajax_content=1&section=[some section]`.
+`.../?ajax_content=1&section=thing_details`.
 
 ```php
 <?php
