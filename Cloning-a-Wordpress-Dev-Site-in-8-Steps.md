@@ -38,21 +38,21 @@ This will copy the specified directory and all of its files (the first argument 
 
 Before creating your new site's database from the .sql dump created in step 1, some changes must be made in Wordpress's wp-config.php file in the directory created in step 2. You can make these changes via an FTP client or by running a nano command (`nano wp-config.php`).
 
-Make the following changes (_shown in italics_) in the wp-config.php file:
+Make the following changes in the wp-config.php file:
 
 Line 19:
 ```
-define('DB_NAME', '_New DB name_');
+define('DB_NAME', 'Give a new DB name');
 ```
 
 Line 22:
 ```
-define('DB_USER', '_Your DB username_');
+define('DB_USER', 'Enter your DB username');
 ```
 
 Line 25:
 ```
-define('DB_PASSWORD', '_Your DB password_');
+define('DB_PASSWORD', 'Enter your DB password');
 ```
 
 Save the changes and run `cat wp-config.php` to ensure the changes are present and saved.
