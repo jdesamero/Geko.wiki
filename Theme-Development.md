@@ -155,7 +155,7 @@ Theme directory structure
 						Gloc/
 							...
 							Layout/
-								Render.php
+								Renderer.php
 							Layout.php
 							...
 				layout_main.php
@@ -186,7 +186,7 @@ function geko_render_template() {
 
 ## Rendering
 
-The `render.php` file includes the classes from `layout_main.php`, `layout_widgets.php`, and the current 
+The `Renderer.php` file includes the classes from `layout_main.php`, `layout_widgets.php`, and the current 
 page template.
 
 The `init()` method is called on each layout class, which in turn registers it to another class (an 
@@ -253,6 +253,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 	//
 	public function echoMain() {
 		
+        $this->doEnqueue();
 		$sBodyClass .= ... ;
 		
 		?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -339,8 +340,9 @@ class Gloc_Layout_Template extends Gloc_Layout
 	
 	//
 	public function echoEnqueue() {
-		wp_enqueue_script( ... );
-		wp_enqueue_style( ... );
+		$this
+            ->enqueueScript( ... );
+		    ->enqueueStyle( ... );
 	}
 	
 	//
@@ -364,6 +366,7 @@ class Gloc_Layout_Template extends Gloc_Layout
 	//
 	public function echoContent() {		
 		
+        $this->doEnqueue();
 		$oPage = $this->newPage();
 		
 		?>
@@ -426,4 +429,3 @@ class Gloc_Layout_Template extends Gloc_Layout
 geko_render_template();
 
 ```
-
