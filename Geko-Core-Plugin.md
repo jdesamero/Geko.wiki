@@ -54,14 +54,14 @@ The loader does the following:
 * Loads the Geko classes
 * Sets include paths to auto-load library directories
 * Loads a bunch of other third-party libraries
-* Reads data from `conf/register.xml` which is used in `wp_enqueue_script()` and `wp_enqueue_style()`
+* Reads data from `conf/register.xml` which is used in `enqueueScript()` and `enqueueStyle()`
 * Sets the path of service scripts via `Geko_Uri::setUrl( ... )`
 * Creates an instance of `Zend_Log`, accessible via `Zend_Registry::get( 'logger' )`
 
 ## `conf/register.xml`
 
 The `conf/register.xml` contains mappings to Javascript and CSS files, to be used with 
-`wp_enqueue_script()` and `wp_enqueue_style()`.
+`enqueueScript()` and `enqueueStyle()`.
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -88,7 +88,7 @@ The `conf/register.xml` contains mappings to Javascript and CSS files, to be use
 </data>
 ```
 
-When calling `wp_enqueue_script()` (or `wp_enqueue_style()`), the file will only be included once in 
+When calling `enqueueScript()` (or `enqueueStyle()`), the file will only be included once in 
 and all dependencies will be loaded.
 
 ```php
@@ -99,12 +99,15 @@ class Gloc_Layout_Main extends Gloc_Layout
 {
 	//
 	public function echoEnqueue() {
-		wp_enqueue_script( 'geko-jquery-anythingslider' );
+		$this
+             ->enqueueScript( 'geko-jquery-anythingslider' );
 	}
 	
 	//
 	public function echoMain() {
-		
+
+		$this->doEnqueue();
+
 		?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 		<html xmlns="http://www.w3.org/1999/xhtml" <?php language_attributes() ?>>
 		
