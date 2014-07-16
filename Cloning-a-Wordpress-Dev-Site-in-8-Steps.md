@@ -99,4 +99,4 @@ chown -R _username_:psaserv geko
 
 **8. Cloning base theme**
 
-_Redundant?_
+_To come...._
