@@ -65,7 +65,7 @@ In your FTP client, navigate to the _themes_ folder. Create a new directory and 
 
 In this folder, create an _index.php_ file and add the following code:
 
-```
+```php
 <?php
 
 //
@@ -79,7 +79,7 @@ geko_render_template();
 
 Also in this folder, you will need to create a _style.css_ file and add the following information (with your details, obviously!):
 
-```
+```css
 /*
 Theme Name: Scratch
 Theme URI: http://geekoracle.com
@@ -95,7 +95,7 @@ Version: 0.1
 
 Now you need to add some files and folders to your new theme directory. Create a folder called _includes_. In this folder, create a file called _functions.inc.php_ and add the following code:
 
-```
+```php
 <?php
 
 //
@@ -144,7 +144,7 @@ $oBoot->config( array(
 
 Within _includes_ create a folder called _library_. In this folder, create another folder called _Gloc_ (note casing). Inside _Gloc_, create a file called _Layout.php_ (note casing) and add the following code:
 
-```
+```php
 <?php
 
 //
@@ -156,7 +156,7 @@ class Gloc_Layout extends Geko_Wp_Layout
 
 Now create a folder within _Gloc_ called _Layout_ (note casing). In this folder, create a file called _Renderer.php_ (note casing) and add the following code:
 
-```
+```php
 <?php
 
 //
@@ -170,7 +170,7 @@ Return to your theme directory (_scratch_). Here you should already have _index.
 
 Create a file called _functions.php_ and add the following code:
 
-```
+```php
 <?php
 
 if ( class_exists( 'Geko_Loader' ) ) {
@@ -206,7 +206,7 @@ if ( class_exists( 'Geko_Loader' ) ) {
 
 Next, create a file called _layout_main.php_ and add the following code:
 
-```
+```php
 <?php
 
 //
