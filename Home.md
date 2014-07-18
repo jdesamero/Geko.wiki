@@ -10,6 +10,7 @@ Welcome to the Geko wiki!
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
 	* [[Working with Post and Page Attachments]]
+	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
 * [[Entity and Query Classes]]
 * [[Management Classes]]
