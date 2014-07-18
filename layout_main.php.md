@@ -4,7 +4,6 @@ Main layout class `layout_main.php`.
 
 * [[Method Naming Conventions|layout_main.php#method-naming-conventions]]
 * [[Layout Templates|layout_main.php#layout-templates]]
-* [[With Ajax Output|layout_main.php#with-ajax-output]]
 
 Back to [Home](/jdesamero/Geko/wiki) > [[Theme Development]]
 
