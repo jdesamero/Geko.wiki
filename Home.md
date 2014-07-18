@@ -6,6 +6,7 @@ Welcome to the Geko wiki!
 * [[Setting Up Geko Core Plugin and a Scratch Wordpress Theme]]
 * [[Geko Core Plugin]]
 * [[Theme Development]]
+	* [[includes\functions.inc.php]]
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
 	* [[Working with Post and Page Attachments]]
