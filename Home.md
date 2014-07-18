@@ -2,6 +2,7 @@ Welcome to the Geko wiki!
 
 ## Index
 
+* [[Cloning a Wordpress Dev Site in 8 Steps]]
 * [Geko Core Plugin](wiki/Geko Core Plugin)
 * [Theme Development](wiki/Theme Development)
 	* [[layout_main.php]]
