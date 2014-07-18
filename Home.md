@@ -3,8 +3,8 @@ Welcome to the Geko wiki!
 ## Index
 
 * [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
-* [[Setting Up Geko Core Plugin and a Scratch Wordpress Theme]]
 * [[Geko Core Plugin]]
+* [[Setting Up Geko Core Plugin and a Scratch Wordpress Theme]]
 * [[Theme Development]]
 	* [[includes\functions.inc.php]]
 	* [[layout_main.php]]
