@@ -14,6 +14,7 @@ Welcome to the Geko wiki!
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
 * [[Entity and Query Classes]]
+* [[Entity Metadata System]]
 * [[Management Classes]]
 * [[Enumerations]]
 * [[Email Notifications]]
