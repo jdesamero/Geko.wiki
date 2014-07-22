@@ -9,6 +9,7 @@ Welcome to the Geko wiki!
 	* [[includes\functions.inc.php]]
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
+	* [[Layout Class Naming Conventions]]
 	* [[Working with Post and Page Attachments]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
