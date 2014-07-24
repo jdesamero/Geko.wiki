@@ -135,7 +135,7 @@ If you want to create image picker, a third argument of `array( 'query' => $aIma
 
 To create a multi-image picker, it is the same above, except the array argument also needs to contain `'multi' => TRUE`.
 
-Also worth nothing, is that fields can be 'chained' like so:
+Also worth nothing, is that fields can be written fluently like so:
 
 ```php
 $this
