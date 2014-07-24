@@ -89,14 +89,18 @@ In your new directory, be sure to remove the .sql dump file:
 rm wpgeekoracle-dev-template.date.sql
 ```
 
-**7. Change ownership of directory**
+**7. Cloning base theme**
 
-To allow write permissions to the newly created dev copy, run:
+If you are going to be using the base theme (_base_, or _base_with_login_) be sure to clone them, so that you are not altering the master copy. To do this, execute the following command from the root of your dev directory:
 
 ```
-chown -R _username_:psaserv geko
+/var/www/bin/migrate_geko.sh.php -s clone -c ‘base’ -n ‘<new folder>’ -p ‘<New Title>’
 ```
 
-**8. Cloning base theme**
+**8. Change ownership of directory**
 
-_To come...._
+To allow write permissions to the newly created dev copy, run the following command form the root of your dev directory:
+
+```
+chown -R username:psaserv geko
+```
