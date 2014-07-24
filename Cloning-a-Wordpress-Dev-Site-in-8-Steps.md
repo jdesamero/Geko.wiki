@@ -89,7 +89,7 @@ In your new directory, be sure to remove the .sql dump file:
 rm wpgeekoracle-dev-template.date.sql
 ```
 
-**7. Cloning base theme**
+**7. Cloning the base theme**
 
 If you are going to be using the base theme (_base_, or _base_with_login_) be sure to clone them, so that you are not altering the master copy. To do this, execute the following command from the root of your dev directory:
 
