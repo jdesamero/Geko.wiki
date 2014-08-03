@@ -3,33 +3,43 @@ The Geko Core Plugin offers a simple and straightforward way to populate forms. 
 First, you must create a function in which to build your form so you can call it later on:
 
 ```php
-public function echoForm() {
+<?php
 
-	?>
-	<form id="form" method="get" action="<?php Geko_Wp::echoUrl(); ?>/populating-a-form">
-		<h4>Sample Form</h4>
-		<ul>
-			<li>
-				<input type="text" id="textfield" name="textfield" value="" />
-			</li>
-			<li>
-				<textarea id="textarea" name="textarea" value=""></textarea>
-			</li>
-			<li>
-				<select id="select" name="select">
-					<option value="">- Pick One -</option>
-					<option value="one">One</option>
-					<option value="two">Two</option>
-					<option value="three">Three</option>
-				</select>
-			</li>
-			<li>
-				<input id="submit" type="submit" value="Submit" /> 
-			</li>
-		</ul>
-	</form>
-	<?php		
-}
+// .../themes/foo/page_some_template.php
+
+//
+class Gloc_Layout_PageSomeTemplate extends Gloc_Layout
+{
+	
+	...
+	
+	public function echoForm() {
+	
+		?>
+		<form id="form" method="get" action="<?php Geko_Wp::echoUrl(); ?>/populating-a-form">
+			<h4>Sample Form</h4>
+			<ul>
+				<li>
+					<input type="text" id="textfield" name="textfield" value="" />
+				</li>
+				<li>
+					<textarea id="textarea" name="textarea" value=""></textarea>
+				</li>
+				<li>
+					<select id="select" name="select">
+						<option value="">- Pick One -</option>
+						<option value="one">One</option>
+						<option value="two">Two</option>
+						<option value="three">Three</option>
+					</select>
+				</li>
+				<li>
+					<input id="submit" type="submit" value="Submit" /> 
+				</li>
+			</ul>
+		</form>
+		<?php		
+	}
 
 ```
 
