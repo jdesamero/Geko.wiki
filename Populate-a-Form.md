@@ -90,6 +90,7 @@ The echo function changes slightly in this case. Before creating the form, the f
 
 **The PHP**
 ```php
+
 public function echoFilterForm() {
 		
 	$aCatOne = $this->newCategory_Query( array(
@@ -101,11 +102,7 @@ public function echoFilterForm() {
 	), FALSE );
 		
 	?>
-```
-
-**The Form**
-```php
-<form id="filter_form" method="get" action="<?php Geko_Wp::echoUrl(); ?>/populating-a-form">
+	<form id="filter_form" method="get" action="<?php Geko_Wp::echoUrl(); ?>/populating-a-form">
 		<h4>Sample Filter</h4>
 		<ul>
 			<li>
