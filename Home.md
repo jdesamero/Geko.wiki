@@ -13,6 +13,7 @@ Welcome to the Geko wiki!
 	* [[Working with Post and Page Attachments]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
+* [[Bootstrap Class]]
 * [[Entity and Query Classes]]
 * [[Entity Metadata System]]
 * [[Management Classes]]
