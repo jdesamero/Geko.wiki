@@ -41,6 +41,7 @@ class Gloc_Layout_PageSomeTemplate extends Gloc_Layout
 		<?php		
 	}
 
+	...
 ```
 
 Next, within your echoContent() function, you need to add some code below `$oPage = $this->newPage();`
@@ -91,6 +92,8 @@ The echo function changes slightly in this case. Before creating the form, the f
 **The PHP**
 ```php
 
+...
+
 public function echoFilterForm() {
 		
 	$aCatOne = $this->newCategory_Query( array(
@@ -128,6 +131,9 @@ public function echoFilterForm() {
 	</form>
 	<?php 
 }
+
+...
+
 ```
 
 The creation of the array to hold the $_GET data remains largely the same, but some additional functionality is appended to the end which handles which posts the filter page displays upon page load versus after the form has been submitted:
