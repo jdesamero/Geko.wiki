@@ -104,7 +104,7 @@ public function echoFilterForm() {
 ```
 
 **The Form**
-```html
+```php
 <form id="filter_form" method="get" action="<?php Geko_Wp::echoUrl(); ?>/populating-a-form">
 		<h4>Sample Filter</h4>
 		<ul>
