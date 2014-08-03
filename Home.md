@@ -15,6 +15,8 @@ Welcome to the Geko wiki!
 	* [[Populate a Form]]
 * [[Bootstrap Class]]
 * [[Entity and Query Classes]]
+* [[Entity Object Methods]]
+* [[Query Object Methods]]
 * [[Entity Metadata System]]
 * [[Management Classes]]
 * [[Enumerations]]
