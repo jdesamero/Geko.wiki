@@ -1,6 +1,7 @@
 _(In progress...)_
 
 ```php
+<?php
 
 $oEntity->getSomething();
 $oEntity->echoSomething();
