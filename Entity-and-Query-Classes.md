@@ -5,8 +5,6 @@ Entity and query classes can be likened to the model/collection paradigm for MVC
 * [[Working with Wordpress Posts|Entity and Query Classes#working-with-wordpress-posts]]
 * [[Method Naming Conventions|Entity and Query Classes#method-naming-conventions]]
 * [[Standard Entity and Query Classes|Entity and Query Classes#standard-entity-and-query-classes]]
-* [[Entity Object Methods|Entity and Query Classes#entity-object-methods]]
-* [[Query Object Methods|Entity and Query Classes#query-object-methods]]
 
 Back to [Home](/jdesamero/Geko/wiki)
 
@@ -149,38 +147,3 @@ foreach ( $aCats as $oCat ) {
 
 ```
 
-## Entity Object Methods
-
-_(Content to come...)_
-
-## Query Object Methods
-
-_(Content to come...)_
-
-### `gather()` Method
-
-```php
-<?php
-echo '<br /><br />';
-$aItemTypes = new Geko_Wp_Form_ItemType_Query();
-var_dump( $aItemTypes->gather( '##Id##' ) );
-```
-
-### `implode()` Method
-
-```php
-<?php
-
-$aPosts = new Geko_Wp_Post_Query( ... );
-
-// outputs "1, 2, 3 ..."
-echo $aPosts->implode( '##Id##' );
-
-// change delimiter to something else, like " | "
-// outputs "1 | 2 | 3 ..."
-echo $aPosts->implode( array( '##Id##', ' | ' ) );
-
-// Work with multiple fields
-echo $aPosts->implode( array( '<a href="##Url##">##Title##</a>', ' | ' ) );
-
-```
