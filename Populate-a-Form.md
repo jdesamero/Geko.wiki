@@ -2,7 +2,7 @@ The Geko Core Plugin offers a simple and straightforward way to populate forms. 
 
 First, you must create a function in which to build your form so you can call it later on:
 
-```php
+```
 public function echoForm() {
 
 ?>
