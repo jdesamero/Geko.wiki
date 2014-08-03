@@ -95,6 +95,8 @@ The echo function changes slightly in this case. Before creating the form, the f
 ...
 
 public function echoFilterForm() {
+	
+	// set up category queries
 		
 	$aCatOne = $this->newCategory_Query( array(
 		'parent' => Geko_Wp_Category::get_ID( 'category-one' )
@@ -103,7 +105,8 @@ public function echoFilterForm() {
 	$aCatTwo = $this->newCategory_Query( array(
 		'parent' => Geko_Wp_Category::get_ID( 'category-two' )
 	), FALSE );
-		
+	
+	// output form
 	?>
 	<form id="filter_form" method="get" action="<?php Geko_Wp::echoUrl(); ?>/populating-a-form">
 		<h4>Sample Filter</h4>
