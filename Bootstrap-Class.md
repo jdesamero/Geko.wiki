@@ -89,8 +89,6 @@ $oBoot->config( array(
 
 The above is equivalent to:
 
-The above is equivalent to:
-
 ```php
 <?php
 
@@ -105,6 +103,42 @@ $oLogin
 	->setNewPasswordUrl()
 	->setCustomPassResetUrl( NULL )
 	->init()
+;
+
+...
+```
+
+**Before and After Init**
+
+```php
+<?php
+
+$oBoot->config( array(
+	
+	'loc.mng' => array(
+		'ai:install' => array(),
+		'ai:populate_continent_table' => array( array( 'NA' ) ),	// force array as first arg
+		'ai:populate_country_table' => array( array( 'CA' ) ),
+		'ai:populate_province_table' => array()		// no arguments
+	)
+
+) )->init()->run();
+
+...
+```
+
+The above is equivalent to:
+
+```php
+<?php
+
+$oLocMng = Geko_Wp_Location_Manage::getInstance();
+		
+$oLocMng->init()
+	->install()
+	->populateContinentTable( array( 'NA' ) )	
+	->populateCountryTable( array( 'CA' ) )
+	->populateProvinceTable()
 ;
 
 ...
