@@ -87,4 +87,26 @@ $oBoot->config( array(
 ...
 ```
 
+The above is equivalent to:
+
+The above is equivalent to:
+
+```php
+<?php
+
+// Gloc_Login first, if it exists
+// methods are called before "init()"
+$oLogin = Geko_Wp_Login::getInstance();
+$oLogin
+	->setEmsgPasswordResetSlug( 'password-reset' )
+	->setEmsgRetrievePasswordSlug( 'bar', 'foo' )
+	->setLoginErrorUrl( NULL )
+	->setConfirmNewPassUrl( NULL )
+	->setNewPasswordUrl()
+	->setCustomPassResetUrl( NULL )
+	->init()
+;
+
+...
+```
 
