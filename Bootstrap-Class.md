@@ -40,7 +40,7 @@ $oDb = $this->regGet( 'db' );
 ...
 ```
 
-Using config
+*Using config()*
 
 ```php
 <?php
@@ -66,7 +66,7 @@ Geko_Wp_Post_Meta::getInstance()->init()
 ...
 ```
 
-Passing parameters:
+*Passing Parameters*
 
 ```php
 <?php
