@@ -58,4 +58,23 @@ $oBoot->config( array(
 
 ...
 ```
+Passing parameters:
+
+```php
+<?php
+
+$oBoot->config( array(
+	
+	'login' => array(
+		'emsg_password_reset_slug' => 'password-reset',
+		'emsg_retrieve_password_slug' => array( 'bar', 'foo' ),		// "bar" is first arg, and "foo" is second
+		'login_error_url' => NULL,
+		'confirm_new_pass_url' => NULL,
+		'new_password_url' => array(),			// No arguments
+		'custom_pass_reset_url' => NULL			// NULL is first argument
+	),
+
+) )->init()->run();
+
+
 
