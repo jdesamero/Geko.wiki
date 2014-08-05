@@ -51,13 +51,21 @@ $oBoot->config( array(
 
 ) )->init()->run();
 
-// The above calls
-// Gloc_Post_Meta::getInstance()->init() -or-
-// Geko_Wp_Post_Meta::getInstance()->init()
-// which ever class exists
-
 ...
 ```
+
+The above is equivalent to:
+
+```php
+<?php
+
+Gloc_Post_Meta::getInstance()->init()		// -or-
+Geko_Wp_Post_Meta::getInstance()->init()
+
+// which ever class exists
+...
+```
+
 Passing parameters:
 
 ```php
@@ -76,5 +84,7 @@ $oBoot->config( array(
 
 ) )->init()->run();
 
+...
+```
 
 
