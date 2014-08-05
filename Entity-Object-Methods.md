@@ -24,4 +24,6 @@ Post specific
 $oPost->inCategory( 'some-slug' );
 $oPost->inCategory( array( 'some-slug', 'other-slug' ) );
 
+$oPost->getCategories();
+
 ```
