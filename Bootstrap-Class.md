@@ -39,3 +39,23 @@ $oDb = $this->regGet( 'db' );
 
 ...
 ```
+
+Using config
+
+```php
+<?php
+
+$oBoot->config( array(
+	
+	'post.meta' => TRUE
+
+) )->init()->run();
+
+// The above calls
+// Gloc_Post_Meta::getInstance()->init() -or-
+// Geko_Wp_Post_Meta::getInstance()->init()
+// which ever class exists
+
+...
+```
+
