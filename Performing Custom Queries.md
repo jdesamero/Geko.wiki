@@ -1,32 +1,56 @@
-The Query class allows you to make specific queries on the data from the front-end. Several query functions are built into the WordPress core. Such is the case for `category.php`: Based on the template class name, the query class knows to perform a query for a particular category selected. This is also true of `search.php` - it knows to query all posts and pages on a WordPress deployment for the search phrase provided.
+Geko's Query class allows you to make specific queries on data, posts, pages, and users from the front-end. Several query functions are built into the WordPress core - for example, the query that returns all posts of a category in `category.php`, or of that which returns posts based on a keyword from `search.php`. Based on the template class name, the query class knows to perform a query for a particular category selected. 
 
-Using the Query class, it is also possible to filter the information that is returned in the query. For example, say you don't want confirmation pages for form submission to be returned in search results. This can be achieved by creating a custom query in `includes/library/Gloc/Post/Query.php`. For this example, a custom meta checkbox was created and added to the back-end for all posts and pages that, if checked, signals that the item is not to be searchable. The field is called `no_search`.
+Using Geko’s Query class, it is possible to append custom query parameters to the Wordpress base query for pages, posts, or users. This is particularly helpful in cases where posts/pages/users need to be filtered or excluded from a query. 
 
-Firstly, in `search.php`, you must add a parameter to your post query:
+Location:
+`includes/library/Gloc/[ Page / Post / User ]/Query.php`
 
-```php
-$aPost = $this->newPost_Query( array( 'exclude_no_search' => TRUE ) );
-```
-
-The parameter can be called anything you want, but it's good convention to use the meta field name and include the action the query will perform (in this case, `exclude` results that are flagged as `no_search`).
-
-Next, in `Query.php`, you'll add your custom query in the form of an if statement using the parameter name you declared in `search.php`. This should appear above `return $oQuery`:
+Inside the base Query class, custom queries must be defined inside `modifyQuery(  $oQuery, $aParams )`:
 
 ```php
-if ( $aParams[ 'exclude_no_search' ] ) {
-
+public function modifyQuery(  $oQuery, $aParams ) {
+	global $wpdb;
+	$oQuery = parent::modifyQuery( $oQuery, $aParams );
+	$sPmPrefix = Gloc_[Post]_Meta::getInstance()->getPrefixForDoc();
 }
 ```
 
-Inside your if statement, you can define the specific query you want to perform on the database. In this case, it would be something like:
+Defining your custom query using `$oQuery` in this function will append it to the general page/post/user query, opposed to overriding it. 
+`modifyQuery()`’s second argument, `$aParams` allows you to pass any data you need from your template file to the query, by defining that parameter in the template file:
+
+```php
+$aParams = array(
+	‘paged’ => get_query_var( ‘paged’ ),
+	‘posts_per_page’ => 6,
+	// etc
+	‘foo’ => TRUE,
+	‘bar’ => $_GET[ ‘bar’ ]
+); 
+```
+
+A parameter from the template file needs to be tested against inside `modifyQuery()` so Query.php knows when to fire the query:
+
+```php
+if ( $aParams[ ‘foo’ ] ) {
+
+	$oQuery…
+}
+```
+
+Thus, the query will only be executed if the page has ‘foo’ defined as `TRUE` in its params.
+
+The query syntax is a combination of PHP and SQL. An example in which a meta field was being queried would appear like so:
 
 ```php
 $oQuery
-    ->joinLeft( $wpdb->postmeta, 'nosearch' )
-        ->on( 'nosearch.post_id = p.ID' )
-        ->on( 'nosearch.meta_key = ?', sprint( '%sno_search', $sPmPrefix ) )
+	->joinLeft( $wpdb->postmeta, ‘alias’ )
+		->on( ‘alias.post_id = p.ID’ )
+		->on( 'alias.meta_key = ?', sprintf( '%sfoo_bar', $sPmPrefix ) )
+		
+->where( ‘-- any SQL “where” arguments’ )
+;
 
-    ->where( "( nosearch.meta_value IS NULL ) OR ( nosearch.meta_value = 0 ) OR ( nosearch.meta_value = "" ) );
+return $oQuery;
 ```
 
-Including this will cause the search to exclude results that have a value for the `no_search` meta field. This can easily be expanded upon by adding further `join` or `where` clauses, and the items that should not be searchable are easily managed in WordPress's back-end.
+This syntax automatically inserts table prefixes (for example, `wp_`), allows for aliasing of tables and columns, and allows for multiple statements for complex queries.
