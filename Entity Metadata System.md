@@ -160,7 +160,7 @@ The following table summarizes the available field types and available options:
 | :---: | :---: |
 | `text` (default) | `class` |
 | `checkbox` | `class`, `value` |
-| `radio` | `class`, `values` (Array) |
+| `radio` | `class`, `choices` (Array, Deprecated: `values`) |
 | `select` | `class`, `default_empty_label`, `query` (Geko_Entity_Query), `query_value`, `query_label` |
 | `textarea` | `class` |
 | `image_upload` | `class`, `thumb_width`, `thumb_height` |
