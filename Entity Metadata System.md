@@ -156,12 +156,12 @@ in `includes/library/functions.inc.php`
 | Type | Options |
 | :---: | :---: |
 | `text` (default) | `class` |
-| `checkbox` | `class` |
-| `radio` | `class` |
-| `select` | `class` |
+| `checkbox` | `class`, `value` |
+| `radio` | `class`, `values` (Array) |
+| `select` | `class`, `default_empty_label`, `query` (Geko_Entity_Query), `query_value`, `query_label` |
 | `textarea` | `class` |
-| `image_upload` | `class` |
-| `image_picker` | `class` |
+| `image_upload` | `class`, `thumb_width`, `thumb_height` |
+| `image_picker` | `class`, `multi`, `query` (Geko_Entity_Query) |
 
 
 
