@@ -153,15 +153,15 @@ Creating custom meta fields for posts is identical to above. It should be noted 
 in `includes/library/functions.inc.php`
 
 
-| Type | Fruit |
+| Type | Options |
 | :---: | :---: |
-| `text` (default) | Apple |
-| checkbox | Lemon |
-| radio | Grape |
-| select | Grape |
-| textarea | Grape |
-| image_upload | Grape |
-| image_picker | Grape |
+| `text` (default) | `class` |
+| `checkbox` | `class` |
+| `radio` | `class` |
+| `select` | `class` |
+| `textarea` | `class` |
+| `image_upload` | `class` |
+| `image_picker` | `class` |
 
 
 
