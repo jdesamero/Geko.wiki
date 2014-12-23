@@ -152,7 +152,9 @@ Creating custom meta fields for posts is identical to above. It should be noted 
 
 in `includes/library/functions.inc.php`
 
-## Usage
+## Types
+
+The following table summarizes the available field types and available options:
 
 | Type | Options |
 | :---: | :---: |
