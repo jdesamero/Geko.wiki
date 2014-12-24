@@ -160,8 +160,8 @@ The following table summarizes the available field types and available options:
 | :---: | :---: |
 | `text` (default) | `class` |
 | `checkbox` | `class`, `value` |
-| `radio` | `class`, `choices` (Array, Deprecated: `values`) |
-| `select` | `class`, `empty_choice` (Deprecated: `default_empty_label` ), `query` (Geko_Entity_Query), `query_value`, `query_label` |
+| `radio` | `class`, `choices` (Array, Deprecated: `values`), `query` (Geko_Entity_Query), `query_value`, `query_label` |
+| `select` | `class`, `multi`, `empty_choice` (Deprecated: `default_empty_label` ), `choices` (Array, Deprecated: `values`), `query` (Geko_Entity_Query), `query_value`, `query_label` |
 | `textarea` | `class` |
 | `image_upload` | `class`, `thumb_width`, `thumb_height` |
 | `image_picker` | `class`, `multi`, `query` (Geko_Entity_Query) |
