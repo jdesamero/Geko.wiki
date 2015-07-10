@@ -135,6 +135,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 {
 	protected $_mStyles = 'geko-jquery-jcarousel geko-jquery-mobilymap';
 	protected $_mScripts = 'geko-jquery-anythingslider';
-
+	
+	...
 }
 ```
