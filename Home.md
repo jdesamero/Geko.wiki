@@ -19,6 +19,7 @@ Welcome to the Geko wiki!
 * [[Query Object Methods]]
 * [[Entity Metadata System]]
 * [[Management Classes]]
+* [[Language Management]]
 * [[Service Class]]
 * [[Enumerations]]
 * [[Email Notifications]]
