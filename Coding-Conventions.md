@@ -14,7 +14,7 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 | m | Mixed |
 | e | jQuery Element (Javascript/jQuery) |
 
-_PHP_
+**PHP**
 
 ```php
 <?php
@@ -32,7 +32,7 @@ $cStuff = function( ... ) {
 ...
 ```
 
-*Javascript*
+**Javascript**
 
 ```javascript
 <script type="text/javascript">
@@ -54,24 +54,24 @@ var cStuff = function( ... ) {
 
 The naming and organization of class files, which reflects the actual class names follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html).
 
-*Naming of Files*
+**Naming of Files**
 
 * Classes are organized hierarchically into folders
 * A folder or PHP file should only contain alpha-numeric characters. Spaces ( ), underscores (_), dashes (-) and other special are not allowed. The only exception is that a PHP file would have a `.php` file extension.
 * Files and folders should be camel-cased, with the first character always capitalized
 
-*Naming of Classes/Properties/Methods*
+**Naming of Classes/Properties/Methods**
 
 * The name of the class itself follows the hierarchy of the file structure. For instance, if the file hierarchy is `Geko/Foo/SomeStuff.php` the name of the class would be `Geko_Foo_SomeStuff`.
 * Properties follow the same naming conventions for variables mentioned above. If a class is meant to be sub-classed, then protected properties should be prefixed with an underscore (_).
 * Method names should be camel-cased, always beginning in lowercase.
 
-*Other Notes*
+**Other Notes**
 
 * There should only be one class per file.
 * File does not need to end in `?>`. In fact, this should be avoided.
 
-*Sample File Hierarchy*
+**Sample File Hierarchy**
 
 	library/
 		Geko/
@@ -89,6 +89,7 @@ The naming and organization of class files, which reflects the actual class name
 
 class Geko
 {
+	protected $_sName = '';
 	
 	public function __construct() {
 		...
@@ -109,6 +110,11 @@ class Geko
 class Geko_Foo
 {
 	...
+	
+	public function doOtherStuff() {
+		$this->_sName = ...;
+		...
+	}
 }
 
 ```
