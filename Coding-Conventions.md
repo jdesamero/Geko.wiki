@@ -48,13 +48,33 @@ var cStuff = function( ... ) {
 ...
 ```
 
+# Class/Method Names (PHP)
+
+The naming and organization of class files follows that of Zend Framework. Classes are then named accordingly. 
+
+Sample File Hierarchy
+
+	library/
+		Geko/
+			Foo.php
+			Bar/
+				...
+			Bar.php
+		Geko.php
+
+PHP
+
+```php
+<?php
+
+
+
+```
+
 # Function Names
 
-(Content to come...)
+If possible, standalone functions should be avoided. Better to have them as static methods to prevent any naming conflicts, and keeps code more organized.
 
-# Class Names (PHP)
-
-(Content to come...)
 
 # Indentation
 
