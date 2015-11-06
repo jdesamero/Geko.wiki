@@ -3,7 +3,7 @@
 Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
 | Prefix | Variable Type |
-| :---: | :---: |
+| --- | --- |
 | i | Integer |
 | f | Float |
 | s | String |
