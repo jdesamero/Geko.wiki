@@ -59,6 +59,7 @@ Sample File Hierarchy
 			Foo.php
 			Bar/
 				Baz.php
+				SomeThing.php
 			Bar.php
 		Geko.php
 
@@ -95,6 +96,18 @@ class Geko_Foo
 <?php
 
 class Geko_Bar_Baz
+{
+
+}
+
+```
+
+`library/Geko/Bar/SomeThing.php`
+
+```php
+<?php
+
+class Geko_Bar_SomeThing
 {
 
 }
