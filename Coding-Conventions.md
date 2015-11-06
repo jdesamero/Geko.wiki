@@ -73,7 +73,7 @@ Sample File Hierarchy
 
 class Geko
 {
-
+	...
 }
 
 ```
@@ -85,7 +85,7 @@ class Geko
 
 class Geko_Foo
 {
-
+	...
 }
 
 ```
@@ -97,7 +97,7 @@ class Geko_Foo
 
 class Geko_Bar_Baz
 {
-
+	...
 }
 
 ```
@@ -109,7 +109,7 @@ class Geko_Bar_Baz
 
 class Geko_Bar_SomeThing
 {
-
+	...
 }
 
 ```
