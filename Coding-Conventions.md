@@ -2,15 +2,30 @@
 
 Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
-i - Integer
-f - Float
-s - String
-a - Array
-o - Object
-r - Resource (PHP)
-c - Callback
-m - Mixed
-e - jQuery Element (Javascript/jQuery)
+* i - Integer
+* f - Float
+* s - String
+* a - Array
+* o - Object
+* r - Resource (PHP)
+* c - Callback
+* m - Mixed
+* e - jQuery Element (Javascript/jQuery)
+
+```php
+<?php
+
+$iCount = 100;
+$fPi = 3.14;
+$sValue = 'Foo bar baz';
+$aIds = array( 101, 102, 103 );
+$oDate = new DateTime( ... );
+
+$cStuff = function( ... ) {
+	return ...;
+};
+
+```
 
 # Function Names
 
