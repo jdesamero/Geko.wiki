@@ -58,7 +58,7 @@ Sample File Hierarchy
 		Geko/
 			Foo.php
 			Bar/
-				...
+				Baz.php
 			Bar.php
 		Geko.php
 
@@ -76,6 +76,33 @@ class Geko
 }
 
 ```
+
+`library/Geko/Foo.php`
+
+```php
+<?php
+
+class Geko_Foo
+{
+
+}
+
+```
+
+`library/Geko/Bar/Baz.php`
+
+```php
+<?php
+
+class Geko_Bar_Baz
+{
+
+}
+
+```
+
+
+
 
 # Function Names
 
