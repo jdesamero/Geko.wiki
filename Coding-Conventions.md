@@ -62,11 +62,17 @@ Sample File Hierarchy
 			Bar.php
 		Geko.php
 
-PHP
+There should only be one class per file.
+
+`library/Geko.php`
 
 ```php
 <?php
 
+class Geko
+{
+
+}
 
 
 ```
