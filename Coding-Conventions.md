@@ -50,7 +50,11 @@ var cStuff = function( ... ) {
 
 # Class/Method Names (PHP)
 
-The naming and organization of class files follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html). Classes are then named accordingly. 
+The naming and organization of class files, which reflects the actual class names follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html).
+
+* Classes are organized hierarchically into folders
+* A folder or PHP file should only contain alpha-numeric characters. Spaces ( ), underscores (_), dashes (-) and other special are not allowed. The only exception is that a PHP file would have a `.php` file extension.
+* Files and folders should be camel-cased, with the first character always capitalized
 
 Sample File Hierarchy
 
