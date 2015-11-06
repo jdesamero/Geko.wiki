@@ -62,7 +62,8 @@ Sample File Hierarchy
 			Bar.php
 		Geko.php
 
-There should only be one class per file.
+* There should only be one class per file.
+* File does not need to end in `?>`. In fact, this should be avoided.
 
 `library/Geko.php`
 
@@ -73,7 +74,6 @@ class Geko
 {
 
 }
-
 
 ```
 
