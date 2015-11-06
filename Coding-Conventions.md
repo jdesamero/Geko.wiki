@@ -14,7 +14,7 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 | m | Mixed |
 | e | jQuery Element (Javascript/jQuery) |
 
-*PHP*
+_PHP_
 
 ```php
 <?php
