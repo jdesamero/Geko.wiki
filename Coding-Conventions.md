@@ -60,10 +60,16 @@ The naming and organization of class files, which reflects the actual class name
 * A folder or PHP file should only contain alpha-numeric characters. Spaces ( ), underscores (_), dashes (-) and other special are not allowed. The only exception is that a PHP file would have a `.php` file extension.
 * Files and folders should be camel-cased, with the first character always capitalized
 
-*Naming of Classes/Methods*
+*Naming of Classes/Properties/Methods*
 
 * The name of the class itself follows the hierarchy of the file structure. For instance, if the file hierarchy is `Geko/Foo/SomeStuff.php` the name of the class would be `Geko_Foo_SomeStuff`.
-* 
+* Properties follow the same naming conventions for variables mentioned above. If a class is meant to be sub-classed, then protected properties should be prefixed with an underscore (_).
+* Method names should be camel-cased, always beginning in lowercase.
+
+*Other Notes*
+
+* There should only be one class per file.
+* File does not need to end in `?>`. In fact, this should be avoided.
 
 *Sample File Hierarchy*
 
@@ -75,9 +81,6 @@ The naming and organization of class files, which reflects the actual class name
 				SomeThing.php
 			Bar.php
 		Geko.php
-
-* There should only be one class per file.
-* File does not need to end in `?>`. In fact, this should be avoided.
 
 `library/Geko.php`
 
