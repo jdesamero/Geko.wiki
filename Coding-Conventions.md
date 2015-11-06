@@ -50,7 +50,7 @@ var cStuff = function( ... ) {
 
 # Class/Method Names (PHP)
 
-The naming and organization of class files follows that of Zend Framework. Classes are then named accordingly. 
+The naming and organization of class files follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html). Classes are then named accordingly. 
 
 Sample File Hierarchy
 
