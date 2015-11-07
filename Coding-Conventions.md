@@ -2,7 +2,7 @@ The purpose of these coding conventions is to ensure that code is written in a c
 
 * more readable
 * easier to maintain
-* easier to share between developers.
+* easier to share between developers
 
 # HTML
 
