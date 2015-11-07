@@ -1,3 +1,13 @@
+The purpose of these coding conventions is to ensure that written code is more readable, easier to maintain, and easier to share between developers.
+
+# HTML
+
+Content to come...
+
+# CSS
+
+Content to come...
+
 # PHP
 
 ## Variable Names
