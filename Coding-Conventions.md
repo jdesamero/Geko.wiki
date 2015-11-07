@@ -1,6 +1,4 @@
-# Variable Names
-
-Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
+# PHP
 
 | Prefix | Variable Type |
 | --- | --- |
@@ -10,12 +8,11 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 | s | String |
 | a | Array |
 | o | Object |
-| r | Resource (PHP) |
+| r | Resource |
 | c | Callback |
 | m | Mixed |
-| e | jQuery Element (Javascript/jQuery) |
 
-**PHP**
+Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
 ```php
 <?php
@@ -33,25 +30,7 @@ $cStuff = function( ... ) {
 ...
 ```
 
-**Javascript**
-
-```javascript
-<script type="text/javascript">
-
-var iCount = 100;
-var fPi = 3.14;
-var sValue = 'Foo bar baz';
-var aIds = [ 101, 102, 103 ];
-var oDate = { foo: ..., bar: ... };
-
-var cStuff = function( ... ) {
-	return ...;
-};
-
-...
-```
-
-# Class/Method Names (PHP)
+## Class/Method Names
 
 The naming and organization of class files, which reflects the actual class names follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html).
 
@@ -142,6 +121,46 @@ class Geko_Bar_SomeThing
 	...
 }
 
+```
+
+
+
+------------------------------------------
+
+# Javascript
+
+# Variable Names
+
+Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
+
+| Prefix | Variable Type |
+| --- | --- |
+| b | Boolean |
+| i | Integer |
+| f | Float |
+| s | String |
+| a | Array |
+| o | Object |
+| c | Callback |
+| m | Mixed |
+| e | jQuery Element |
+
+**Javascript**
+
+```javascript
+<script type="text/javascript">
+
+var iCount = 100;
+var fPi = 3.14;
+var sValue = 'Foo bar baz';
+var aIds = [ 101, 102, 103 ];
+var oDate = { foo: ..., bar: ... };
+
+var cStuff = function( ... ) {
+	return ...;
+};
+
+...
 ```
 
 
