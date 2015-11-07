@@ -125,13 +125,19 @@ class Geko_Bar_SomeThing
 
 ```
 
+## Function Names
 
+If possible, standalone functions should be avoided. Better to have them as static methods to prevent any naming conflicts, and keeps code more organized.
 
-------------------------------------------
+## Indentation/Spacing
+
+* Use tabs
+* Use space
+
 
 # Javascript
 
-# Variable Names
+## Variable Names
 
 Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
@@ -147,7 +153,7 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 | m | Mixed |
 | e | jQuery Element |
 
-**Javascript**
+**Sample Code**
 
 ```javascript
 <script type="text/javascript">
@@ -164,16 +170,3 @@ var cStuff = function( ... ) {
 
 ...
 ```
-
-
-
-
-# Function Names
-
-If possible, standalone functions should be avoided. Better to have them as static methods to prevent any naming conflicts, and keeps code more organized.
-
-
-# Indentation/Spacing
-
-* Use tabs
-* Use space
