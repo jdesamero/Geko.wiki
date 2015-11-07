@@ -1,4 +1,8 @@
-The purpose of these coding conventions is to ensure that written code is more readable, easier to maintain, and easier to share between developers.
+The purpose of these coding conventions is to ensure that code is written in a consistent manner. This has a number of key benefits as it makes the code:
+
+* more readable
+* easier to maintain
+* easier to share between developers.
 
 # HTML
 
