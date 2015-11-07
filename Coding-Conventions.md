@@ -4,6 +4,7 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 
 | Prefix | Variable Type |
 | --- | --- |
+| b | Boolean |
 | i | Integer |
 | f | Float |
 | s | String |
