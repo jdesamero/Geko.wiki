@@ -25,6 +25,8 @@ $sValue = 'Foo bar baz';
 $aIds = array( 101, 102, 103 );
 $oDate = new DateTime( ... );
 
+$rResult = mysql_query( ... );
+
 $cStuff = function( ... ) {
 	return ...;
 };
@@ -167,6 +169,8 @@ var oDate = { foo: ..., bar: ... };
 var cStuff = function( ... ) {
 	return ...;
 };
+
+var eTd = $( 'table > tbody > tr > td' );
 
 ...
 ```
