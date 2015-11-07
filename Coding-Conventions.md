@@ -152,6 +152,7 @@ class Geko_Bar_SomeThing
 If possible, standalone functions should be avoided. Better to have them as static methods to prevent any naming conflicts, and keeps code more organized.
 
 
-# Indentation
+# Indentation/Spacing
 
-Use tabs
+* Use tabs
+* Use space
