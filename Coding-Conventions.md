@@ -136,6 +136,12 @@ If possible, standalone functions should be avoided. Better to have them as stat
 * Use tabs
 * Use space
 
+## Other
+
+Strings
+
+* Use single quotes ('') for string literals, double quotes ("") of there are escape characters such as `\n`, `\t`, etc.
+* Use `sprintf` when concatenating strings. Do: `$sFoo = sprintf( '%s %s', $sFirstName, $sLastName );`. Don't: `$sFoo = $sFirstName . ' ' . $sLastName;`
 
 # Javascript
 
