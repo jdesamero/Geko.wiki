@@ -1,5 +1,9 @@
 # PHP
 
+## Variable Names
+
+Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
+
 | Prefix | Variable Type |
 | --- | --- |
 | b | Boolean |
@@ -11,8 +15,6 @@
 | r | Resource |
 | c | Callback |
 | m | Mixed |
-
-Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
 ```php
 <?php
