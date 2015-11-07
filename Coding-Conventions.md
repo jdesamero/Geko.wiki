@@ -34,7 +34,7 @@ $cStuff = function( ... ) {
 
 ## Class/Method Names
 
-The naming and organization of class files, which reflects the actual class names follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html).
+The naming and organization of class files, which reflects the actual class names follows that of [Zend Framework](http://framework.zend.com/manual/1.12/en/coding-standard.naming-conventions.html). This allows for the auto-loading of classes so that they don't have to be `require`'d explicitly.
 
 **Naming of Files**
 
