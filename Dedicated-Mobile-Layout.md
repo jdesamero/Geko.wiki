@@ -1,5 +1,7 @@
 Do this in `includes/functions.inc.php`
 
+Type of device (mobile or desktop) is determined automatically by the `Geko_Wp_Resolver_Path_Mobile` instance.
+
 ```php
 <?php
 
@@ -19,6 +21,7 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 
 ```
 
+Force toggling between mobile and desktop layout (via `toggle_device` URL query string).
 
 ```php
 <?php
