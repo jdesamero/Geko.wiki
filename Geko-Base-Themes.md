@@ -6,7 +6,7 @@ A Geko Theme relies on the [[Geko Core Plugin]]. The **Geko Core Plugin** has a 
 
 ## How It Works
 
-First, the `functions.php` file in the theme ensures that the **Geko Core Plugin** is active and loaded. This file contains boilerplate code that shouldn't be modified. A number of classes, prefixed with `Geko_Wp_` (and `Geko_`) can now be utilized and extended.
+First, the `functions.php` file in the theme ensures that the **Geko Core Plugin** is active and loaded. (This file contains boilerplate code that shouldn't be modified.) A number of classes, prefixed with `Geko_Wp_` (and `Geko_`) can now be utilized and extended.
 
 As a convention, classes within a **Geko Theme** that extend `Geko_Wp_` classes should use the `Gloc_` prefix (which stands for *G*eko *loc*al).
 
@@ -15,7 +15,7 @@ For example, in `includes/functions.inc.php`:
 ```php
 <?php
 
-//
+// do customizations normally done in functions.php here
 class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 {
 	
