@@ -299,6 +299,8 @@ Instead of implementing calls to `get_header()`, `get_footer()`, etc., a page te
 
 The naming of the class is directly related to the name of the Wordpress template file (very important in ensuring the class is loaded correctly). The class name should be prefixed with `Gloc_Layout_` followed by the camel-cased inflection of the file name, not including the `.php` extension. So, for example, the class name for file name `foo_bar_baz.php` will be `Gloc_Layout_FooBarBaz`. Dashes in the file name will be treated like an underscore, so for file name `one-two-three.php` the class name would be `Gloc_Layout_OneTwoThree`.
 
+For more details see [[Layout Class Naming Conventions]].
+
 ### Examples
 
 Below is a rough class definition for `page.php`, which displays the content of a Wordpress page.
