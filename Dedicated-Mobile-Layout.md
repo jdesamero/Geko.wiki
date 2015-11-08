@@ -22,18 +22,6 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 
 ```
 
-```php
-<?php
-
-//
-class Gloc_Layout_Mobile_Homepage extends Gloc_Layout_Homepage
-{
-	
-}
-
-```
-
-
 Template files:
 
 ```
@@ -49,6 +37,17 @@ themes\
 			layout_main.php
 			style.css
 		...
+```
+
+```php
+<?php
+
+//
+class Gloc_Layout_Mobile_Homepage extends Gloc_Layout_Homepage
+{
+	
+}
+
 ```
 
 
