@@ -4,6 +4,8 @@ The purpose of these coding conventions is to ensure that code is written in a c
 * easier to maintain
 * easier to share between developers
 
+The Geko Framework makes heavy use of inflected values in a number of places (eg: `getSomeStuff()` corresponds to `$aValues[ 'some_stuff' ]`) in an attempt to reduce the need for boilerplate code. Therefore, it's key to use camel-cased values, or lower-cased and underscored names where required.
+
 # HTML
 
 Content to come...
