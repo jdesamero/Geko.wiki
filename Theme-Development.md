@@ -174,13 +174,18 @@ Initialization `includes/functions.inc.php`
 ```php
 <?php
 
-...
-
-function geko_render_template() {
-	include( TEMPLATEPATH . '/render.php' );
+//
+class Gloc_Bootstrap extends Geko_Wp_Bootstrap
+{
+	...
 }
 
-...
+
+$oBoot = Gloc_Bootstrap::getInstance();
+
+$oBoot->config( array(
+	...	
+) )->init()->run();
 
 ```
 
