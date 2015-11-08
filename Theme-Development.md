@@ -170,7 +170,7 @@ Theme directory structure
 
 The `includes/functions.inc.php` should extend the `Geko_Wp_Bootstrap` class (which is a *Singleton*). This singleton is responsible for loading a number of optional components (via `config()` method) and rendering of the template (via `run()` method).
 
-For more details see [[Bootstrap Class]].
+For more details see [[includes/functions.inc.php|includes\functions.inc.php]] and [[Bootstrap Class]].
 
 ```php
 <?php
