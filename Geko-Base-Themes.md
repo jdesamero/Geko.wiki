@@ -4,6 +4,14 @@ Developing a Geko Theme using the Geko Framework differs in a number of ways fro
 
 A Geko Theme relies on the [[Geko Core Plugin]]. The **Geko Core Plugin** has a number of base classes and libraries required to get a Geko Theme started.
 
+## How It Works
+
+First, the `functions.php` file in the theme ensures that the **Geko Core Plugin** is active and loaded. This file contains boilerplate code that shouldn't be modified. A number of classes, prefixed with `Geko_Wp_` (and `Geko_`) can now be utilized and extended.
+
+As a convention, classes within the **Geko Theme** that extend `Geko_Wp_` classes should use the `Gloc_` prefix (which stands for *G*eko *Loc*al).
+
+## Geko Base Themes
+
 When developing using Geko, there are 3 base themes to choose from:
 
 * [[Geko Bare Minimum|Geko Base Themes#geko-bare-minimum]]
