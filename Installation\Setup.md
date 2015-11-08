@@ -6,3 +6,15 @@ Pre-requisites: Must have an existing Wordpress deployment
 4. Login to the Wordpress backend
 5. Go to **Plugins** and activate the **Geek Oracle Core** plugin
 6. Go to **Themes** and activate theme selected in step 3
+
+Plugins:
+
+The Geko Framework works in conjunction with a number of other plugins:
+
+* WP PageNavi
+* Geko Navigation Management (requires Geko Core)
+* ACF (Advanced Custom Fields) Pro
+* Gravity Forms
+* CPT (Custom Post Types) UI
+* WooCommerce
+
