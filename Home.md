@@ -13,17 +13,21 @@ Welcome to the Geko wiki!
 	* [[Working with Post and Page Attachments]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
-* [[Bootstrap Class]]
-* [[Entity and Query Classes]]
-* [[Entity Object Methods]]
-* [[Query Object Methods]]
-* [[Entity Metadata System]]
-* [[Management Classes]]
-* [[Language Management]]
-* [[Service Class]]
-* [[Enumerations]]
-* [[Email Notifications]]
-* [[Points System]]
+* Geko Class Reference
+	* [[Bootstrap Class]]
+	* [[Entity and Query Classes]]
+	* [[Entity Object Methods]]
+	* [[Query Object Methods]]
+	* [[Entity Metadata System]]
+	* [[Management Classes]]
+	* [[Language Management]]
+	* [[Service Class]]
+	* [[Enumerations]]
+	* [[Email Notifications]]
+	* [[Points System]]
+* Geko Plugins
+	* [[Navigation Management]]
+	* [[Password Protection]]
 
 **Re-organization in-progress**
 
