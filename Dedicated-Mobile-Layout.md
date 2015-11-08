@@ -22,6 +22,24 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 
 ```
 
+Template files:
+
+```
+themes\
+	[theme folder]\
+		...
+		index.php
+		layout_main.php
+		single.php
+		style.css
+		mobile\					// these would kick in if viewing site on mobile device
+			index.php
+			layout_main.php
+			style.css
+		...
+```
+
+
 Force toggling between mobile and desktop layout (via `toggle_device` URL query string).
 
 ```php
