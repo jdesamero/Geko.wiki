@@ -11,10 +11,15 @@ Plugins:
 
 The Geko Framework works in conjunction with a number of other plugins:
 
-* WP PageNavi
-* Geko Navigation Management (requires Geko Core)
-* ACF (Advanced Custom Fields) Pro
-* Gravity Forms
-* CPT (Custom Post Types) UI
-* WooCommerce
+| Plugin | Use | Notes |
+| ------ | --- |  |
+| WP-PageNavi | Advanced paging navigation |  |
+| Geko Navigation Management | Custom navigation menus using `Zend_Navigation` classes | Requires **Geko Core** Plugin |
+| Advanced Custom Fields Pro | Intuitive, widgetized post custom fields |  |
+| Gravity Forms | Custom form builder |  |
+| Gravity Forms User Registration Add-On | For handling user registrations |  |
+| Custom Post Type UI | Create custom post types and taxonomies via the Wordpress back-end |  |
+| WooCommerce | eCommerce Solution |  |
+
+
 
