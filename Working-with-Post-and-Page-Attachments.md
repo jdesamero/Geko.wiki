@@ -54,8 +54,8 @@ with "slideshow_images" as a value. In the example below, the images are used in
 Template Name: Homepage
 */
 
-//
-class Gloc_Layout_Template extends Gloc_Layout
+// for homepage.php
+class Gloc_Layout_Homepage extends Gloc_Layout
 {
 	...
 
@@ -86,8 +86,6 @@ class Gloc_Layout_Template extends Gloc_Layout
 	}
 	
 }
-
-geko_render_template();
 
 ```
 
@@ -141,7 +139,7 @@ if there is one specified.
 <?php
 
 // this is category.php
-class Gloc_Layout_Template extends Gloc_Layout
+class Gloc_Layout_Category extends Gloc_Layout
 {
 	...
 
@@ -179,7 +177,5 @@ class Gloc_Layout_Template extends Gloc_Layout
 	}
 
 }
-
-geko_render_template();
 
 ```
