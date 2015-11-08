@@ -25,7 +25,7 @@ Welcome to the Geko wiki!
 * [[Email Notifications]]
 * [[Points System]]
 
-** Re-organization in-progress**
+**Re-organization in-progress**
 
 * [[Setting Up Geko Core Plugin and a Scratch Wordpress Theme]]
 * [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
