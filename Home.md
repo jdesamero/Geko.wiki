@@ -3,7 +3,7 @@ Welcome to the Geko wiki!
 ## Index
 
 * [[Coding Conventions]]
-* [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
+* [[Installation/Setup]]
 * [[Geko Core Plugin]]
 * [[Setting Up Geko Core Plugin and a Scratch Wordpress Theme]]
 * [[Theme Development]]
@@ -25,3 +25,4 @@ Welcome to the Geko wiki!
 * [[Enumerations]]
 * [[Email Notifications]]
 * [[Points System]]
+* [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
