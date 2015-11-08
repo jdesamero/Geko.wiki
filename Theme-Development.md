@@ -199,6 +199,15 @@ Content to come...
 
 Default rendering behavior is defined in the `templateInclude()` method of the `Geko_Wp_Bootstrap` class (`plugins/geko_core/library/Geko/Wp/Bootstrap.php`).
 
+The default layout stack is:
+
+| File | Class |
+| ---- | ----- |
+| layout_main.php | Gloc_Layout_Main |
+| layout_widgets.php | Gloc_Layout_Widgets |
+| [active_template].php | Gloc_Layout_[ActiveTemplate] |
+
+
 ## Main Layout
 
 The `layout_main.php` file has the code for the `Gloc_Layout_Main` class, which is the first layout class 
