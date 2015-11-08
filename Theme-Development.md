@@ -293,10 +293,13 @@ More details [here](layout_widgets.php).
 _For background, see [Wordpress: Template Hierarchy](http://codex.wordpress.org/Template_Hierarchy)._
 
 Instead of implementing calls to `get_header()`, `get_footer()`, etc., a page template, such as 
-`homepage.php`, `page.php`, `single.php`, etc. now has a class definition for `Gloc_Layout_Template`. 
-This class now implements the "hooks" which get called in `Gloc_Layout_Main`.
+`homepage.php`, `page.php`, `single.php`, etc. now has a class definition that extends `Gloc_Layout`. This class now implements the "hooks" which get called in `Gloc_Layout_Main`.
 
-At the end of the class declaration, `geko_render_template()` is called which renders the final page output.
+### Naming
+
+The naming of the class is directly related to the name of the Wordpress template file (very important in ensuring the class is loaded correctly). The class name should be prefixed with `Gloc_Layout_` followed by the camel-cased inflection of the file name, not including the `.php` extension. So, for example, the class name for file name `foo_bar_baz.php` will be `Gloc_Layout_FooBarBaz`. Dashes in the file name will be treated like an underscore, so for file name `one-two-three.php` the class name would be `Gloc_Layout_OneTwoThree`.
+
+### Examples
 
 Below is a rough class definition for `page.php`, which displays the content of a Wordpress page.
 
@@ -304,7 +307,7 @@ Below is a rough class definition for `page.php`, which displays the content of 
 <?php
 
 //
-class Gloc_Layout_Template extends Gloc_Layout
+class Gloc_Layout_Page extends Gloc_Layout
 {	
 	
 	//
@@ -353,8 +356,6 @@ class Gloc_Layout_Template extends Gloc_Layout
 
 }
 
-geko_render_template();
-
 ```
 
 Below is a rough class definition for `index.php`, which displays a list of the most recent Wordpress 
@@ -364,7 +365,7 @@ posts.
 <?php
 
 //
-class Gloc_Layout_Template extends Gloc_Layout
+class Gloc_Layout_Index extends Gloc_Layout
 {	
 	//
 	public function echoContent() {
@@ -394,7 +395,5 @@ class Gloc_Layout_Template extends Gloc_Layout
 	}
 	
 }
-
-geko_render_template();
 
 ```
