@@ -39,16 +39,32 @@ themes\
 		...
 ```
 
+The prefix for the mobile templates will be `Gloc_Layout_Mobile_`.
+
 ```php
 <?php
 
-//
-class Gloc_Layout_Mobile_Homepage extends Gloc_Layout_Homepage
+// if only certain parts of the default (desktop) template needs to be modified, then the default template class can be extended
+class Gloc_Layout_Mobile_Index extends Gloc_Layout_Index
 {
 	
 }
 
 ```
+
+
+
+```php
+<?php
+
+// if starting fresh, simply extend Gloc_Layout
+class Gloc_Layout_Mobile_Index extends Gloc_Layout
+{
+	
+}
+
+```
+
 
 
 Force toggling between mobile and desktop layout (via `toggle_device` URL query string).
