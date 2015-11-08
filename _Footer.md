@@ -1,1 +1,1 @@
-![[Geko Framework|https://github.com/jdesamero/Geko]](http://dev.geekoracle.com/wiki_images/Geko/geko_logo_lightgray.png)
+![Geko Framework](http://dev.geekoracle.com/wiki_images/Geko/geko_logo_lightgray.png)
