@@ -75,7 +75,7 @@ Abbreviation Map
 | `dlhis` | `DownloadHistory` |
 | `expdate` | `ExpirationDate` |
 | `emsg` | `EmailMessage` |
-| `enum | `Enumeration` |
+| `enum` | `Enumeration` |
 | `lang` | `Language` |
 | `loc` | `Location` |
 | `mng` | `Manage` |
