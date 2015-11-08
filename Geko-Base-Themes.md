@@ -28,7 +28,8 @@ And in `includes/library/Gloc/Layout.php`
 ```php
 <?php
 
-// layout classes can extend Gloc_Layout instead of Geko_Wp_Layout directly, allowing for theme specific customizations
+// layout classes can extend Gloc_Layout instead of Geko_Wp_Layout directly,
+// allowing for theme specific customizations
 class Gloc_Layout extends Geko_Wp_Layout
 {
 	...
