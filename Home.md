@@ -4,7 +4,6 @@ Welcome to the Geko wiki!
 
 * [[Coding Conventions]]
 * [[Installation\Setup]]
-* [[Geko Core Plugin]]
 * [[Geko Base Themes]]
 * [[Theme Development]]
 	* [[includes\functions.inc.php]]
@@ -14,6 +13,7 @@ Welcome to the Geko wiki!
 	* [[Working with Post and Page Attachments]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
+* [[Geko Core Plugin]]
 
 **Geko Class Reference**
 
