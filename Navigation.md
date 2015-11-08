@@ -1,5 +1,10 @@
 Page navigation is achieved via the [[Geko Navigation Management Plugin|Navigation Management]].
 
+TO DO:
+
+* Need screenshots of Wordpress back-end showing navigation setup
+* Show example front-end results
+
 ```php
 <?php
 
