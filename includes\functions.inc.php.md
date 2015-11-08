@@ -46,3 +46,28 @@ $oBoot->config( array(
 ) )->init()->run();
 
 ```
+
+Abbreviation Map
+
+| Short | Full |
+| ----- | ---- |
+| cat | Category |
+| cont | Contact |
+| custhks | CustomHooks |
+| defcat | DefaultCategory |
+| dlhis | DownloadHistory |
+| expdate | ExpirationDate |
+| emsg | EmailMessage |
+| enum | Enumeration |
+| lang | Language |
+| loc | Location |
+| mng | Manage |
+| navmng | NavigationManagement |
+| op | Operation |
+| pnt | Point |
+| posttmpl | PostTemplate |
+| rslv | Resolver |
+| tmpl | Template |
+| wc | WooCommerce |
+
+
