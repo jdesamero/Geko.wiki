@@ -149,8 +149,20 @@ If possible, standalone functions should be avoided. Better to have them as stat
 
 ## Indentation/Spacing
 
-* Use tabs
-* Use space
+Use tabs when indenting (rather than multiple spaces)
+
+Use space in expressions to separate operators make things more readable.
+
+```php
+<?php
+
+// do this
+$aValues = array( 1, 2, 3, $aFoo[ 'some_stuff' ], $this->getStuff( $sParam ) );
+
+// don't this
+$aValues=array(1,2,3,$aFoo['some_stuff'],$this->getStuff($sParam));
+
+```
 
 ## Other
 
@@ -161,14 +173,14 @@ Use single quotes ('') for string literals, double quotes ("") if there are esca
 ```php
 <?php
 
-$sValue = 'Do some stuff';		// This is preferred to the one below
+$sValue = 'Do some stuff';			// This is preferred to the one below
 $sValue = "Do some stuff";
 
 $sFoo = "\tDo some other stuff\n";		// Has escape characters, so use double quotes
 
 ```
 
-Use `sprintf` instead of dot (.) operator when concatenating strings. It's a little more verbose, but makes code a little more readable.
+Use `sprintf()` instead of dot (`.`) operator when concatenating strings. It's a little more verbose, but makes code a little more readable.
 
 ```php
 <?php
