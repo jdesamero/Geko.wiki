@@ -55,6 +55,4 @@ Content to come...
 
 # Developing in the Geko Framework
 
-Developing a Geko Theme using the Geko Framework differs in a number of ways from standard Wordpress theme development. It aims to solve a number of problems:
-
-* how code is structured (especially when functionality becomes more complex).
+Developing a Geko Theme using the Geko Framework differs in a number of ways from standard Wordpress theme development.
