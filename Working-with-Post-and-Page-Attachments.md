@@ -3,9 +3,12 @@ In the `functions.inc.php`, initialize the Gloc_Post_Meta and/or Gloc_Page_Meta 
 ```php
 <?php
 ...
-Gloc_Post_Meta::getInstance()->init();
-Gloc_Page_Meta::getInstance()->init();
+$oBoot->config( array(
 
+    'page.meta' => TRUE,
+    'post.meta' => TRUE
+
+) )->init()->run();
 ```
 
 ## Page Meta
