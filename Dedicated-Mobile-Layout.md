@@ -1,3 +1,5 @@
+Do this in `includes/functions.inc.php`
+
 ```php
 <?php
 
@@ -64,5 +66,15 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 	}
 	
 }
+
+// get singleton instance
+$oBoot = Gloc_Bootstrap::getInstance();
+
+// configure, initialize, and run
+$oBoot->config( array(
+	...
+	'sess' => TRUE			// initialize session handling
+	...
+) )->init()->run();
 
 ```
