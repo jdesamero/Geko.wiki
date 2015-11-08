@@ -8,6 +8,12 @@ When developing using Geko, there are 3 base themes to choose from:
 
 As the name suggests, the **Geko Bare Minimum** theme contains the bare minimum files to get a Geko theme started.
 
+Things to note about this theme:
+
+* Completely empty `style.css`
+* Has two Wordpress template files, `index.php` and `single.php`
+* Minimum boilerplate code to get the theme going `functions.php`, `layout_main.php`, `layout_widgets.php`, etc.
+
 Files in the **Geko Bare Minimum** theme:
 
 ```
