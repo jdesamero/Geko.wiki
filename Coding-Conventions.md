@@ -8,7 +8,7 @@ The **Geko Framework** makes heavy use of inflected values in a number of places
 
 # HTML
 
-Use double quotes ("") for attributes, not single quotes ('').
+Use double quotes (`""`) for attributes, not single quotes (`''`).
 
 ```html
 
@@ -93,13 +93,13 @@ The naming and organization of class files, which reflects the actual class name
 **Naming of Files**
 
 * Classes are organized hierarchically into folders
-* A folder or PHP file should only contain alpha-numeric characters. Spaces ( ), underscores (_), dashes (-) and other special are not allowed. The only exception is that a PHP file would have a `.php` file extension.
+* A folder or PHP file should only contain alpha-numeric characters. Spaces (` `), underscores (`_`), dashes (`-`) and other special are not allowed. The only exception is that a PHP file would have a `.php` file extension.
 * Files and folders should be camel-cased, with the first character always capitalized
 
 **Naming of Classes/Properties/Methods**
 
 * The name of the class itself follows the hierarchy of the file structure. For instance, if the file hierarchy is `Geko/Foo/SomeStuff.php` the name of the class would be `Geko_Foo_SomeStuff`.
-* Properties follow the same naming conventions for variables mentioned above. If a class is meant to be sub-classed, then protected properties should be prefixed with an underscore (_).
+* Properties follow the same naming conventions for variables mentioned above. If a class is meant to be sub-classed, then protected properties should be prefixed with an underscore (`_`).
 * Method names should be camel-cased, always beginning in lowercase.
 
 **Other Notes**
@@ -204,7 +204,7 @@ $aValues=array(1,2,3,$aFoo['some_stuff'],$this->getStuff($sParam));
 
 **Strings**
 
-Use single quotes ('') for string literals, double quotes ("") if there are escape characters such as `\n`, `\t`, etc.
+Use single quotes (`''`) for string literals, double quotes (`""`) if there are escape characters such as `\n`, `\t`, etc.
 
 ```php
 <?php
