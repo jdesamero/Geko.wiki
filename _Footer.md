@@ -1,1 +1,1 @@
-<div style="text-align: right;"><a href="https://github.com/jdesamero/Geko" target="_blank" style="display: inline-block;"><img src="http://dev.geekoracle.com/wiki_images/Geko/geko_logo_lightgray.png" width="200" /></a></div>
+<a href="https://github.com/jdesamero/Geko" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/geko_logo_lightgray.png" width="200" style="display: inline-block; float: right;" /></a>
