@@ -12,6 +12,7 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 	//
 	public function modifyResolverBeforeAddPath( $oResolve ) {
 		
+		// the "default" path is the fallback, in case a corresponding mobile template is not found/defined
 		$oResolve->addPath( 'mobile', new Geko_Wp_Resolver_Path_Mobile(), array( 'default' ) );
 		
 		return $oResolve;
