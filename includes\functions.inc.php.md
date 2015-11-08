@@ -1,4 +1,4 @@
-This page contains a bootstrap class (with type of Geko_Wp_Bootstrap) for initializing/setting up of the theme. You can define values, invoke plugins, etc.
+This page contains a bootstrap class (with type of `Geko_Wp_Bootstrap`) for initializing/setting up of the theme. You can define values, invoke plugins, etc.
 
 ```php
 <?php
