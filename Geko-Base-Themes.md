@@ -14,6 +14,11 @@ Things to note about this theme:
 * Has two Wordpress template files, `index.php` and `single.php`
 * Minimum boilerplate code to get the theme going `functions.php`, `layout_main.php`, `layout_widgets.php`, etc.
 
+You would use this theme when:
+
+* Developing a specialty theme from scratch
+* Learn how to develop using the Geko framework
+
 Files in the **Geko Bare Minimum** theme:
 
 ```
