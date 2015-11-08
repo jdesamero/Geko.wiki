@@ -154,10 +154,32 @@ If possible, standalone functions should be avoided. Better to have them as stat
 
 ## Other
 
-Strings
+**Strings**
 
-* Use single quotes ('') for string literals, double quotes ("") of there are escape characters such as `\n`, `\t`, etc.
-* Use `sprintf` when concatenating strings. Do: `$sFoo = sprintf( '%s %s', $sFirstName, $sLastName );`. Don't: `$sFoo = $sFirstName . ' ' . $sLastName;`
+Use single quotes ('') for string literals, double quotes ("") if there are escape characters such as `\n`, `\t`, etc.
+
+```php
+<?php
+
+$sValue = 'Do some stuff';		// This is preferred to the one below
+$sValue = "Do some stuff";
+
+$sFoo = "\tDo some other stuff\n";		// Has escape characters, so use double quotes
+
+```
+
+Use `sprintf` instead of dot (.) operator when concatenating strings. It's a little more verbose, but makes code a little more readable.
+
+```php
+<?php
+
+// preferred way of doing things
+$sFoo = sprintf( '%s %s', $sFirstName, $sLastName );
+
+// try not to do this
+$sFoo = $sFirstName . ' ' . $sLastName;
+
+```
 
 # Javascript
 
