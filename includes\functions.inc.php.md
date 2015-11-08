@@ -12,37 +12,18 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 
 }
 
-$aDb = array( 'Wp_Db_Adapter', array(
-	'adapterNamespace' => 'Geko',
-	'resolveNamedParams' => TRUE
-) );
-
+// get singleton instance
 $oBoot = Gloc_Bootstrap::getInstance();
 
+// configure, initialize, and run
 $oBoot->config( array(
 	...
-	'db' => $aDb,
-	...	
 ) )->init()->run();
 ```
 
-Once set up, components can now be used...
+**Using `config()`**
 
-
-```php
-<?php
-
-// get "db" component
-$oDb = Geko_Wp::get( 'db' );
-$oDb = Geko::get( 'db' );
-
-// works on Geko_Wp_Layout class
-$oDb = $this->regGet( 'db' );
-
-...
-```
-
-**Using config()**
+The `config()` method takes an associative array of parameters as an argument.
 
 ```php
 <?php
