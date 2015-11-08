@@ -2,8 +2,8 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 ## Index
 
-* [[Coding Conventions]]
 * [[Installation\Setup]]
+* [[Coding Conventions]]
 * [[Geko Base Themes]]
 * [[Theme Development]]
 	* [[includes\functions.inc.php]]
