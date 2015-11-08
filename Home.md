@@ -1,4 +1,4 @@
-Welcome to the Geko wiki!
+Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plugin**.
 
 ## Index
 
