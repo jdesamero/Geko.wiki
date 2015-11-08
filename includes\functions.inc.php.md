@@ -47,6 +47,19 @@ $oBoot->config( array(
 
 ```
 
+Hard-coded Components
+
+| Short | Description |
+| ----- | ----------- |
+| path | Path |
+| load_ext | Load Extensions |
+| db | Database |
+| sess | Session |
+| consts | Constants |
+| setup | Setup |
+| hooks | Hooks |
+| gf | Gravity Forms |
+
 Abbreviation Map
 
 | Short | Full |
