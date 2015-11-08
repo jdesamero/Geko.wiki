@@ -1,0 +1,68 @@
+```php
+<?php
+
+//
+class Gloc_Bootstrap extends Geko_Wp_Bootstrap
+{
+	
+	//
+	public function modifyResolverBeforeAddPath( $oResolve ) {
+		
+		$oResolve->addPath( 'mobile', new Geko_Wp_Resolver_Path_Mobile(), array( 'default' ) );
+		
+		return $oResolve;
+	}
+	
+}
+
+```
+
+
+```php
+<?php
+
+//
+class Gloc_Bootstrap extends Geko_Wp_Bootstrap
+{
+	
+	//
+	public function modifyResolverBeforeAddPath( $oResolve ) {
+		
+		// toggle the device view
+		if ( isset( $_GET[ 'toggle_device' ] ) ) {
+			
+			$sDevice = $_GET[ 'toggle_device' ];
+			
+			if ( 'mobile' == $sDevice ) {
+				$_SESSION[ 'current_device' ] = 'mobile';
+			} elseif ( 'desktop' == $sDevice ) {
+				$_SESSION[ 'current_device' ] = 'desktop';
+			} else {
+				unset( $_SESSION[ 'current_device' ] );
+			}
+			
+		}
+		
+		$bUseMobileResolver = FALSE;
+		
+		if ( $sDevice = $_SESSION[ 'current_device' ] ) {
+			
+			// current device was set by the user
+			if ( 'mobile' == $sDevice ) {
+				$bUseMobileResolver = TRUE;
+			}
+			
+		} else {
+			$bUseMobileResolver = TRUE;
+		}
+		
+		if ( $bUseMobileResolver ) {
+			$oResolve->addPath( 'mobile', new Geko_Wp_Resolver_Path_Mobile(), array( 'default' ) );
+		}
+		
+		return $oResolve;
+	}
+	
+}
+
+```
