@@ -8,11 +8,47 @@ The **Geko Framework** makes heavy use of inflected values in a number of places
 
 # HTML
 
-Content to come...
+Use double quotes ("") for attributes, not single quotes ('').
+
+```html
+
+<!-- do this -->
+<a href="index.html" title="Link to Home Page">Home</a>
+
+<!-- not this -->
+<a href='index.html' title='Link to Home Page'>Home</a>
+
+```
+
+Tags that have no content, such as `br` and `input` should end in ' />' and not just '>'.
+
+```html
+
+<!-- do this -->
+<input type="text" name="foo" value="" /><br />
+
+<!-- not this -->
+<input type="text" name="foo" value=""><br>
+
+```
 
 # CSS
 
-Content to come...
+Class names should be lower-cased and underscored, not camel-cased.
+
+```css
+
+/* do this */
+a.big_letters {
+	...
+}
+
+/* not this */
+a.BigLetters {
+	...
+}
+
+```
 
 # PHP
 
