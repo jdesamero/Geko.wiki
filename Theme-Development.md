@@ -5,8 +5,7 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 * [[The Problem with Wordpress Template Files|Theme Development#the-problem-with-wordpress-template-files]]
 * [[Layout Classes Explained|Theme Development#layout-classes-explained]]
 * [[Directory Structure|Theme Development#directory-structure]]
-* [[Initialization|Theme Development#initialization]]
-* [[Rendering|Theme Development#rendering]]
+* [[Bootstrap|Theme Development#bootstrap]]
 * [[Main Layout|Theme Development#main-layout]]
 	* [[layout_main.php]]
 * [[Widgets|Theme Development#widgets]]
@@ -167,9 +166,9 @@ Theme directory structure
 				style.css
 				...
 
-## Initialization
+## Bootstrap
 
-Initialization `includes/functions.inc.php`
+The `includes/functions.inc.php` should extend the `Geko_Wp_Bootstrap` class (which is a *Singleton*). This singleton is responsible for loading a number of optional components (via `config()` method) and rendering of the template (via `run()` method).
 
 ```php
 <?php
@@ -183,55 +182,20 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 
 $oBoot = Gloc_Bootstrap::getInstance();
 
+// "fluent" interface is employed, for convenience
 $oBoot->config( array(
 	...	
 ) )->init()->run();
 
 ```
 
-## Rendering
+### Configuration
 
-The `Renderer.php` file includes the classes from `layout_main.php`, `layout_widgets.php`, and the current 
-page template.
+Content to come...
 
-The `init()` method is called on each layout class, which in turn registers it to another class (an 
-instance of `Geko_Layout_Renderer`), which basically outputs a page by calling its `render()` method.
+### Rendering
 
-```php
-<?php
-
-require_once( TEMPLATEPATH . '/layout_main.php' );
-require_once( TEMPLATEPATH . '/layout_widgets.php' );
-
-// initialize the various layout classes
-// layout classes are an instance of Geko_Layout
-Gloc_Layout_Main::getInstance()->init();
-Gloc_Layout_Widgets::getInstance()->init();
-
-// loads the current Wordpress page template
-Gloc_Layout_Template::getInstance()->init();
-
-// render the final layout
-// the layout renderer class is an instance of Geko_Layout_Renderer
-Gloc_Layout_Renderer::getInstance()->render();
-
-```
-
-In the above example, there is essentially a "stack" of three layout classes (`Gloc_Layout_Main`, 
-`Gloc_Layout_Widgets`, and `Gloc_Layout_Template`). It's possible to add more, if need be.
-
-```php
-<?php
-...
-Gloc_Layout_Template::getInstance()->init();
-
-// additional layouts
-Gloc_Layout_Foo::getInstance()->init();
-Gloc_Layout_Bar::getInstance()->init();
-Gloc_Layout_Baz::getInstance()->init();
-...
-
-```
+Content to come...
 
 ## Main Layout
 
