@@ -3,7 +3,7 @@ Welcome to the Geko wiki!
 ## Index
 
 * [[Coding Conventions]]
-* [[Installation/Setup]]
+* [[Installation\Setup]]
 * [[Geko Core Plugin]]
 * [[Theme Development]]
 	* [[includes\functions.inc.php]]
