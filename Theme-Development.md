@@ -197,7 +197,7 @@ Content to come...
 
 ### Rendering
 
-Content to come...
+Default rendering behavior is defined in the `templateInclude()` method of the `Geko_Wp_Bootstrap` class (`plugins/geko_core/library/Geko/Wp/Bootstrap.php`).
 
 ## Main Layout
 
