@@ -1,3 +1,7 @@
+# Introduction
+
+Developing a Geko Theme using the Geko Framework differs in a number of ways from standard Wordpress theme development. It utilizes a very object-oriented approach to development (rather than procedural) for better organization and structure of code.
+
 When developing using Geko, there are 3 base themes to choose from:
 
 * [[Geko Bare Minimum|Geko Base Themes#geko-bare-minimum]]
@@ -52,7 +56,3 @@ Content to come...
 # Geko Base with Login
 
 Content to come...
-
-# Developing in the Geko Framework
-
-Developing a Geko Theme using the Geko Framework differs in a number of ways from standard Wordpress theme development.
