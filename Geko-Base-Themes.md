@@ -1,10 +1,12 @@
 When developing using Geko, there are 3 base themes to choose from:
 
 * [[Geko Bare Minimum|Geko Base Themes#geko-bare-minimum]]
-* Geko Base
-* Geko Base with Login
+* [[Geko Base|Geko Base Themes#geko-base]]
+* [[Geko Base with Login|Geko Base Themes#geko-base-with-login]]
 
 # Geko Bare Minimum
+
+As the name suggests, the **Geko Bare Minimum** theme contains the bare minimum files to get a Geko theme started.
 
 Files in the **Geko Bare Minimum** theme:
 
