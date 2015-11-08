@@ -1,0 +1,1 @@
+Pre-requisites: Must have an existing Wordpress deployment
