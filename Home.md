@@ -11,6 +11,8 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 	* [[layout_widgets.php]]
 	* [[Layout Class Naming Conventions]]
 	* [[Working with Post and Page Attachments]]
+	* [[Navigation]]
+	* [[Pagination]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
 * [[Geko Core Plugin]]
