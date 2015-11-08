@@ -51,36 +51,39 @@ Hard-coded Components
 
 | Short | Description |
 | ----- | ----------- |
-| path | Path |
-| load_ext | Load Extensions |
-| db | Database |
-| sess | Session |
-| consts | Constants |
-| setup | Setup |
-| hooks | Hooks |
-| gf | Gravity Forms |
+| `error` | Error |
+| `debug` | Debug |
+| `geo` | Geography |
+| `currency` | Currency |
+| `path` | Path |
+| `load_ext` | Load Extensions |
+| `db` | Database |
+| `sess` | Session |
+| `consts` | Constants |
+| `setup` | Setup |
+| `hooks` | Hooks |
+| `gf` | Gravity Forms |
 
 Abbreviation Map
 
 | Short | Full |
 | ----- | ---- |
-| cat | Category |
-| cont | Contact |
-| custhks | CustomHooks |
-| defcat | DefaultCategory |
-| dlhis | DownloadHistory |
-| expdate | ExpirationDate |
-| emsg | EmailMessage |
-| enum | Enumeration |
-| lang | Language |
-| loc | Location |
-| mng | Manage |
-| navmng | NavigationManagement |
-| op | Operation |
-| pnt | Point |
-| posttmpl | PostTemplate |
-| rslv | Resolver |
-| tmpl | Template |
-| wc | WooCommerce |
-
+| `cat` | `Category` |
+| `cont` | `Contact` |
+| `custhks` | `CustomHooks` |
+| `defcat` | `DefaultCategory` |
+| `dlhis` | `DownloadHistory` |
+| `expdate` | `ExpirationDate` |
+| `emsg` | `EmailMessage` |
+| `enum | `Enumeration` |
+| `lang` | `Language` |
+| `loc` | `Location` |
+| `mng` | `Manage` |
+| `navmng` | `NavigationManagement` |
+| `op` | `Operation` |
+| `pnt` | `Point` |
+| `posttmpl` | `PostTemplate` |
+| `rslv` | `Resolver` |
+| `tmpl` | `Template` |
+| `wc` | `WooCommerce` |
 
