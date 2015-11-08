@@ -15,6 +15,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 	* [[Pagination]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
+	* [[Dedicated Mobile Layout]]
 
 **Geko Plugins**
 
