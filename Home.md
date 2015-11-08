@@ -15,7 +15,12 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 	* [[Pagination]]
 	* [[Layout with JSON Output]]
 	* [[Populate a Form]]
+
+**Geko Plugins**
+
 * [[Geko Core Plugin]]
+* [[Navigation Management]]
+* [[Password Protection]]
 
 **Geko Class Reference**
 
@@ -30,11 +35,6 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 * [[Enumerations]]
 * [[Email Notifications]]
 * [[Points System]]
-
-**Geko Plugins**
-
-* [[Navigation Management]]
-* [[Password Protection]]
 
 **Re-organization in-progress**
 
