@@ -14,7 +14,7 @@ The Geko Framework works in conjunction with a number of other plugins:
 | Plugin | Use | Notes |
 | ------ | --- | --- |
 | WP-PageNavi | Advanced paging navigation |  |
-| Geko Navigation Management | Custom navigation menus using `Zend_Navigation` classes | Requires **Geko Core** Plugin |
+| [[Geko Navigation Management|Navigation Management]] | Custom navigation menus using `Zend_Navigation` classes | Requires **Geko Core** Plugin |
 | Advanced Custom Fields Pro | Intuitive, widgetized post custom fields |  |
 | Gravity Forms | Custom form builder |  |
 | Gravity Forms User Registration Add-On | For handling user registrations |  |
