@@ -3,9 +3,9 @@ Prerequisites: Wordpress deployment should already be set up.
 
 **1. Creating the Theme Directory**
 
-In your FTP client, navigate to the _themes_ folder. Create a new directory and give it the name of the theme you wish to create. For this example, we'll call it 'scratch'.
+In your FTP client, navigate to the `themes` folder. Create a new directory and give it the name of the theme you wish to create. For this example, we'll call it `scratch`.
 
-In this folder, create an _index.php_ file and add the following code:
+In this folder, create an `index.php` file and add the following code:
 
 ```php
 <?php
@@ -19,7 +19,7 @@ class Gloc_Layout_Template extends Gloc_Layout
 geko_render_template();
 ```
 
-Also in this folder, you will need to create a _style.css_ file and add the following information (with your details, obviously!):
+Also in this folder, you will need to create a `style.css` file and add the following information (with your details, obviously!):
 
 ```css
 /*
@@ -35,7 +35,7 @@ Version: 0.1
 
 **2. Creating Required Files**
 
-Now you need to add some files and folders to your new theme directory. Create a folder called _includes_. In this folder, create a file called _functions.inc.php_ and add the following code:
+Now you need to add some files and folders to your new theme directory. Create a folder called _includes_. In this folder, create a file called `functions.inc.php` and add the following code:
 
 ```php
 <?php
@@ -84,7 +84,7 @@ $oBoot->config( array(
 
 ```
 
-Within _includes_ create a folder called _library_. In this folder, create another folder called _Gloc_ (note casing). Inside _Gloc_, create a file called _Layout.php_ (note casing) and add the following code:
+Within `includes` create a folder called `library`. In this folder, create another folder called `Gloc` (note casing). Inside `Gloc`, create a file called `Layout.php` (note casing) and add the following code:
 
 ```php
 <?php
@@ -96,7 +96,7 @@ class Gloc_Layout extends Geko_Wp_Layout
 }
 ```
 
-Now create a folder within _Gloc_ called _Layout_ (note casing). In this folder, create a file called _Renderer.php_ (note casing) and add the following code:
+Now create a folder within `Gloc` called `Layout` (note casing). In this folder, create a file called `Renderer.php` (note casing) and add the following code:
 
 ```php
 <?php
@@ -108,9 +108,9 @@ class Gloc_Layout_Renderer extends Geko_Wp_Layout_Renderer
 }
 ```
 
-Return to your theme directory (_scratch_). Here you should already have _index.php_ and _style.css_. Now it's time to add another couple of files.
+Return to your theme directory (`scratch`). Here you should already have `index.php` and `style.css`. Now it's time to add another couple of files.
 
-Create a file called _functions.php_ and add the following code:
+Create a file called `functions.php` and add the following code:
 
 ```php
 <?php
@@ -146,7 +146,7 @@ if ( class_exists( 'Geko_Loader' ) ) {
 }
 ```
 
-Next, create a file called _layout_main.php_ and add the following code:
+Next, create a file called `layout_main.php` and add the following code:
 
 ```php
 <?php
@@ -188,4 +188,4 @@ class Gloc_Layout_Main extends Gloc_Layout
 
 This file is the main layout for your theme. It comes pre-packaged with jQuery, Modernizr, and Foundation Framework. 
 
-Activate your theme in Dashboard by going to 'Appearance' and clicking 'Activate' beside your theme's name. If  you followed these steps, you should have everything you need to start building out your theme from scratch!
+Activate your theme in Dashboard by going to **Appearance** and clicking **Activate** beside your theme's name. If  you followed these steps, you should have everything you need to start building out your theme from scratch!
