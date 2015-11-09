@@ -157,7 +157,7 @@ in `includes/library/functions.inc.php`
 The following table summarizes the available field types and available options:
 
 | Type | Options |
-| :---: | :---: |
+| ---- | ------- |
 | `text` (default) | `class` |
 | `checkbox` | `class`, `value` |
 | `radio` | `class`, `choices` (Array, Deprecated: `values`), `query` (Geko_Entity_Query), `query_value`, `query_label` |
