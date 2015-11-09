@@ -14,12 +14,12 @@ Comprehensive list of options available:
 | `renderParents` | boolean |  |
 | `renderDepth` | integer |  |
 | `renderRelevantOnly` | boolean |  |
-| `renderDescendants` | boolean |  |
+| `renderDescendants` | mixed | `TRUE` (boolean), `all` (string) |
 | `ulDepthClass` | string |  |
 | `forceUlTag` | boolean |  |
 | `ulId` | string |  |
 | `wpCompatibility` | boolean |  |
 | `stripSpaces` | boolean |  |
-| `style` | string | `simpleDelimitered` |
+| `style` | string | `simpleDelimitered` (string) |
 | `delimiter` | string | only for style = `simpleDelimitered` |
 
