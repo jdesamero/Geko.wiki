@@ -20,7 +20,7 @@ Use double quotes (`""`) for attributes, not single quotes (`''`).
 
 ```
 
-Tags that have no content, such as `br` and `input` should end in ' />' and not just '>'.
+Tags that have no content, such as `br` and `input` should end in ` />` and not just `>`.
 
 ```html
 
