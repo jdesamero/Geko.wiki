@@ -29,14 +29,11 @@ Now, you need to clone the Geko Core Plugin from GitHub. Execute the following c
 The new directory the clone creates (`Geko`) will become your `wp-content` folder. To make this change, first you must rename the existing `wp-content` folder to something else: `mv wp-content wp-content-old`. Then, you can rename `Geko` to `wp-content`: `mv Geko wp-admin`
 
 
-***
-
-_The next steps are most easily executed using an FTP client._
-
 **4. Copy files from `wp_content_old` to `wp_content`**
 
 You will now need to copy some files and folders from `wp-content-old` to `wp-content`. First copy all sub-folders and files from `languages`. You can also copy all sub-folders and files of `plugins` and `themes` over into their respective folders.
 
+_Note: When moving files around, it may be easier to use an SFTP client rather than the terminal._
 
 **5. Create a `.gitignore` file**
 
