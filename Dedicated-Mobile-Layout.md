@@ -68,7 +68,9 @@ class Gloc_Layout_Mobile_Main extends Gloc_Layout_Main
 
 ```
 
-Force toggling between mobile and desktop layout (via `toggle_device` URL query string).
+Force toggling between mobile and desktop layout (via `toggle_device` URL query string)
+
+*Note: This code may be eventually re-factored into Geko_Wp_Bootstrap for better re-usability.*
 
 ```php
 <?php
