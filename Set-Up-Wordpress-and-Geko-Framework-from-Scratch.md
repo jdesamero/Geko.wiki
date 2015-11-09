@@ -45,7 +45,7 @@ You can now create a `.gitignore` file for your Wordpress site. Return to your t
 This will list the files and directories that have been added to your directory. Copy this list from your terminal and create a `.gitignore` file in `wp-content`, then paste the list. Be sure to add an asterisk(`*`) after any item that ends with a forward slash(`/`). Also be sure to remove the hashes(`#`) and tabbing.
 
 
-**6. Set up Database and `wp-config`**
+**6. Set up Database and `wp-config.php`**
 
 Next, you can set up your database and `wp-config.php` file. Open your database software of choice (we're using Navicat). Connect to your server and create a new database. Once this is done, be sure to grant full privileges to the user you will use in the `wp_config.php` file.
 
