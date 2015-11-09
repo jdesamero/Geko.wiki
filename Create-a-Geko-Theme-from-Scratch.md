@@ -136,7 +136,7 @@ class Gloc_Layout_Renderer extends Geko_Wp_Layout_Renderer
 Return to your theme directory (`scratch`). Here you should already have `index.php` and `style.css`. Now it's time to add another couple of files.
 
 
-**5. Create Layout class files **
+**5. Create Layout class files**
 
 Next, create a file called `layout_main.php` and add the following code:
 
@@ -146,23 +146,19 @@ Next, create a file called `layout_main.php` and add the following code:
 //
 class Gloc_Layout_Main extends Gloc_Layout
 {
+	protected $_mStyles = 'geko-foundation';
+	protected $_mScripts = 'geko-foundation';
 	
-	//
-	public function echoEnqueue() {
-		$this
-			->enqueueStyle( 'geko-foundation' )
-			->enqueueScript( 'geko-foundation' );
-	}
 	
 	//
 	public function echoMain() {
-			$sTitle = '';
+			
 			$this->doEnqueue();
 			?>
 			
 			<html>
 			<head>
-				<title><?php echo $sTitle; ?></title>
+				<title><?php echo $this->applyTitle( '' ); ?></title>
 				<?php $this->doWpHead(); ?>
 			</head>
 			<body>
