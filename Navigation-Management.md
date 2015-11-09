@@ -5,7 +5,7 @@ TO DO: Setup
 Comprehensive list of options available:
 
 | Parameter | Type | Description |
-| --------- | ---- | ----------- |
+| --- | --- | --- |
 | `indent` | string |  |
 | `ulClass` | string |  |
 | `minDepth` | integer |  |
