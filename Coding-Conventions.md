@@ -215,7 +215,7 @@ if ( 123 == $iSomeNum ) {
 
 // not this
 if ( $iSomeNum == 123 ) {
-	// helps prevent a mistake like:
+	// helps prevent a mistake like the following, which may be hard to debug:
 	// if ( $iSomeNum = 123 ) ...
 	...
 } 
