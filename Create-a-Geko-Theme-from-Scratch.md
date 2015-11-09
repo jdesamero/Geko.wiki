@@ -11,12 +11,11 @@ In this folder, create an `index.php` file and add the following code:
 <?php
 
 //
-class Gloc_Layout_Template extends Gloc_Layout
+class Gloc_Layout_Index extends Gloc_Layout
 {
      
 }
 
-geko_render_template();
 ```
 
 Also in this folder, you will need to create a `style.css` file and add the following information (with your details, obviously!):
@@ -35,7 +34,7 @@ Version: 0.1
 
 **2. Creating Required Files**
 
-Now you need to add some files and folders to your new theme directory. Create a folder called _includes_. In this folder, create a file called `functions.inc.php` and add the following code:
+Now you need to add some files and folders to your new theme directory. Create a folder called `includes`. In this folder, create a file called `functions.inc.php` and add the following code:
 
 ```php
 <?php
