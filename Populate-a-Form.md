@@ -180,25 +180,15 @@ Finally, some additional PHP and HTML can be added to `echoContent()` to handle 
 <?php foreach ( $aPosts as $i => $oPost ):
 	$aThumbParams = array( 'w' => 159, 'h' => 121 );
 	$oImage = $oPost->getAttachments( array( 'file_group' => 'main_image' ) )->getOne();
-?>
-	<?php if ( 0 == $i ): ?>
-		<div class="post-content first">
-		<?php else: ?>
-			<div class="post-content">
-	<?php endif; ?>
+	?>
+	<div class="post-content <?php echo ( 0 == $i ) ? 'first' : '' ; ?>">
 								
-				<h2><a href="<?php $oPost->echoUrl(); ?>" rel="bookmark"><?php $oPost->echoTitle(); ?></a></h2>
-				<p><?php $oPost->echoTheExcerpt( 280 ); ?></p>
-									
-				<div class="fix"></div>
-								
-			</div>	
-									
-<?php endforeach; ?>-->
-				
-<?php $this->doLinkPages(); ?>
-<?php $this->pw( '<span class="edit-link">%s</span>', $oPage->getTheEditLink() ); ?>
-		</div>
+		<h2><a href="<?php $oPost->echoUrl(); ?>" rel="bookmark"><?php $oPost->echoTitle(); ?></a></h2>
+		<p><?php $oPost->echoTheExcerpt( 280 ); ?></p>
+		
+		<div class="fix"></div>
+	</div>							
+<?php endforeach; ?>
 
 ```
 
