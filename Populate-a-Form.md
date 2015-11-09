@@ -150,7 +150,7 @@ The creation of the array to hold the `$_GET` data remains largely the same, but
 ...
 
 $aParams = array(
-'paged' => get_query_var( 'paged' ),
+	'paged' => get_query_var( 'paged' ),
 	'posts_per_page' => 5,
 	'showposts' => 5,
 	'orderby' => 'date',
