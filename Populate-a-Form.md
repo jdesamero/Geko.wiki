@@ -81,18 +81,19 @@ For this example, we'll create a filter for posts by category using two select m
 
 ```
 Form Test
--Category 1
---First Child of Category 1
---Second Child of Category 1
--Category 2
---First Child of Category 2
---Second Child of Category 2
+	Category 1
+		First Child of Category 1
+		Second Child of Category 1
+	Category 2
+		First Child of Category 2
+		Second Child of Category 2
 ```
 
 The echo function changes slightly in this case. Before creating the form, the fields need to be associated with their corresponding Wordpress category, and the select menus populated with their category data via use of a loop. This is done below:
 
 **The PHP**
 ```php
+<?php
 
 ...
 
@@ -141,9 +142,13 @@ public function echoFilterForm() {
 
 ```
 
-The creation of the array to hold the $_GET data remains largely the same, but some additional functionality is appended to the end that handles which posts the filter page displays upon page load versus after the form has been submitted:
+The creation of the array to hold the `$_GET` data remains largely the same, but some additional functionality is appended to the end that handles which posts the filter page displays upon page load versus after the form has been submitted:
 
 ```php
+<?php
+
+...
+
 $aParams = array(
 'paged' => get_query_var( 'paged' ),
 	'posts_per_page' => 5,
@@ -165,6 +170,9 @@ $aPosts = $this->newPost_Query( $aParams, FALSE );
 Finally, some additional PHP and HTML can be added to `echoContent()` to handle the display of filtered posts:
 
 ```php
+
+...
+
 <?php echo $this->pf( $this->getFilterForm(), $_GET ); ?>
 
 <h2><?php echo $aPosts->getTotalRows(); ?> Results</h2>
