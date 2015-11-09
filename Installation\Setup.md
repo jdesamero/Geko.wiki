@@ -15,11 +15,11 @@ The Geko Framework works in conjunction with a number of other plugins:
 | ------ | --- | --- |
 | [[WP-PageNavi|https://en-ca.wordpress.org/plugins/wp-pagenavi/]] | Advanced paging navigation |  |
 | [[Geko Navigation Management|Navigation Management]] | Custom navigation menus using `Zend_Navigation` classes | Requires **Geko Core** Plugin |
-| Advanced Custom Fields Pro | Intuitive, widgetized post custom fields |  |
-| Gravity Forms | Custom form builder |  |
-| Gravity Forms User Registration Add-On | For handling user registrations |  |
-| Custom Post Type UI | Create custom post types and taxonomies via the Wordpress back-end |  |
-| WooCommerce | eCommerce Solution |  |
+| [[Advanced Custom Fields Pro|http://www.advancedcustomfields.com/pro/]] | Intuitive, widgetized post custom fields |  |
+| [[Gravity Forms|http://www.gravityforms.com/]] | Custom form builder |  |
+| [[Gravity Forms User Registration Add-On|http://www.gravityforms.com/add-ons/user-registration/]] | For handling user registrations |  |
+| [[Custom Post Type UI|https://en-ca.wordpress.org/plugins/custom-post-type-ui/]] | Create custom post types and taxonomies via the Wordpress back-end |  |
+| [[WooCommerce|http://www.woothemes.com/woocommerce/]] | eCommerce Solution |  |
 
 
 
