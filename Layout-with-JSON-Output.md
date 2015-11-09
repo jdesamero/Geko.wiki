@@ -2,7 +2,7 @@ A layout class responsible for rendering a particular page template (eg: `homepa
 
 This allows related code to be placed in the same template class. Say the main content is in the url 
 `http://some.domain.com/foo/`. The ajax content can be accessed at 
-`http://some.domain.com/foo/?ajax_content=1&section=[some section]`.
+`http://some.domain.com/foo/?ajax_content=1&section=[some_section]`.
 
 Ajax content methods follow the format `get[SomeSection]Ajax()`, where the method name is camelized. 
 So for instance, the method `getThingDetailsAjax()` will correspond to 
