@@ -1,22 +1,9 @@
 Prerequisites: Wordpress deployment should already be set up.
 
 
-**1. Create the Theme Folder**
+**1. Create the Theme Folder and `style.css`**
 
 In your FTP client, navigate to the `themes` folder. Create a new directory and give it the name of the theme you wish to create. For this example, we'll call it `scratch`.
-
-In this folder, create an `index.php` file and add the following code:
-
-```php
-<?php
-
-//
-class Gloc_Layout_Index extends Gloc_Layout
-{
-     
-}
-
-```
 
 Also in this folder, you will need to create a `style.css` file and add the following information (with your details, obviously!):
 
@@ -111,6 +98,8 @@ class Gloc_Layout_Renderer extends Geko_Wp_Layout_Renderer
 
 Return to your theme directory (`scratch`). Here you should already have `index.php` and `style.css`. Now it's time to add another couple of files.
 
+**?. Create `functions.php`**
+
 Create a file called `functions.php` and add the following code:
 
 ```php
@@ -146,6 +135,8 @@ if ( class_exists( 'Geko_Loader' ) ) {
 	
 }
 ```
+
+**?. Create Layout class files **
 
 Next, create a file called `layout_main.php` and add the following code:
 
@@ -185,8 +176,22 @@ class Gloc_Layout_Main extends Gloc_Layout
 		
 	}	
 }
-```
 
-This file is the main layout for your theme. It comes pre-packaged with jQuery, Modernizr, and Foundation Framework. 
+```
+This file is the main layout for your theme. It comes pre-packaged with jQuery, Modernizr, and Foundation Framework.
+
+In the same folder, create an `index.php` file and add the following code:
+
+```php
+<?php
+
+//
+class Gloc_Layout_Index extends Gloc_Layout
+{
+     
+}
+
+```
+**?. Activate Theme**
 
 Activate your theme in Dashboard by going to **Appearance** and clicking **Activate** beside your theme's name. If  you followed these steps, you should have everything you need to start building out your theme from scratch!
