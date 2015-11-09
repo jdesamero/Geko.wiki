@@ -1,4 +1,4 @@
-A layout class responsible for rendering a particular page template (eg: homepage.php) can be used to output JSON formatted data for use in AJAX calls.
+A layout class responsible for rendering a particular page template (eg: `homepage.php`) can be used to output JSON formatted data for use in AJAX calls.
 
 This allows related code to be placed in the same template class. Say the main content is in the url 
 `http://some.domain.com/foo/`. The ajax content can be accessed at 
