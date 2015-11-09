@@ -56,35 +56,17 @@ a.BigLetters {
 
 Variable names should be camel-cased. Name should be prefixed with single letter code indicating type. A simplified variation of the [[Hunagrian Notation|https://en.wikipedia.org/wiki/Hungarian_notation]] is employed. The idea is to eliminate the guesswork in determining the type of value a variable may hold.
 
-| Prefix | Variable Type |
-| --- | --- |
-| b | Boolean |
-| i | Integer |
-| f | Float |
-| s | String |
-| a | Array |
-| o | Object |
-| r | Resource |
-| c | Callback |
-| m | Mixed |
-
-```php
-<?php
-
-$iCount = 100;
-$fPi = 3.14;
-$sValue = 'Foo bar baz';
-$aIds = array( 101, 102, 103 );
-$oDate = new DateTime( ... );
-
-$rResult = mysql_query( ... );
-
-$cStuff = function( ... ) {
-	return ...;
-};
-
-...
-```
+| Prefix | Variable Type | Example |
+| --- | --- | --- | 
+| b | Boolean | `$bContinue = TRUE;` |
+| i | Integer | `$iCount = 100;` |
+| f | Float | `$fPi = 3.14;` |
+| s | String | `$sValue = 'Foo bar baz';` |
+| a | Array | `$aIds = array( 101, 102, 103 );` |
+| o | Object | `$oDate = new DateTime( ... );` |
+| r | Resource | `$rResult = mysql_query( ... );` |
+| c | Callback | `$cStuff = function( ... ) { return ...; };` |
+| m | Mixed |  |
 
 ## Class/Method Names
 
