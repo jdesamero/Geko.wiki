@@ -1,3 +1,5 @@
+There are scenarios where sometimes the deviation between the desktop and mobile version of a site is so great, that a responsive template cannot be implemented. Using the **Geko Framework**, it is possible to specify a custom template hierarchy that would only kick in if a site was being viewed through a mobile device.
+
 Do this in `includes/functions.inc.php`
 
 Type of device (mobile or desktop) is determined automatically by the `Geko_Wp_Resolver_Path_Mobile` instance.
