@@ -1,7 +1,7 @@
 Prerequisites: Wordpress deployment should already be set up.
 
 
-**1. Creating the Theme Directory**
+**1. Create the Theme Folder**
 
 In your FTP client, navigate to the `themes` folder. Create a new directory and give it the name of the theme you wish to create. For this example, we'll call it `scratch`.
 
@@ -32,7 +32,7 @@ Version: 0.1
 ```
 
 
-**2. Creating Required Files**
+**2. Create the `includes` folder and `functions.inc.php`**
 
 Now you need to add some files and folders to your new theme directory. Create a folder called `includes`. In this folder, create a file called `functions.inc.php` and add the following code:
 
@@ -82,6 +82,8 @@ $oBoot->config( array(
 ) )->init()->run();
 
 ```
+
+**3. Create the `library` folder**
 
 Within `includes` create a folder called `library`. In this folder, create another folder called `Gloc` (note casing). Inside `Gloc`, create a file called `Layout.php` (note casing) and add the following code:
 
