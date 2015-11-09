@@ -66,7 +66,7 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 | o | Object | `$oDate = new DateTime( ... );` |
 | r | Resource | `$rResult = mysql_query( ... );` |
 | c | Callback | `$cStuff = function( ... ) { return ...; };` |
-| m | Mixed |  |
+| m | Mixed | `$mValue = ( ... ) ? array() : 'some value' ;` |
 
 ## Class/Method Names
 
