@@ -1,6 +1,9 @@
-Prerequisites: SSH access with `git` command line package installed. Navicat for managing the MySQL database.
+Prerequisites:
 
-The following will outline how to set up a Wordpress installation and theme from scratch using the **Geko Framework**. You will need an FTP client, as well as a terminal, such as puTTy.
+* SSH access with `git` command line package installed.
+* Navicat for managing the MySQL database.
+
+The following will outline how to set up a Wordpress installation and theme from scratch using the **Geko Framework**. You will need an FTP client, as well as a terminal, such as puTTy. Note that this type of setup is used for further development of the **Geko Framework**, allowing for changes to be pushed via `git` to the Geko repository on [[github.com|https://github.com/jdesamero/Geko]].
 
 **1. Uncompress Wordpress**
 
