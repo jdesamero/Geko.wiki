@@ -54,7 +54,7 @@ a.BigLetters {
 
 ## Variable Names
 
-Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
+Variable names should be camel-cased. Name should be prefixed with single letter code indicating type. A simplified variation of the [[Hunagrian Notation|https://en.wikipedia.org/wiki/Hungarian_notation]] is employed. The idea is to eliminate the guesswork in determining the type of value a variable may hold.
 
 | Prefix | Variable Type |
 | --- | --- |
@@ -233,7 +233,7 @@ $sFoo = $sFirstName . ' ' . $sLastName;
 
 ## Variable Names
 
-Variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
+As with PHP, variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
 | Prefix | Variable Type |
 | --- | --- |
