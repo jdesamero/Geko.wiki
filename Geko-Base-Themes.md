@@ -1,8 +1,8 @@
 # Introduction
 
-Developing a Geko Theme using the Geko Framework differs in a number of ways from standard Wordpress theme development. It utilizes an object-oriented approach to development (rather than procedural) for better organization and structure of code, especially for more complex projects. It also employs OOP design patterns (*Singleton*, *Factory*, *Decorator*, *Composite*, etc.) which promotes better extensibility and code re-use.
+Developing a **Geko Theme** using the **Geko Framework** differs in a number of ways from standard Wordpress theme development. It utilizes an object-oriented approach to development (rather than procedural) for better organization and structure of code, especially for more complex projects. It also employs OOP design patterns (*Singleton*, *Factory*, *Decorator*, *Composite*, etc.) which promotes better extensibility and code re-use.
 
-A Geko Theme relies on the [[Geko Core Plugin]]. The **Geko Core Plugin** has a number of base classes and libraries required to get a Geko Theme started.
+A **Geko Theme** relies on the [[Geko Core Plugin]]. The **Geko Core Plugin** has a number of base classes and libraries required to get a Geko Theme started.
 
 ## How It Works
 
