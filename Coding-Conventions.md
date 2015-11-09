@@ -58,7 +58,7 @@ Variable names should be camel-cased. Name should be prefixed with single letter
 
 | Prefix | Variable Type | Example |
 | --- | --- | --- | 
-| b | Boolean | ```php $bContinue = TRUE; ``` |
+| b | Boolean | `$bContinue = TRUE;` |
 | i | Integer | `$iCount = 100;` |
 | f | Float | `$fPi = 3.14;` |
 | s | String | `$sValue = 'Foo bar baz';` |
