@@ -5,7 +5,7 @@ First, you must create a function in which to build your form so you can call it
 ```php
 <?php
 
-// .../themes/foo/page_some_template.php
+// .../themes/[template_folder]/page_some_template.php
 
 //
 class Gloc_Layout_PageSomeTemplate extends Gloc_Layout
@@ -52,13 +52,13 @@ Next, you must check for values in each of your fields, and append them to the `
 
 ```php
 if ( $sText = $_GET[ 'textfield' ] ) {
-$aFields[] = $sText;
+	$aFields[] = $sText;
 }
 
-if ( $sTArea = $_GET[ 'textarea' ] ) {
-$aFields[] = $sTArea;
+if ( $sTextarea = $_GET[ 'textarea' ] ) {
+	$aFields[] = $sTextarea;
 }
-		
+
 if ( $sSelect = $_GET[ 'select' ] ) {
 	$aFields[] = $sSelect;
 }
