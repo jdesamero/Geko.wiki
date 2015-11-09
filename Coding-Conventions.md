@@ -193,11 +193,33 @@ Constants should only use upper-cased alphanumeric characters and underscores (`
 
 // do this
 define( 'SOME_NUMBER', 12345 );
-$bValue = ( $iSome === NULL ) ? TRUE : FALSE ;
+$bValue = ( NULL === $iSome ) ? TRUE : FALSE ;
 
 // not this
 define( 'SoMe_NuMBeR', 12345 );
-$bValue = ( $iSome === null ) ? true : false ;
+$bValue = ( null === $iSome ) ? true : false ;
+
+```
+
+**Comparison**
+
+When comparing values, the literal should go to the left of the expression to prevent accidental assignment.
+
+```php
+<?php
+
+// do this
+if ( 123 == $iSomeNum ) {
+	...
+} 
+
+// not this
+if ( $iSomeNum == 123 ) {
+	// helps prevent a mistake like:
+	// if ( $iSomeNum = 123 ) ...
+	...
+} 
+
 
 ```
 
