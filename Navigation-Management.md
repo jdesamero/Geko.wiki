@@ -1,6 +1,6 @@
 TO DO: Setup
 
-* Show detailed setup of backend
+* Show detailed step-by-step setup of backend (adding navigation items, talk about navigation item types, indent/outdent, how to call in the Layout class, etc.)
 
 Comprehensive list of options available:
 
