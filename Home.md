@@ -2,6 +2,8 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 ## Index
 
+**Basics**
+
 * [[Installation\Setup]]
 	* [[Set Up Wordpress and Geko Framework from Scratch]]
 * [[Coding Conventions]]
