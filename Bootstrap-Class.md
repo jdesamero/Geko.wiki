@@ -96,7 +96,7 @@ $oBoot->config( array(
 Hard-coded Components
 
 | Short | Description |
-| ----- | ----------- |
+| --- | --- |
 | `error` | Error |
 | `debug` | Debug |
 | `geo` | Geography |
@@ -113,7 +113,7 @@ Hard-coded Components
 Abbreviation Map
 
 | Short | Full |
-| ----- | ---- |
+| --- | --- |
 | `cat` | `Category` |
 | `cont` | `Contact` |
 | `custhks` | `CustomHooks` |
