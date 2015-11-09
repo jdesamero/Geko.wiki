@@ -18,8 +18,45 @@ Version: 0.1
 */
 ```
 
+**2. Create `functions.php`**
 
-**2. Create the `includes` folder and `functions.inc.php`**
+Create a file called `functions.php` and add the following code:
+
+```php
+<?php
+
+if ( class_exists( 'Geko_Loader' ) ) {
+	
+	Geko_Loader::addIncludePaths( sprintf( '%s/includes/library', TEMPLATEPATH ) );
+	
+	// rendering function
+	function geko_render_template() {
+		
+		$sBootClass = Geko_Class::existsCoalesce( 'Gloc_Bootstrap', 'Geko_Wp_Bootstrap' );
+		
+		Geko_Singleton_Abstract::getInstance( $sBootClass )->renderTemplate();
+	}
+	
+	// load theme specific customizations
+	require_once( sprintf( '%s/includes/functions.inc.php', TEMPLATEPATH ) );
+	
+} else {
+	
+	add_action( 'template_redirect', create_function( '',
+		'$a = get_theme_data( sprintf( "%s/style.css", TEMPLATEPATH ) );
+		printf( "<p><strong>Error:</strong> The <strong>Geek Oracle Core</strong> plugin is not activated. Please set this up to enable this theme (%s).</p>", $a[ "Name" ] );
+		die;'
+	) );
+	
+	add_action( 'admin_notices', create_function( '',
+		'$a = get_theme_data( sprintf( "%s/style.css", TEMPLATEPATH ) );
+		printf( "<div class=\"error\"><p><strong>Error:</strong> The <strong>Geek Oracle Core</strong> plugin is not activated. Please set this up to enable this theme (%s).</p></div>", $a[ "Name" ] );'
+	) );
+	
+}
+```
+
+**3. Create the `includes` folder and `functions.inc.php`**
 
 Now you need to add some files and folders to your new theme directory. Create a folder called `includes`. In this folder, create a file called `functions.inc.php` and add the following code:
 
@@ -70,7 +107,7 @@ $oBoot->config( array(
 
 ```
 
-**3. Create the `library` folder**
+**4. Create the `library` folder**
 
 Within `includes` create a folder called `library`. In this folder, create another folder called `Gloc` (note casing). Inside `Gloc`, create a file called `Layout.php` (note casing) and add the following code:
 
@@ -98,45 +135,8 @@ class Gloc_Layout_Renderer extends Geko_Wp_Layout_Renderer
 
 Return to your theme directory (`scratch`). Here you should already have `index.php` and `style.css`. Now it's time to add another couple of files.
 
-**?. Create `functions.php`**
 
-Create a file called `functions.php` and add the following code:
-
-```php
-<?php
-
-if ( class_exists( 'Geko_Loader' ) ) {
-	
-	Geko_Loader::addIncludePaths( sprintf( '%s/includes/library', TEMPLATEPATH ) );
-	
-	// rendering function
-	function geko_render_template() {
-		
-		$sBootClass = Geko_Class::existsCoalesce( 'Gloc_Bootstrap', 'Geko_Wp_Bootstrap' );
-		
-		Geko_Singleton_Abstract::getInstance( $sBootClass )->renderTemplate();
-	}
-	
-	// load theme specific customizations
-	require_once( sprintf( '%s/includes/functions.inc.php', TEMPLATEPATH ) );
-	
-} else {
-	
-	add_action( 'template_redirect', create_function( '',
-		'$a = get_theme_data( sprintf( "%s/style.css", TEMPLATEPATH ) );
-		printf( "<p><strong>Error:</strong> The <strong>Geek Oracle Core</strong> plugin is not activated. Please set this up to enable this theme (%s).</p>", $a[ "Name" ] );
-		die;'
-	) );
-	
-	add_action( 'admin_notices', create_function( '',
-		'$a = get_theme_data( sprintf( "%s/style.css", TEMPLATEPATH ) );
-		printf( "<div class=\"error\"><p><strong>Error:</strong> The <strong>Geek Oracle Core</strong> plugin is not activated. Please set this up to enable this theme (%s).</p></div>", $a[ "Name" ] );'
-	) );
-	
-}
-```
-
-**?. Create Layout class files **
+**5. Create Layout class files **
 
 Next, create a file called `layout_main.php` and add the following code:
 
@@ -192,6 +192,6 @@ class Gloc_Layout_Index extends Gloc_Layout
 }
 
 ```
-**?. Activate Theme**
+**6. Activate Theme**
 
 Activate your theme in Dashboard by going to **Appearance** and clicking **Activate** beside your theme's name. If  you followed these steps, you should have everything you need to start building out your theme from scratch!
