@@ -19,6 +19,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 	* [[Populate a Form]]
 	* [[Dedicated Mobile Layout]]
 	* [[Image Re-sizing]]
+	* [[Geo-location with Google Maps API]]
 
 **Geko Plugins**
 
