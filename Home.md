@@ -21,6 +21,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 **Advanced Functionality**
 
+* [[User Registration]]
 * [[Layout with JSON Output]]
 * [[Populate a Form]]
 * [[Dedicated Mobile Layout]]
