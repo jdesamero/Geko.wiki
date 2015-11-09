@@ -21,5 +21,5 @@ Comprehensive list of options available:
 | `wpCompatibility` | boolean |  |
 | `stripSpaces` | boolean |  |
 | `style` | string | `simpleDelimitered` (string) |
-| `delimiter` | string | only for style = `simpleDelimitered` |
+| `delimiter` | string | works in conjunction with `style` = `simpleDelimitered` |
 
