@@ -125,7 +125,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 ```
 
 
-A shortcut to queueing scripts/styles is to set the `$_mScripts` and `$_mStyles` properties. Use a space (" ") to separate multiple id's.
+A shortcut to queueing scripts/styles is to set the `$_mScripts` and `$_mStyles` properties. Use a space (` `) to separate multiple id's.
 
 ```php
 <?php
