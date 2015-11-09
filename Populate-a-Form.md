@@ -170,7 +170,6 @@ $aPosts = $this->newPost_Query( $aParams, FALSE );
 Finally, some additional PHP and HTML can be added to `echoContent()` to handle the display of filtered posts:
 
 ```php
-
 ...
 
 <?php echo $this->pf( $this->getFilterForm(), $_GET ); ?>
