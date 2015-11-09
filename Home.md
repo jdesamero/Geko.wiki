@@ -3,8 +3,10 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 ## Index
 
 * [[Installation\Setup]]
+	* [[Set Up Wordpress and Geko Framework from Scratch]]
 * [[Coding Conventions]]
 * [[Geko Base Themes]]
+	* [[Create a Geko Theme from Scratch]]
 * [[Theme Development]]
 	* [[includes\functions.inc.php]]
 	* [[layout_main.php]]
@@ -40,6 +42,4 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 **Re-organization in-progress**
 
-* [[Set Up Wordpress and Geko Framework from Scratch]]
-* [[Create a Geko Theme from Scratch]]
 * [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
