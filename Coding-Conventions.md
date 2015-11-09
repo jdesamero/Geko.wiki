@@ -234,34 +234,14 @@ $sFoo = $sFirstName . ' ' . $sLastName;
 
 As with PHP, variable names should be camel-cased. Name should be prefixed with single letter code indicating type.
 
-| Prefix | Variable Type |
-| --- | --- |
-| b | Boolean |
-| i | Integer |
-| f | Float |
-| s | String |
-| a | Array |
-| o | Object |
-| c | Callback |
-| m | Mixed |
-| e | jQuery Element |
-
-**Sample Code**
-
-```javascript
-<script type="text/javascript">
-
-var iCount = 100;
-var fPi = 3.14;
-var sValue = 'Foo bar baz';
-var aIds = [ 101, 102, 103 ];
-var oDate = { foo: ..., bar: ... };
-
-var cStuff = function( ... ) {
-	return ...;
-};
-
-var eTd = $( 'table > tbody > tr > td' );
-
-...
-```
+| Prefix | Variable Type | Examples |
+| --- | --- | --- |
+| b | Boolean | `var bContinue = true;` |
+| i | Integer | `var iCount = 100;` |
+| f | Float | `var fPi = 3.14;` |
+| s | String | `var sValue = 'Foo bar baz';` |
+| a | Array | `var aIds = [ 101, 102, 103 ];` |
+| o | Object | `var oDate = new Date( ... );` |
+| c | Callback | `var cStuff = function( ... ) { return ...; };` |
+| m | Mixed | `var mValue = ( ... ) ? [] : 'some value' ;` |
+| e | jQuery Element | `var eTd = $( 'table > tbody > tr > td' );` |
