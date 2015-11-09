@@ -40,5 +40,6 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 **Re-organization in-progress**
 
-* [[Setting Up Geko Core Plugin and a Scratch Wordpress Theme]]
+* [[Set Up Wordpress and Geko Framework from Scratch]
+* [[Create a Geko Theme from Scratch]]
 * [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
