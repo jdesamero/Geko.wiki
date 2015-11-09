@@ -184,6 +184,23 @@ $aValues=array(1,2,3,$aFoo['some_stuff'],$this->getStuff($sParam));
 
 ## Other
 
+**Costants**
+
+Constants should only use upper-cased alphanumeric characters and underscores (`_`). This also applies for `TRUE`, `FALSE`, and `NULL`.
+
+```php
+<?php
+
+// do this
+define( 'SOME_NUMBER', 12345 );
+$bValue = ( $iSome === NULL ) ? TRUE : FALSE ;
+
+// not this
+define( 'SoMe_NuMBeR', 12345 );
+$bValue = ( $iSome === null ) ? true : false ;
+
+```
+
 **Strings**
 
 Use single quotes (`''`) for string literals, double quotes (`""`) if there are escape characters such as `\n`, `\t`, etc.
