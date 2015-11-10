@@ -71,11 +71,12 @@ class Gloc_Page_Location_Manage extends Geko_Wp_Page_Location_Manage
 	
 	//
 	public function attachPage() {
-	
+
+		// use Geko_Wp_Page_Meta if Gloc_Page_Meta is not defined
 		$oPage = Gloc_Page_Meta::getInstance()->getCurPage();
 		
 		// only activate for this category
-		if ( $oPage && ( 'page_locationdetail.php' == $oPage->getPageTemplate() )  ) {
+		if ( $oPage && ( 'some_page_template.php' == $oPage->getPageTemplate() )  ) {
 			parent::attachPage();
 		}
 		
