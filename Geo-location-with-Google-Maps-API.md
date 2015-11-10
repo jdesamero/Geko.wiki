@@ -151,7 +151,7 @@ Listing
 class Gloc_Layout_SomeLocationListing extends Gloc_Layout
 {
 	//
-	public function echoHeadLate() {
+	public function echoContent() {
 
 		$aLocationFields = array( ... );
 
