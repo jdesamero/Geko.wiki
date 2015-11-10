@@ -95,7 +95,7 @@ class Gloc_Page_Location_Manage extends Geko_Wp_Page_Location_Manage
 
 ```
 
-
+Bind the Location classes to the Entity and Query classes:
 
 `includes\library\Gloc\Page.php`
 
@@ -107,7 +107,7 @@ class Gloc_Page extends Geko_Wp_Page
 	
 	//
 	public function init() {
-		$this->addMetaHandler( 'Geko_Wp_Post_Location' );		
+		$this->addMetaHandler( 'Gloc_Post_Location' );		
 		return parent::init();
 	}
 	
