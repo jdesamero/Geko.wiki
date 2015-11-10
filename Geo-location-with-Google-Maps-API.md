@@ -138,6 +138,19 @@ class Gloc_Page_Query extends Geko_Wp_Page_Query
 
 ```
 
+```php
+<?php
+
+// $oLoc is an instance of Gloc_Page or Geko_Wp_Page
+foreach ( $aLocations as $oLoc ) {
+	printf( '%s<br />', $oLoc->getAddress() );
+	printf( '%s, %s<br />', $oLoc->getCity(), $oLoc->getProvinceAbbr() );
+	printf( '%s<br />', $oLoc->getPostalCode() );
+	printf( '( %s, %s )<br />', $oLoc->getLatitude(), $oLoc->getLongitude() );
+}
+
+```
+
 
 # Front-end Setup
 
