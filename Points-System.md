@@ -71,7 +71,7 @@ takes an associative array as an argument, with the following possible values:
 | `meta` | associative array | optional | Meta-data associated with the awarded point. |
 | `comments` | string | optional | Comments associated with the awarded point. |
 
-* Either `user_id` or `email` should be provided, not both.
+* Either `user_id` or `email` can be provided, doesn't have to be both.
 
 ```php
 <?php
