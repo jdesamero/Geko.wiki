@@ -48,6 +48,12 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 * [[Email Notifications]]
 * [[Points System]]
 
+**Geko jQuery Plugins**
+
+* [[gekoGooglemaps3]]
+* [[gekoMapProjection]]
+* [[gekoMobilymap]]
+
 **Re-organization in-progress**
 
 * [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
