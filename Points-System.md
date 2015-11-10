@@ -23,16 +23,15 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 
 Description of point event options:
 
-* __Value__ - _(int)_ _(text field)_ Number of points earned for the particular event
-* __Meta Keys__ - _(textarea)_ Specify a list of comma-separated metadata keys that is used to determine the uniqueness of the awarded point. 
-In a hypothetical scenario, a user earns points by submitting a story. The metadata might be the "id" to a corresponding a cforms submission.
-* __Requires Approval__ - _(checkbox)_ The point must first be approved before being awarded to the user.
-* __One-Time Only__ - _(checkbox)_ The point will be awarded for one time only for the particular point event.
-* __Max Times__ - _(text field)_ The maximum number of allowed times a user can be awarded points for the particular point event.
-* __Time Limit__ - _(text field)_ and _(droplist)_ This mechanism allows for rules allowing a user to get awarded _n_ times for the given time limit.
-In a hypothetical scenario, a user may earn points by voting once per day.
-* __Arbitrary Points__ - _(checkbox)_ Award a variable number of points to the user.
-* __Deduct Points__ - _(checkbox)_ The point value is deducted from the user instead.
+| Field Name | Type | Description |
+| __Value__ | text field | Number of points earned for the particular event (integer) |
+| __Meta Keys__ | textarea | Specify a list of comma-separated metadata keys that is used to determine the uniqueness of the awarded point. In a hypothetical scenario, a user earns points by submitting a story. The metadata might be the "id" to a corresponding a cforms submission. |
+| __Requires Approval__ | checkbox | The point must first be approved before being awarded to the user. |
+| __One-Time Only__ | checkbox | The point will be awarded for one time only for the particular point event |
+| __Max Times__ | text field | The maximum number of allowed times a user can be awarded points for the particular point event. |
+| __Time Limit__ | text field/droplist combo | This mechanism allows for rules allowing a user to get awarded _n_ times for the given time limit. In a hypothetical scenario, a user may earn points by voting once per day. |
+| __Arbitrary Points__ | checkbox | Award a variable number of points to the user. |
+| __Deduct Points__ | checkbox | The point value is deducted from the user instead. |
 
 ## Point Status
 
