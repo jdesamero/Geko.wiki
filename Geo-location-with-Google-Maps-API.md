@@ -141,4 +141,55 @@ class Gloc_Page_Query extends Geko_Wp_Page_Query
 
 # Front-end Setup
 
-Content to come...
+Listing
+
+<?php
+...
+
+// some_location_listing.php
+class Gloc_Layout_SomeLocationListing extends Gloc_Layout
+{
+	//
+	public function echoHeadLate() {
+
+		$aLocationFields = array( ... );
+
+		$aLocations = $this->newPage_Query( array(
+			'page_template' => 'some_page_template.php',
+			'location_fields' => $aLocationFields
+		), FALSE );
+	}
+
+}
+
+...
+
+```php
+<?php
+...
+
+$aLocationFields = array(
+	'address_line_1' => array( 'as' => 'address' ),
+	'city' => TRUE,
+	'province_abbr' => TRUE,
+	'postal_code' => TRUE,
+	'latitude' => TRUE,
+	'longitude' => TRUE
+);	
+
+...
+```
+
+
+Details
+
+<?php
+...
+
+// some_page_template.php
+class Gloc_Layout_SomePageTemplate extends Gloc_Layout
+{
+
+}
+
+...
