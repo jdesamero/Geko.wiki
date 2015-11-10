@@ -39,8 +39,6 @@ class Gloc_Page extends Geko_Wp_Page
 ```php
 <?php
 
-<?php
-
 class Gloc_Page_Query extends Geko_Wp_Page_Query
 {
 
