@@ -1,3 +1,23 @@
+`includes\functions.inc.php`
+
+```php
+<?php
+
+...
+
+$oBoot = Gloc_Bootstrap::getInstance();
+
+$oBoot->config( array(
+	...
+	'navmng.lang' => TRUE
+	...
+) )->init()->run();
+
+```
+
+
+`layout_main.php`
+
 ```php
 <?php
 
