@@ -62,11 +62,14 @@ Awarding/deducting points to/from a user can be done manually, via the Wordpress
 Use the `awardPoints()` method of the `Geko_Wp_Point_Manage` class to award points to a user programatically. The method 
 takes an associative array as an argument, with the following possible values:
 
-* `user_id` _(int)_ or `email` _(string)_ - _(required)_ The user id or email of a Wordpress user.
-* `point_event_slug` _(string)_ - _(required)_ The slug of a point event.
-* `point_value` _(int)_ - _(optional)_ Specify if providing an arbitrary point value.
-* `meta` _(associative array)_ - _(optional)_ Meta-data associated with the awarded point.
-* `comments` _(string)_ - _(optional)_ Comments associated with the awarded point.
+| Parameter | Type | ? | Description |
+| --- | --- | --- | --- |
+| `user_id` | int | required* | The user id of a Wordpress user. |
+| `email` | string | required* | The email of a Wordpress user. |
+| `point_event_slug` | string | required | The slug of a point event. |
+| `point_value` | int | optional | Specify if providing an arbitrary point value. |
+| `meta` | associative array | optional | Meta-data associated with the awarded point. |
+| `comments` | string | optional | Comments associated with the awarded point. |
 
 ```php
 <?php
