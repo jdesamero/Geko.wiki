@@ -1,3 +1,5 @@
+# Back-end Setup
+
 ```
 [theme_folder]\
 	includes\
@@ -12,3 +14,9 @@
 				Query.php
 			Page.php
 ```
+
+
+
+# Front-end Setup
+
+Content to come...
