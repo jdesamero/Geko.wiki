@@ -159,6 +159,8 @@ class Gloc_Layout_SomeLocationListing extends Gloc_Layout
 			'page_template' => 'some_page_template.php',
 			'location_fields' => $aLocationFields
 		), FALSE );
+		
+		...
 	}
 
 }
