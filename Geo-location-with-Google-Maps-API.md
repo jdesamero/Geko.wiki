@@ -15,6 +15,35 @@
 				Page.php
 ```
 
+`includes\library\Gloc\Page\Location.php`
+
+```php
+<?php
+
+// boilerplate
+class Gloc_Page_Location extends Geko_Wp_Page_Location
+{
+
+}
+
+```
+
+`includes\library\Gloc\Page\Location\Query.php`
+
+```php
+<?php
+
+// more boilerplate
+class Gloc_Page_Location_Query extends Geko_Wp_Page_Location_Query
+{
+
+}
+
+```
+
+
+`includes\library\Gloc\Page\Location\Manage.php`
+
 ```php
 <?php
 
