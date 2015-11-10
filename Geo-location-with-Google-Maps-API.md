@@ -164,6 +164,7 @@ class Gloc_Layout_SomeLocationListing extends Gloc_Layout
 }
 
 ...
+```
 
 ```php
 <?php
@@ -184,6 +185,7 @@ $aLocationFields = array(
 
 Details
 
+```php
 <?php
 ...
 
