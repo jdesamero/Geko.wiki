@@ -1,0 +1,34 @@
+```php
+<?php
+
+//
+class Gloc_Layout_Main extends Gloc_Layout
+{
+	
+	protected $_aLabels = array(
+		101 => 'Copyright %s',
+		...
+		104 => 'Search'
+	);
+
+	//
+	public function echoBodyHeader() {
+		?>
+		<!-- Search Form -->
+		<form>
+			...
+			<input type="submit" value="<?php $this->e_104(); ?>" />
+		</form>
+		<?php
+	}
+	
+	//
+	public function echoBodyFooter() {
+		?>
+		<div class="copyright"><?php printf( $this->l_101(), date( 'Y' ) ); ?></div>
+		<?php
+	}
+
+}
+
+```
