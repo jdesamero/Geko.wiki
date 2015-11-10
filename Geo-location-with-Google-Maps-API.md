@@ -1,5 +1,7 @@
 # Back-end Setup
 
+Prerequisites: Know about Entity and Query classes.
+
 ```
 [theme_folder]\
 	includes\
@@ -14,6 +16,13 @@
 					Query.php
 				Page.php
 ```
+
+Set up classes in ``includes\library\Gloc\Page\`:
+
+* `Location.php`
+* `Location\Query.php`
+* `Location\Manage.php`
+
 
 `includes\library\Gloc\Page\Location.php`
 
