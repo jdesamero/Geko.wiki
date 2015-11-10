@@ -64,14 +64,14 @@ takes an associative array as an argument, with the following possible values:
 
 | Parameter | Type | Necessity | Description |
 | --- | --- | --- | --- |
-| `user_id` | int | required* | The user id of a Wordpress user. |
-| `email` | string | required* | The email of a Wordpress user. |
+| `user_id` | int | required† | The user id of a Wordpress user. |
+| `email` | string | required† | The email of a Wordpress user. |
 | `point_event_slug` | string | required | The slug of a point event. |
 | `point_value` | int | optional | Specify if providing an arbitrary point value. |
 | `meta` | associative array | optional | Meta-data associated with the awarded point. |
 | `comments` | string | optional | Comments associated with the awarded point. |
 
-* Either `user_id` or `email` can be provided, doesn't have to be both.
+†Either `user_id` or `email` can be provided, doesn't have to be both.
 
 ```php
 <?php
