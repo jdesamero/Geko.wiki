@@ -1,3 +1,7 @@
+TO DO:
+
+Add screenshots of Wordpress back-end interface.
+
 `includes\functions.inc.php`
 
 ```php
