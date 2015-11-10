@@ -10,7 +10,6 @@
 						Manage.php
 						Query.php
 					Location.php
-					Meta.php
 					Query.php
 				Page.php
 ```
