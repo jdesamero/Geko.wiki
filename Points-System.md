@@ -24,6 +24,7 @@ The points system API is handled by the `Geko_Wp_Point*` classes.
 Description of point event options:
 
 | Field Name | Type | Description |
+| --- | --- | --- |
 | __Value__ | text field | Number of points earned for the particular event (integer) |
 | __Meta Keys__ | textarea | Specify a list of comma-separated metadata keys that is used to determine the uniqueness of the awarded point. In a hypothetical scenario, a user earns points by submitting a story. The metadata might be the "id" to a corresponding a cforms submission. |
 | __Requires Approval__ | checkbox | The point must first be approved before being awarded to the user. |
