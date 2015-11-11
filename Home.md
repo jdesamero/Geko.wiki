@@ -18,6 +18,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 	* [[Working with Post and Page Attachments]]
 	* [[Navigation]]
 	* [[Pagination]]
+	* [[Other Layout Class Features]]
 
 **Advanced Functionality**
 
