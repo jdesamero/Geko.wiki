@@ -7,13 +7,21 @@ To circumvent this problem, template class names have been updated to follow a n
 For example:
 
 `page.php` will use 
-```php 
-class Gloc_Layout_Page extends Gloc_Layout { }
+```php
+<?php
+
+class Gloc_Layout_Page extends Gloc_Layout {
+	...
+}
 ```
 
 `page_login.php` will use
 ```php
-class Gloc_Layout_PageLogin extends Gloc_Layout { }
+<?php
+
+class Gloc_Layout_PageLogin extends Gloc_Layout {
+	...
+}
 ```
 
 As seen in the examples above, the class grabs the last component of its name from the filename. Depending on the filename, it will follow a certain convention:
