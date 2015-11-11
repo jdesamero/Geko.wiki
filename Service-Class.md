@@ -1,6 +1,6 @@
 The Geko Service class allows you to save, update, and remove data from the database using AJAX, jQuery, and PHP.
 
-The Service Class files are usually defined in `includes/library/Gloc/Service` and should be named according to the Geko Framework's [[coding conventions|Coding Conventions#class-method-names]]. Below is a sample Service class:
+The Service Class files are usually defined in `includes/library/Gloc/Service` and should be named according to the Geko Framework's [[coding conventions|Coding Conventions#classmethod-names]]. Below is a sample Service class:
 
 `includes/library/Gloc/Service/Example.php`
 
