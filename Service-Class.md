@@ -7,6 +7,8 @@ The php file for your service class must be created in `includes/library/Gloc/Se
 A bare-bones service file contains the following code, with your class name matching your filename for convention sake. Also note that the name of the public function (`processExample`) is up to you. Where it is defined will be handled shortly:
 
 ```php
+<?php
+...
 class Gloc_Service_Example extends Geko_Wp_Service
 {
 	const STAT_SUCCESS = 1;
@@ -49,12 +51,16 @@ $.post(
 Back in your `Example.php` file, you can now use the data you passed through jQuery by using the key of the key/value pair you declared. This is done using the `$_REQUEST` array:
 
 ```php
+<?php
+...
 $iPostId = intval( $_REQUEST[ 'post_id' ] );
 ```
 
 Once you have access to your post's ID, you have access to all of its data and can get, change, or remove information from the post.
 
 ```php
+<?php
+...
 $oPost = new Gloc_Post( $iPostId );
 $sExampleText = $oPost->getMeta( 'example_text' ) );
 // do something to $sExampleText
@@ -68,6 +74,8 @@ $this->setResponseValue( 'example_text', $sExampleText );
 Setting a response value for `debug` will provide you with the full details of your request in the console (all key/value pairs in your AJAX request, above and beyond those that have a reponse set).
 
 ```php
+<?php
+...
 $this->setResponseValue( 'debug', $_REQUEST );
 ```
 
