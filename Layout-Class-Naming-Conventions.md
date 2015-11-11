@@ -28,8 +28,8 @@ As seen in the examples above, the class grabs the last component of its name fr
 
 One-word names simply turn to uppercase, as in the `page.php` example. 
 
-Filenames which are two or more words become camel-cased, as in the `page_login.php` example (it should be noted that any filenames containing more than one word should use an underscore(_) to separate the words and not a hyphen(-) or camel-casing). 
+Filenames which are two or more words become camel-cased, as in the `page_login.php` example (it should be noted that any filenames containing more than one word should use an underscore (`_`) to separate the words and not a hyphen (`-`) or camel-casing).
 
-`layout_main.php` is a special case and maintains a format of `class Gloc_Layout_Main extends Gloc_Layout { }` (with ‘layout’ and ‘main’ separated with an underscore in the class name, as opposed to becoming camel-cased).
+Exceptions to the rule are `layout_main.php` which has a class name of `Gloc_Layout_Main`, and `layout_widgets.php` having `Gloc_Layout_Widgets`. (This was done to avoid class naming like `Gloc_Layout_LayoutMain` and `Gloc_Layout_LayoutWidgets`. Also provides a way to differentiate these files from the other Wordpress template files, since these are always part of the layout stack.)
 
-The template files that are created when you deploy a site using the Geko Core Plugin will contain this convention by default, but you should be aware of it as you add and alter template files in order to maintain a consistent convention.
+The template files that are created when you deploy a site using the **Geko Core Plugin** will contain this convention by default, but you should be aware of it as you add and alter template files in order to maintain a consistent convention.
