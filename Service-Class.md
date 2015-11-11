@@ -9,31 +9,33 @@ A bare-bones service file contains the following code, with your class name matc
 ```php
 class Gloc_Service_Example extends Geko_Wp_Service
 {
-    const STAT_SUCCESS = 1;
-    const STAT_ERROR = 999;
-    
-    protected $_sManageClassPrefix = 'Gloc_';
-
-    public function processExample() {
-        //service code
-
-        $this->setStatus( self::STAT_SUCCESS );
-    }
+	const STAT_SUCCESS = 1;
+	const STAT_ERROR = 999;
+	
+	protected $_sManageClassPrefix = 'Gloc_';
+	
+	public function processExample() {
+		//service code
+		$this->setStatus( self::STAT_SUCCESS );
+	}
 }
 ```
 
 To use the service class via jQuery, make a call to `$.post` within an event, and pass it the following items:
 
 ```javascript
-$.post (
-    oParams.script.process,
-    { action: 'Gloc_Service_Example',
-      subaction: 'example',
-      post_id: eElem.attr( 'data-id' ),
-      extra_arg: 'extra_arg'
-    }, function( res ) {
-        //what to do with result
-    }, 'json'
+$.post(
+	oParams.script.process,
+	{
+		action: 'Gloc_Service_Example',
+		subaction: 'example',
+		post_id: eElem.attr( 'data-id' ),
+		extra_arg: 'extra_arg'	
+	},
+	function( res ) {
+		//what to do with result
+	},
+	'json'
 );
 ```
 
