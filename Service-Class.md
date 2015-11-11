@@ -47,7 +47,7 @@ $.post(
 
 * `oParams.script.process` gives the `$.post` call access to our JSON parameters, particularly Geko's process script. The process script itself has the URL `http://[some.domain.com]/wp-content/plugins/geko_core/srv/process.php`.
 * `action` corresponds to the class name of the service file you created. They much match exactly.
-* `subaction` is what you wish to call your process function (mentioned above). 'process' is prepended to the beginning of the name you specify. So in this case, the function name will be `processExample`. Note that if you give this field a multi-word name (ex. `other_action`), the function name will be camelcased: `processOtherAction()`).
+* `subaction` is what you wish to call your process function (mentioned above). 'process' is prepended to the beginning of the name you specify. So in this case, the function name will be `processExample()`. Note that if you give this field a multi-word name (ex. `other_action`), the function name will be camel-cased: `processOtherAction()`).
 * `post_id` is an optional parameter. This will give the service class access to the post_id of the post you wish to alter.
 * `extra_arg` is a hypothetical example to show that you can pass as many extra arguments as you wish (or none at all).
 * `function( res )` handles anything you want to happen client-side with the result of your AJAX query (identical to what you would do with standard AJAX).
