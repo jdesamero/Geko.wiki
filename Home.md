@@ -14,7 +14,6 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 	* [[layout_main.php]]
 	* [[layout_widgets.php]]
 	* [[Layout Class Naming Conventions]]
-	* [[Extending Geko Base Classes]]
 	* [[Advanced Custom Fields Pro Integration]]
 	* [[Working with Post and Page Attachments]]
 	* [[Navigation]]
@@ -22,6 +21,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 **Advanced Functionality**
 
+* [[Extending Geko Base Classes]]
 * [[User Registration]]
 * [[Layout with JSON Output]]
 * [[Populate a Form]]
