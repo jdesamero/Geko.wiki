@@ -1,10 +1,8 @@
 The Geko Service class allows you to save, update, and remove data from the database using AJAX, jQuery, and PHP.
 
-The php file for your service class must be created in `includes/library/Gloc/Service` and it can be called whatever you like.
+The Service Class files are usually defined in `includes/library/Gloc/Service` and should be named according to the Geko Framework's [[coding conventions|Coding Conventions#class-method-names]]. Below is a sample Service class:
 
 `includes/library/Gloc/Service/Example.php`
-
-A bare-bones service file contains the following code, with your class name matching your filename for convention sake. Also note that the name of the public function (`processExample`) is up to you. Where it is defined will be handled shortly:
 
 ```php
 <?php
@@ -20,8 +18,14 @@ class Gloc_Service_Example extends Geko_Wp_Service
 		//service code
 		$this->setStatus( self::STAT_SUCCESS );
 	}
+	
+	public function processOtherAction() {
+		...
+	}
 }
 ```
+
+Within the Service Class, "process" methods are defined which correspond to actions sent via the AJAX request. These are prefixed with `process`, and the example above has two, `processExample()` and `processOtherAction()`. The method is executed when an incoming AJAX request with a particular parameter matches the method. The AJAX parameter itself is in lowercase and underscore format, which is then inflected to camel-case.
 
 To use the service class via jQuery, make a call to `$.post` within an event, and pass it the following items:
 
@@ -80,4 +84,4 @@ $this->setResponseValue( 'debug', $_REQUEST );
 ```
 
 Other methods that are available to the service class can be found in `plugins/geko_core/library/Geko/Wp/Service.php`
-At this time the only method available for posts is the `updatePostMeta` method. There are, however, various methods available to handle user data which is the much more likely scenario in which you would use this class.
+At this time the only method available for posts is the `updatePostMeta()` method. There are, however, various methods available to handle user data which is the much more likely scenario in which you would use this class.
