@@ -140,7 +140,7 @@ Theme directory structure
 
 	wp-content/
 		themes/
-			[theme name]/
+			[theme_folder]/
 				...
 				etc/
 					register.xml
