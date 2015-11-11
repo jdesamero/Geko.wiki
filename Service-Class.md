@@ -27,8 +27,8 @@ To use the service class via jQuery, make a call to `$.post` within an event, an
 $.post(
 	oParams.script.process,
 	{
-		action: 'Gloc_Service_Example',
-		subaction: 'example',
+		_service: 'Gloc_Service_Example',
+		_action: 'example',
 		post_id: eElem.attr( 'data-id' ),
 		extra_arg: 'extra_arg'	
 	},
@@ -39,7 +39,7 @@ $.post(
 );
 ```
 
-* `oParams.script.process` gives the `$.post` call access to our JSON parameters, particularly Geko's process script.
+* `oParams.script.process` gives the `$.post` call access to our JSON parameters, particularly Geko's process script. The process script itself has the URL `http://[some.domain.com]/wp-content/plugins/geko_core/srv/process.php`.
 * `action` corresponds to the class name of the service file you created. They much match exactly.
 * `subaction` is what you wish to call your process function (mentioned above). 'process' is prepended to the beginning of the name you specify. So in this case, the function name will be `processExample`. Note that if you give this field a multi-word name (ex. `foo_bar`), the function name will be camelcased: `processFooBar`).
 * `post_id` is an optional parameter. This will give the service class access to the post_id of the post you wish to alter.
