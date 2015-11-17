@@ -88,8 +88,173 @@ themes\
 
 # Geko Base
 
-Content to come...
+The **Geko Base** theme comes with basic styling and layout, as well as a few sample pages to get started.  
+
+Some items that can be built upon include:
+* Image/Content slider
+* Search bar
+* Aggregation post (News)
+* Form (Contact Us, uses Gravity Forms)
+* Multiple navigation layers (side nav)
+* Examples of pulling in meta data, and child pages/post categories
+
+Files in the **Geko Base** theme:
+
+```
+themes\
+	geko_base\
+		etc\
+			config.xml
+			register.xml
+		images\
+		includes\
+			library\
+				Gloc\
+					Layout\
+						Shared\
+							Entity.php
+							Widgets.php
+						Renderer.php
+					Page\
+						Meta.php
+						Query.php
+					Post\
+						Meta.php
+						Query.php
+					Service\
+						Form.php
+						Process.php
+					User\
+						Manage.php
+						Meta.php
+						Query.php
+					Layout.php
+					Page.php
+					Post.php
+					User.php
+			empty.inc.php
+			functions.inc.php
+		styles\
+			gallery.css
+			gloc_page_meta.css
+			gloc_post_meta.css
+			pagination.css
+		404.php
+		archive.php
+		archives.php
+		author.php
+		category.php
+		functions.php
+		homepage.php
+		layout_main.php
+		layout_widgets.php
+		links.php
+		nosidebar.php
+		notification.php
+		page.php
+		page_ajax.php
+		page_form.php
+		page_news.php
+		search.php
+		single.php
+		single-news.php
+		sitemap.php
+		style.css
+		tag.php
+		utility.php
+```
 
 # Geko Base with Login
 
-Content to come...
+Like the **Geko Base** theme, the **Geko Base with Login** theme comes with basic styling and layout, as well as a few sample pages to get started.  As it's name suggests, it also includes sign-in/registration functionality.
+
+In addition to the features included in **Geko Base**, **Geko Base with Login** includes the ability to allow:
+* User registration
+* Account activation
+* User profile updating
+* User login
+* Password reset
+* User unsubscribe
+
+You would use this theme when:
+* You are building a theme that requires user accounts and authentication
+
+Files in the **Geko Base with Login** theme:
+
+```
+themes\
+	geko_base\
+		etc\
+			config.xml
+			register.xml
+		images\
+		includes\
+			library\
+				Gloc\
+					Layout\
+						Shared\
+							Entity.php
+							Widgets.php
+						Renderer.php
+					Page\
+						Meta.php
+						Query.php
+					Post\
+						Meta.php
+						Query.php
+					Service\
+						Form.php
+						Process.php
+						Profile.php
+					User\
+						Manage.php
+						Meta.php
+						Query.php
+					Layout.php
+					Page.php
+					Post.php
+					User.php
+			empty.inc.php
+			functions.inc.php
+		js\
+			Gloc\
+				Login.js
+				Status.js
+			Gloc.js
+		styles\
+			gallery.css
+			gloc_page_meta.css
+			gloc_post_meta.css
+			pagination.css
+		404.php
+		activate.php
+		archive.php
+		archives.php
+		author.php
+		category.php
+		functions.php
+		homepage.php
+		layout_main.php
+		layout_widgets.php
+		links.php
+		nosidebar.php
+		notification.php
+		page.php
+		page_ajax.php
+		page_form.php
+		page_login.php
+		page_login_activate_account.php
+		page_login_forgot_password.php
+		page_login_register.php
+		page_login_set_password.php
+		page_login_unsubscribe.php
+		page_login_update_profile.php
+		page_news.php
+		search.php
+		single.php
+		single-news.php
+		sitemap.php
+		style.css
+		tag.php
+		utility.php
+```
