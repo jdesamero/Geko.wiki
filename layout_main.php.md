@@ -141,10 +141,9 @@ Wordpress has a number of [[conditional functions|https://codex.wordpress.org/Co
 * `is_page()`
 * `is_single()`
 
-And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]].
+And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]]. Given a particular condition, you can then display a particular layout or structure.
 
 ```php
-
 <?php is_home(): ?>
 	<div class="wide-column"></div>
 <?php is_single(): ?>
@@ -153,8 +152,9 @@ And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]].
 <?php else: ?>
 	...
 <?php endif; ?>
-
 ```
+
+
 
 
 ## Layout Templates
@@ -169,18 +169,18 @@ variations can then be applied to each group by using the `isTemplateList()` met
 class Gloc_Layout_Main extends Gloc_Layout
 {
 	
+	// register templates
+	protected $_aTemplates = array(
+		'page_template:homepage.php custom public',
+		'page_template:nosidebar.php no_sidebar public',
+		'page_template:page_login_update_profile.php no_sidebar protected',
+		'page_template:page_login.php no_sidebar unprotected',
+		'page_template:page_login_register.php no_sidebar unprotected'
+	);
+	
 	//
 	public function echoMain() {
-		
-		// register templates
-		$this
-			->addTemplate( 'page_template:homepage.php', 'custom', 'public' )
-			->addTemplate( 'page_template:nosidebar.php', 'no_sidebar', 'public' )
-			->addTemplate( 'page_template:page_login_update_profile.php', 'no_sidebar', 'protected' )
-			->addTemplate( 'page_template:page_login.php', 'no_sidebar', 'unprotected' )
-			->addTemplate( 'page_template:page_login_register.php', 'no_sidebar', 'unprotected' )
-		;
-				
+			
 		?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 		<html xmlns="http://www.w3.org/1999/xhtml" <?php language_attributes() ?>>
 		
