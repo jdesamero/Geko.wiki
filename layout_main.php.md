@@ -133,12 +133,29 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
-## Detecting the Current Page Template
+## Using Conditional Functions/Methods
 
-_TO DO:_
+Wordpress has a number of [[conditional functions|https://codex.wordpress.org/Conditional_Tags]] that let's you detect the type of content that is currently being displayed. These functions typically begin with `is_`. Commonly used ones are:
 
-* _Overview of Wordpress templates (file naming/routing/rewrites/etc...)_
-* _Explain `is()` method_
+* `is_home()`
+* `is_page()`
+* `is_single()`
+
+And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]].
+
+```php
+
+<?php is_home(): ?>
+	<div class="wide-column"></div>
+<?php is_single(): ?>
+	<div class="left-column"></div>
+	<div class="main-column"></div>
+<?php else: ?>
+	...
+<?php endif; ?>
+
+```
+
 
 ## Layout Templates
 
