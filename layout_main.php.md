@@ -206,7 +206,7 @@ During the course of a project, the layout display logic may change frequently a
 
 ```php
 <?php
-
+...
 if ( $this->is( 'page_template:page_login.php,page_update_profile.php,page_register.php|singular:some-type' ) ) {
 	// display particular layout, sidebars, styles, etc.
 } elseif ( $this->is( 'page_template:page_foo.php,page_bar.php,page_baz.php|singular:other-type' ) ) {
@@ -214,10 +214,12 @@ if ( $this->is( 'page_template:page_login.php,page_update_profile.php,page_regis
 } else ...
 
 ```
-Defining an `$_aTemplates` property in the layout class can be used to group related page templates together.
+
+The Geko Framework provides a way to group related conditionals together. This is accomplished by defining an `$_aTemplates` property in the layout class. The property is an array, with each member being a string which has the following notation: `<conditional rule> <grouping 1> <grouping 2> ... <grouping N>`. The rule and groupings are delimited by a space (` `). A grouping is completely arbitrary, but for consistency should only contain lowercase characters (`a-z`), digits (`0-9`), underscores (`_`) and dashes (`-`).
 
 ```php
-
+<?php
+...
 protected $_aTemplates = array(
 	'page_template:page_foo.php layout1',
 	'page_template:page_bar.php layout1',
@@ -226,8 +228,9 @@ protected $_aTemplates = array(
 
 ```
 
-The needed layout variations can then be applied to each group by using the `isTemplateList()` method.
+The needed layout variations can then be applied to each group by using the `isTemplateList()` method. It takes a grouping as an argument.
 
+```php
 <?php
 ...
 //
@@ -241,7 +244,45 @@ public function echoMain() {
 
 ```
 
+More that one grouping can be specified, which allows for more complex logic. One grouping may relate to layout, and another may relate to access levels.
 
+```php
+<?php
+...
+protected $_aTemplates = array(
+	'page_template:page_foo.php layout1 protected',
+	'page_template:page_bar.php layout1 public',
+	'page_template:page_baz.php layout2 public'
+);
+
+...
+//
+public function echoMain() {
+
+	if ( $this->isTemplateList( 'protected' ) ) {
+		if ( [do checks] ) {
+			$this->echoPanel();
+		} else {
+			?><p>Access Denied!</p><?php
+		}
+	} else {
+		// public, so no checks required here
+		$this->echoPanel();
+	}
+
+}
+
+public function echoPanel() {
+	if ( $this->isTemplateList( 'layout1' ) ) {
+		// this matches page_foo.php and page_bar.php
+	} elseif ( $this->isTemplateList( 'layout2' ) ) {
+		// this matches page_baz.php
+	} else ...
+}
+
+```
+
+The example below shows the entire class definition to provide some context.
 
 ```php
 <?php
