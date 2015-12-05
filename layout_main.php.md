@@ -157,8 +157,6 @@ And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]]. G
 The `Geko_Wp_Layout` class implements an `is()` convenience method to simplify the definition of complex conditions.
 
 
-
-
 ```php
 <?php
 
@@ -196,8 +194,31 @@ class Gloc_Layout_Main extends Gloc_Layout
 
 ```
 
+### Geko Specific Conditionals
+
+The Geko Framework adds a number of additional conditionals rules.
+
+| Rule | Description |
+| --- | --- |
+| `category_template` |  |
+| `category_post_template` |  |
+| `rewrite` |  |
+| `body_class` |  |
+
 ## Layout Templates
 
+During the course of a project, the layout display logic may change frequently as new templates are added. The `is()` method is a great way to write succinct rules, but can still get unwieldy.
+
+```php
+<?php
+
+if ( $this->is( 'page_template:page_login.php,page_update_profile.php,page_register.php|singular:some-type' ) ) {
+	// display particular layout, sidebars, styles, etc.
+} elseif ( $this->is( 'page_template:page_foo.php,page_bar.php,page_baz.php|singular:other-type' ) ) {
+	// display a layout/structure different from above
+} else ...
+
+```
 The `addTemplate()` method can be used to group related page templates together. The needed layout 
 variations can then be applied to each group by using the `isTemplateList()` method.
 
