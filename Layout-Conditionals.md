@@ -78,6 +78,8 @@ if ( $this->is( 'page_template:page_login.php,page_update_profile.php,page_regis
 
 ```
 
+### `$_aTemplates` Property
+
 The Geko Framework provides a way to group related conditionals together. This is accomplished by defining an `$_aTemplates` property in the layout class. The property is an array, with each member being a string which has the following notation: `<conditional rule> <grouping 1> <grouping 2> ... <grouping N>`. The rule and groupings are delimited by a space (` `). A grouping is completely arbitrary, but for consistency should only contain lowercase characters (`a-z`), digits (`0-9`), underscores (`_`) and dashes (`-`).
 
 ```php
@@ -90,6 +92,8 @@ protected $_aTemplates = array(
 );
 
 ```
+
+### `isTemplateList()` Method
 
 The needed layout variations can then be applied to each group by using the `isTemplateList()` method. It takes a grouping as an argument.
 
@@ -144,6 +148,8 @@ public function echoPanel() {
 }
 
 ```
+
+### Full Example
 
 The example below shows the entire class definition to provide some context.
 
