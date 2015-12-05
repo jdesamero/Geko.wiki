@@ -154,7 +154,7 @@ And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]]. G
 <?php endif; ?>
 ```
 
-
+The `Geko_Wp_Layout` class implements an `is()` convenience method to simplify the definition of complex conditions.
 
 
 ## Layout Templates
