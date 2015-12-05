@@ -157,6 +157,45 @@ And there are [[lots lots more|https://codex.wordpress.org/Conditional_Tags]]. G
 The `Geko_Wp_Layout` class implements an `is()` convenience method to simplify the definition of complex conditions.
 
 
+
+
+```php
+<?php
+
+//
+class Gloc_Layout_Main extends Gloc_Layout
+{
+	...
+
+	//
+	public function echoMain() {
+
+		if ( $this->is( 'single|page' ) ) {
+			// same as: if ( is_single() || is_page() )
+			...
+		} elseif ( $this->is( 'home' ) ) {
+			// same as: if ( is_home() )
+			...
+		} else {
+			...
+		}
+
+		
+		// use colon (:) to pass parameters
+		if ( $this->is( 'page:some-slug|single:other-slug' ) ) {
+			// same as: if ( is_page( 'some-slug' ) || is_single( 'other-slug' ) )
+			...
+		} elseif ( $this->is( 'singular:some-post-type' ) ) {
+			// same as: if ( is_singular( 'some-post-type' ) )			
+			...
+		}
+	}
+	
+	...
+}
+
+```
+
 ## Layout Templates
 
 The `addTemplate()` method can be used to group related page templates together. The needed layout 
