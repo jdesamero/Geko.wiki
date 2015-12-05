@@ -159,39 +159,34 @@ The `Geko_Wp_Layout` class implements an `is()` convenience method to simplify t
 
 ```php
 <?php
+...
 
 //
-class Gloc_Layout_Main extends Gloc_Layout
-{
-	...
+public function echoMain() {
 
-	//
-	public function echoMain() {
-
-		if ( $this->is( 'single|page' ) ) {
-			// same as: if ( is_single() || is_page() )
-			...
-		} elseif ( $this->is( 'home' ) ) {
-			// same as: if ( is_home() )
-			...
-		} else {
-			...
-		}
+	if ( $this->is( 'single|page' ) ) {
+		// same as: if ( is_single() || is_page() )
+		...
+	} elseif ( $this->is( 'home' ) ) {
+		// same as: if ( is_home() )
+		...
+	} else {
+		...
+	}
 
 		
-		// use colon (:) to pass parameters
-		if ( $this->is( 'page:some-slug|single:other-slug' ) ) {
-			// same as: if ( is_page( 'some-slug' ) || is_single( 'other-slug' ) )
-			...
-		} elseif ( $this->is( 'singular:some-post-type' ) ) {
-			// same as: if ( is_singular( 'some-post-type' ) )			
-			...
-		}
+	// use colon (:) to pass parameters
+	if ( $this->is( 'page:some-slug|single:other-slug' ) ) {
+		// same as: if ( is_page( 'some-slug' ) || is_single( 'other-slug' ) )
+		...
+	} elseif ( $this->is( 'singular:some-post-type' ) ) {
+		// same as: if ( is_singular( 'some-post-type' ) )			
+		...
 	}
 	
 	...
 }
-
+...
 ```
 
 ### Geko Specific Conditionals
@@ -219,8 +214,34 @@ if ( $this->is( 'page_template:page_login.php,page_update_profile.php,page_regis
 } else ...
 
 ```
-The `addTemplate()` method can be used to group related page templates together. The needed layout 
-variations can then be applied to each group by using the `isTemplateList()` method.
+Defining an `$_aTemplates` property in the layout class can be used to group related page templates together.
+
+```php
+
+protected $_aTemplates = array(
+	'page_template:page_foo.php layout1',
+	'page_template:page_bar.php layout1',
+	'page_template:page_baz.php layout2'
+);
+
+```
+
+The needed layout variations can then be applied to each group by using the `isTemplateList()` method.
+
+<?php
+...
+//
+public function echoMain() {
+	if ( $this->isTemplateList( 'layout1' ) ) {
+		// this matches page_foo.php and page_bar.php
+	} elseif ( $this->isTemplateList( 'layout2' ) ) {
+		// this matches page_baz.php
+	} else ...
+}
+
+```
+
+
 
 ```php
 <?php
