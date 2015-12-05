@@ -93,6 +93,19 @@ protected $_aTemplates = array(
 
 ```
 
+Alternatively, each member can be written as an array.
+
+```php
+<?php
+...
+protected $_aTemplates = array(
+	array( 'page_template:page_foo.php', 'layout1' ),
+	array( 'page_template:page_bar.php', 'layout1' ),
+	array( 'page_template:page_baz.php', 'layout2' )
+);
+
+```
+
 ### `isTemplateList()` Method
 
 The needed layout variations can then be applied to each group by using the `isTemplateList()` method. It takes a grouping as an argument.
