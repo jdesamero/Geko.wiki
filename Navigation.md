@@ -83,4 +83,6 @@ class Gloc_Layout_Main extends Gloc_Layout
   
 **Breadcrumbs**  
   
-![Breadcrumbs](http://geekoracle.com/clientview/doc/nav11.jpg)
+![Breadcrumbs](http://geekoracle.com/clientview/doc/nav11.jpg)  
+  
+![Breadcrumbs](http://geekoracle.com/clientview/doc/nav12.jpg)
