@@ -1,9 +1,5 @@
 Page navigation is achieved via the [[Geko Navigation Management Plugin|Navigation Management]].
 
-TO DO:
-
-* Need screenshots of Wordpress back-end showing navigation setup
-* Show example front-end results
 
 ```php
 <?php
@@ -19,6 +15,9 @@ class Gloc_Layout_Main extends Gloc_Layout
 		
 		<!-- sidebar -->
 		<?php $this->doSidebar(); ?>
+
+        <!-- breadcrumbs -->
+        <div class="breadcrumbs"><?php $this->doNavBreadcrumb( 'main' ); ?></div>
 
 		<?php
 	}
@@ -44,3 +43,43 @@ class Gloc_Layout_Main extends Gloc_Layout
 	}
 
 }
+```
+
+## Examples
+
+### Setup in the Backend
+![Backend Navigation Example](http://geekoracle.com/clientview/doc/nav3.jpg)
+![Backend Navigation Example](http://geekoracle.com/clientview/doc/nav4.jpg)
+
+### Rendered on the Frontend
+
+**Basic One Level Nav**  
+![Basic One Level Nav](http://geekoracle.com/clientview/doc/nav5.jpg)
+  
+
+***
+
+**Basic One Level Side Nav**  
+![Basic One Level Side Nav](http://geekoracle.com/clientview/doc/nav6.jpg)
+  
+
+***
+
+**Drop Down Nav with One Level**  
+   
+![Drop Down Nav with One Level](http://geekoracle.com/clientview/doc/nav7.jpg)
+  
+
+***
+
+**Side Nav with Two Levels**  
+  
+![Side Nav with Two Levels](http://geekoracle.com/clientview/doc/nav10.jpg)
+![Side Nav with Two Levels](http://geekoracle.com/clientview/doc/nav8.jpg)
+
+
+***
+  
+**Breadcrumbs**  
+  
+![Breadcrumbs](http://geekoracle.com/clientview/doc/nav11.jpg)
