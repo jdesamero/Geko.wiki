@@ -60,6 +60,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 ***
 
 **Basic One Level Side Nav**  
+  
 ![Basic One Level Side Nav](http://geekoracle.com/clientview/doc/nav6.jpg)
   
 
