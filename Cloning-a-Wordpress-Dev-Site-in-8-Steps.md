@@ -93,14 +93,15 @@ rm wpgeekoracle-dev-template.date.sql
 
 If you are going to be using the base theme (_base_, or _base_with_login_) be sure to clone them, so that you are not altering the master copy. To do this, execute the following command from the root of your dev directory:
 
-```
-/var/www/bin/migrate_geko.sh.php -s clone -c ‘base’ -n ‘<new folder>’ -p ‘<New Title>’
-```
+`/var/www/bin/migrate_geko.sh.php -s clone -c 'geko_base' -n '<new folder>' -p '<New Title>'`  
+or  
+`/var/www/bin/migrate_geko.sh.php -s clone -c 'geko_base_with_login' -n '<new folder>' -p '<New Title>'`
 
 **8. Change ownership of directory**
 
-To allow write permissions to the newly created dev copy, run the following command form the root of your dev directory:
+To allow write permissions to the newly created dev copy, run the following command form the root of your new dev directory:
 
 ```
-chown -R username:psaserv geko
+chown -R username:usergroup geko
+chmod -R 755 geko
 ```
