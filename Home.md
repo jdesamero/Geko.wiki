@@ -43,7 +43,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 ## Standalone Development
 
-**Quickstart Tutorials
+**Quickstart Tutorials**
 
 * [[Standalone Create a Page]]
 
