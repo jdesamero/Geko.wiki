@@ -1,6 +1,6 @@
 ## Create the Template Class File
 
-Create the following file: `.../library/Tmpl/Thing.php`
+Create the following file: `.../<project-dir>/library/Tmpl/Thing.php`
 
 Enter the following code in the file above:
 
@@ -37,7 +37,7 @@ The page can then be accessed from the following URL: `http://<some-domain>/thin
 
 The class naming convention follows a mixed-case/camel-case format, and sub-directories are denoted by underscores (_). Directories can be nested to however many levels. If a directory or file name is camel-cased (`FooBar`), it will be inflected as lower-case with words being separated by dashes (`-`).
 
-Examples:
+**Examples:**
 
 | Class Name | URL | URL with Sub-directory |
 | --- | --- | --- |
@@ -46,3 +46,31 @@ Examples:
 | `Tmpl/Some/Other/Thing.php` | `http://<some-domain>/some/other/thing/` | `http://<some-domain>/<sub-directory>/some/other/thing/` |
 | `Tmpl/Some/CoolThing.php` | `http://<some-domain>/some/cool-thing/` | `http://<some-domain>/<sub-directory>/some/cool-thing/` |
 
+## Troubleshooting
+
+If you try to load the page and you're seeing a login screen, chances are that the project is set up in a way where all pages are password protected, unless specified as public. To resolve the issue, simply log in to the site; if the page is meant to be public, a rule should be added to `.../<project-dir>/index.php` file.
+
+```php
+<?php
+
+...
+
+$oBoot->config( array(
+
+	...
+	
+	// add "allow" rules here to make certain pages public
+	'router.auth' => array(
+		'rules' => array(
+			
+			// Makes class "Tmpl_Some_CoolThing" public
+			'allow: /some/cool-thing/',
+			
+			// Makes class "Tmpl_Foo", "Tmpl_Foo_Bar", "Tmpl_Foo_Bar_Baz", etc. public
+			'allow: /some/foo/*'
+			
+		)
+	),
+
+
+```
