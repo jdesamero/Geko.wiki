@@ -76,7 +76,7 @@ public function  echoContent() {
 
 ```
 
-***{{{Add Screenshot of Portlet Here}}}***
+**{{{Add Screenshot of Portlet Here}}}**
 
 ## The `cols_size` Parameter
 
