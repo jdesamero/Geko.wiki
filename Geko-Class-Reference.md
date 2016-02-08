@@ -9,13 +9,3 @@
 * [Enumerations](Class Reference Enumerations)
 * [Email Notifications](Class Reference Email Notifications)
 * [Points System](Class Reference Points System)
-
-ksdkhsdkjskd aksjkajskas
-
-* [[Entity Metadata System]]
-* [[Management Classes]]
-* [[Language Management]]
-* [[Service Class]]
-* [[Enumerations]]
-* [[Email Notifications]]
-* [[Points System]]
