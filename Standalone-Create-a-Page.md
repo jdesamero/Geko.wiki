@@ -33,4 +33,10 @@ Note that the class name `Tmpl_Thing` corresponds exactly to the naming conventi
 
 The page can then be accessed from the following URL: `http://<some domain>/thing/` or if the deployment is in a sub directory `http://<some domain>/<sub-directory>/thing/`
 
+## Inflection
 
+The class naming convention follows a mixed-case/camel-case format, and sub-directories are denoted by underscores (_). Directories can be nested to however many levels. 
+
+| Class Name | URL | URL with Sub-directory |
+| --- | --- | --- |
+| `Tmpl/Thing.php` | `http://<some domain>/thing/` | `http://<some domain>/<sub-directory>/thing/` |
