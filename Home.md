@@ -56,7 +56,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 ## Geko Class Reference
 
-* [[Bootstrap Class]]
+* [Bootstrap Class](Class Reference Bootstrap)
 * [[Entity and Query Classes]]
 * [[Entity Object Methods]]
 * [[Query Object Methods]]
