@@ -60,7 +60,7 @@ This method is what renders a widget into HTML. Thus, you can define and output 
 public function  echoContent() {
 
 	$oTestPortlet = _gw( 'portlet', array(
-		'cols' => 8,
+		'cols_size' => 'medium:6|3',
 		'title' => 'Defined Outside Markup',
 		'id' => 'portlet _1',
 	), '<p style="color: red">This portlet was defined outside the markup.</p>' );
@@ -76,3 +76,13 @@ public function  echoContent() {
 
 ```
 
+## The `cols_size` Parameter
+
+| Parameter Value | Type | Resulting Flexadmin Column CSS Class |
+| --- | --- |
+| `array( 'large' => 3, 'small' => 5 )` | array | `col-lg-3 col-sm-5` |
+| `( 'lg' => 3, 'sm' => 5 )` | array |  `col-lg-3 col-sm-5` |
+| `array( 'large' => array( 3, 3 ) )` | array |  `col-lg-3 col-lg-offset-3` |
+| `'large:3;small:5'` | string |  `col-lg-3 col-sm-5` |
+| `'lg:3;sm:5'` | string | `col-lg-3 col-sm-5` |
+| `'large:3|3'` | string | `col-lg-3 col-lg-offset-3` |
