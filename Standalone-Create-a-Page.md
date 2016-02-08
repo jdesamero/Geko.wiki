@@ -72,5 +72,8 @@ $oBoot->config( array(
 		)
 	),
 
+	...
+
+) )->init()->run();
 
 ```
