@@ -1,4 +1,6 @@
-Portlet Widget
+Usage:
+
+``_gw( 'portlet', 
 
 The portlet widget takes 3 arguments: 
 $aAtts - array of attributes (ex. id, classes, style)
@@ -7,6 +9,7 @@ $aParams - array of advanced features (optional)
 
 Portlet PHP:
 
+```php
 // wherever you want your portlet to appear in echoContent()
 <?php _gw(  'portlet', array(
 	'cols' => 4,
@@ -15,7 +18,7 @@ Portlet PHP:
 'format' => 'collapse',
 'id' => 'first_portlet'
 ), '<p>This is text</p>' )->output(); ?>
-
+```
 
 Possible Attribute Values ($aAtts)
 
@@ -52,10 +55,12 @@ This is the HTML that will render from the above code:
 		</div>
 		<div id="basicFormExample" class="panel-collapse collapse in">
 			<div class="portlet-body">
-<p>This is text</p>
+				<p>This is text</p>
 			</div>
 		</div>
 	</div>
 	
 </div>
 ```
+
+**{{{Add screencap of portlet here}}}**
