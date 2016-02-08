@@ -1,3 +1,5 @@
+You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plugin**.
+
 ## Basics
 
 * [[Installation\Setup]]
