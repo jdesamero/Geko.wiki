@@ -39,4 +39,4 @@ The class naming convention follows a mixed-case/camel-case format, and sub-dire
 
 | Class Name | URL | URL with Sub-directory |
 | --- | --- | --- |
-| `Tmpl/Thing.php` | `http://<some-domain>/thing/` | `http://<some domain>/<sub-directory>/thing/` |
+| `Tmpl/Thing.php` | `http://<some-domain>/thing/` | `http://<some-domain>/<sub-directory>/thing/` |
