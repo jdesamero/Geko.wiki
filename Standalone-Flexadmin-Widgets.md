@@ -81,7 +81,7 @@ public function  echoContent() {
 | Parameter Value | Type | Resulting Flexadmin Column CSS Class |
 | --- | --- | --- |
 | `array( 'large' => 3, 'small' => 5 )` | array | `col-lg-3 col-sm-5` |
-| `( 'lg' => 3, 'sm' => 5 )` | array |  `col-lg-3 col-sm-5` |
+| `array( 'lg' => 3, 'sm' => 5 )` | array |  `col-lg-3 col-sm-5` |
 | `array( 'large' => array( 3, 3 ) )` | array |  `col-lg-3 col-lg-offset-3` |
 | `'large:3;small:5'` | string |  `col-lg-3 col-sm-5` |
 | `'lg:3;sm:5'` | string | `col-lg-3 col-sm-5` |
