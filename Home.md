@@ -1,6 +1,6 @@
 Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plugin**.
 
-## Index
+## Wordpress-based Development
 
 **Basics**
 
@@ -37,7 +37,17 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 * [[Navigation Management]]
 * [[Password Protection]]
 
-**Geko Class Reference**
+**Re-organization in-progress**
+
+* [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
+
+## Standalone Development
+
+**Basics**
+
+
+
+## Geko Class Reference
 
 * [[Bootstrap Class]]
 * [[Entity and Query Classes]]
@@ -51,12 +61,9 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 * [[Email Notifications]]
 * [[Points System]]
 
-**Geko jQuery Plugins**
+## Geko jQuery Plugins
 
 * [[gekoGooglemaps3]]
 * [[gekoMapProjection]]
 * [[gekoMobilymap]]
 
-**Re-organization in-progress**
-
-* [Cloning a Wordpress Dev Site](wiki/Cloning a Wordpress Dev Site in 8 Steps)
