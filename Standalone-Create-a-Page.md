@@ -1,3 +1,5 @@
+## Create the Template Class File
+
 Create the following file: `.../library/Tmpl/Thing.php`
 
 Enter the following code in the file above:
