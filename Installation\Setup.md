@@ -12,7 +12,7 @@ Plugins:
 The Geko Framework works in conjunction with a number of other plugins:
 
 | Plugin | Use | Notes |
-| ------ | --- | --- |
+| --- | --- | --- |
 | [[WP-PageNavi|https://en-ca.wordpress.org/plugins/wp-pagenavi/]] | Advanced paging navigation |  |
 | [[Geko Navigation Management|Navigation Management]] | Custom navigation menus using `Zend_Navigation` classes | Requires **Geko Core** Plugin |
 | [[Advanced Custom Fields Pro|http://www.advancedcustomfields.com/pro/]] | Intuitive, widgetized post custom fields |  |
