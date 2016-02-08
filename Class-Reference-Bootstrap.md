@@ -1,8 +1,18 @@
+## Wordpress Deployment
+
+Class hierarchy:
+
+```
+Geko_Bootstrap
+	Geko_Wp_Bootstrap
+		Gloc_Bootstrap
+```
+
 This page contains a bootstrap class (with type of `Geko_Wp_Bootstrap`) for initializing/setting up of the theme. You can define values, invoke plugins, etc.
 
 The idea is that we can define components that can be used in the theme (Layout Classes, Service Classes, Custom Hooks, etc.). Can be simple as passing `TRUE`, or passing a bunch of parameters, or creating a component from scratch.
 
-Usage
+Usage:
 
 ```php
 
@@ -132,4 +142,14 @@ Abbreviation Map
 | `rslv` | `Resolver` |
 | `tmpl` | `Template` |
 | `wc` | `WooCommerce` |
+
+## Standalone Deployment
+
+Class hierarchy:
+
+```
+Geko_Bootstrap
+	Geko_App_Bootstrap
+		Gloc_Bootstrap
+```
 
