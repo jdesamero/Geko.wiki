@@ -45,7 +45,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 **Quickstart Tutorials**
 
-* [[Standalone Create a Page]]
+* [Create a Page](wiki/Standalone Create a Page)
 
 **Basics**
 
