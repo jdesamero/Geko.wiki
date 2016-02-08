@@ -66,7 +66,7 @@ $oBoot->config( array(
 			// Makes class "Tmpl_Some_CoolThing" public
 			'allow: /some/cool-thing/',
 			
-			// Makes class "Tmpl_Foo", "Tmpl_Foo_Bar", "Tmpl_Foo_Bar_Baz", etc. public
+			// Makes class "Tmpl_Foo" and nested classes ("Tmpl_Foo_Bar", "Tmpl_Foo_Bar_Baz", etc.) public
 			'allow: /some/foo/*'
 			
 		)
