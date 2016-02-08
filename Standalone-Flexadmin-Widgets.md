@@ -79,7 +79,7 @@ public function  echoContent() {
 ## The `cols_size` Parameter
 
 | Parameter Value | Type | Resulting Flexadmin Column CSS Class |
-| --- | --- |
+| --- | --- | --- |
 | `array( 'large' => 3, 'small' => 5 )` | array | `col-lg-3 col-sm-5` |
 | `( 'lg' => 3, 'sm' => 5 )` | array |  `col-lg-3 col-sm-5` |
 | `array( 'large' => array( 3, 3 ) )` | array |  `col-lg-3 col-lg-offset-3` |
