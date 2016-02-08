@@ -1,0 +1,28 @@
+## `output()` Method
+
+This method is what renders a widget into HTML. Thus, you can define and output your widget all at once, within the markup (HTML) in the `echoContent()` function (as is demonstrated in the above example), or you can define the widget outside the markup and then output it in the markup like so:
+
+```
+<?php
+
+...
+
+public function  echoContent() {
+
+	$oTestPortlet = _gw( 'portlet', array(
+		'cols' => 8,
+		'title' => 'Defined Outside Markup',
+		'id' => 'portlet _1',
+	), '<p style="color: red">This portlet was defined outside the markup.</p>' );
+	 
+	?>
+	<div class="page-wrapper">
+		<h1>This is the markup</h1>
+		<?php $oTestPortlet->output(); ?>
+	</div>
+}
+
+...
+
+```
+
