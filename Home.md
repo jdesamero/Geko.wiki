@@ -51,8 +51,8 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 * [Directory Structure](wiki/Standalone Directory Structure)
 * [Flexadmin Widgets](wiki/Standalone Flexadmin Widgets)
-** [Portlet Widget](wiki/Standalone Flexadmin Portlet Widget)
-
+	* [Portlet Widget](wiki/Standalone Flexadmin Portlet Widget)
+	* [Table Widget](wiki/Standalone Flexadmin Table Widget)
 
 ## Geko Class Reference
 
