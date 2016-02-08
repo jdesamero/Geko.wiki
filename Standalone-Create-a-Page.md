@@ -31,11 +31,13 @@ class Tmpl_Thing extends Gloc_Layout
 
 Note that the class name `Tmpl_Thing` corresponds exactly to the naming convention of the class file (`Tmpl/Thing.php`). This allows for classes to be auto-loaded.
 
-The page can then be accessed from the following URL: `http://<some-domain>/thing/` or if the deployment is in a sub directory `http://<some-domain>/<sub-directory>/thing/`
+The page can then be accessed from the following URL: `http://<some-domain>/thing/` or if the deployment is in a sub directory `http://<some-domain>/<sub-directory>/thing/`. Not that `.php` is not included in the URL.
 
 ## Inflection
 
-The class naming convention follows a mixed-case/camel-case format, and sub-directories are denoted by underscores (_). Directories can be nested to however many levels. 
+The class naming convention follows a mixed-case/camel-case format, and sub-directories are denoted by underscores (_). Directories can be nested to however many levels. If a directory or file name is camel-cased (`FooBar`), it will be inflected as lower-case with words being separated by dashes (`-`).
+
+Examples:
 
 | Class Name | URL | URL with Sub-directory |
 | --- | --- | --- |
@@ -43,3 +45,4 @@ The class naming convention follows a mixed-case/camel-case format, and sub-dire
 | `Tmpl/Some/Thing.php` | `http://<some-domain>/some/thing/` | `http://<some-domain>/<sub-directory>/some/thing/` |
 | `Tmpl/Some/Other/Thing.php` | `http://<some-domain>/some/other/thing/` | `http://<some-domain>/<sub-directory>/some/other/thing/` |
 | `Tmpl/Some/CoolThing.php` | `http://<some-domain>/some/cool-thing/` | `http://<some-domain>/<sub-directory>/some/cool-thing/` |
+
