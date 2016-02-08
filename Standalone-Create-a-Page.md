@@ -31,7 +31,7 @@ class Tmpl_Thing extends Gloc_Layout
 
 Note that the class name `Tmpl_Thing` corresponds exactly to the naming convention of the class file (`Tmpl/Thing.php`). This allows for classes to be auto-loaded.
 
-The page can then be accessed from the following URL: `http://<some domain>/thing/` or if the deployment is in a sub directory `http://<some domain>/<sub-directory>/thing/`
+The page can then be accessed from the following URL: `http://<some-domain>/thing/` or if the deployment is in a sub directory `http://<some-domain>/<sub-directory>/thing/`
 
 ## Inflection
 
@@ -39,4 +39,4 @@ The class naming convention follows a mixed-case/camel-case format, and sub-dire
 
 | Class Name | URL | URL with Sub-directory |
 | --- | --- | --- |
-| `Tmpl/Thing.php` | `http://<some domain>/thing/` | `http://<some domain>/<sub-directory>/thing/` |
+| `Tmpl/Thing.php` | `http://<some-domain>/thing/` | `http://<some domain>/<sub-directory>/thing/` |
