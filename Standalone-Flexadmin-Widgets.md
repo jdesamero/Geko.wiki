@@ -16,6 +16,34 @@ The Flexadmin widget classes are currently defined here:
 				Aux/
 					...
 					Widget/
+						CircleTile.php
+						Dropdown/
+							Alert.php
+							Message.php
+							Task.php
+							User.php
+						Dropdown.php
+						Form/
+							Checkbox.php
+							CheckboxMulti.php
+							Controls.php
+							Group.php
+							Hidden.php
+							Input.php
+							Password.php
+							Radio.php
+							Select.php
+							SelectMulti.php
+							Text.php
+							Textarea.php
+						Indicator/
+							Badge.php
+							Button.php
+							Number.php
+							Text.php
+						LeftNav.php
+						Portlet.php
+						Table.php
 					Widget.php
 
 ```
