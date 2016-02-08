@@ -2,7 +2,7 @@ Provides a programmatic object-oriented means of generating HTML markup.
 
 ## `Geko_Html_Element` Class
 
-Each class corresponds to HTML markup tags, such as `&lt;a&gt;`, `&lt;div&gt;`, `<span>`, etc.
+Each class corresponds to HTML markup tags, such as `<a>`, `<div>`, `<span>`, etc.
 
 `_ge( $sElem, $aAtts = array(), $mContent = NULL )`
 
