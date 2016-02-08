@@ -76,6 +76,8 @@ public function  echoContent() {
 
 ```
 
+***{{{Add Screenshot of Portlet Here}}}***
+
 ## The `cols_size` Parameter
 
 | Parameter Value | Type | Resulting Flexadmin Column CSS Class |
