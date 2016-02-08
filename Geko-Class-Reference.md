@@ -6,6 +6,7 @@
 * [Management Classes](Class Reference Management)
 * [Language Management](Class Reference Language Management)
 * [Service Class](Class Reference Service)
+* [HTML Element and Widget Classes](Class Reference HTML Element and Widget)
 * [Enumerations](Class Reference Enumerations)
 * [Email Notifications](Class Reference Email Notifications)
 * [Points System](Class Reference Points System)
