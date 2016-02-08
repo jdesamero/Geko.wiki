@@ -52,7 +52,7 @@ The Flexadmin widget classes are currently defined here:
 
 This method is what renders a widget into HTML. Thus, you can define and output your widget all at once, within the markup (HTML) in the `echoContent()` function (as is demonstrated in the above example), or you can define the widget outside the markup and then output it in the markup like so:
 
-```
+```php
 <?php
 
 ...
@@ -62,7 +62,7 @@ public function  echoContent() {
 	$oTestPortlet = _gw( 'portlet', array(
 		'cols_size' => 'medium:6|3',
 		'title' => 'Defined Outside Markup',
-		'id' => 'portlet _1',
+		'id' => 'portlet_1',
 	), '<p style="color: red">This portlet was defined outside the markup.</p>' );
 	 
 	?>
