@@ -49,7 +49,7 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 **Basics**
 
-* [[Standalone Directory Structure]]
+* [Directory Structure](wiki/Standalone Directory Structure)
 
 ## Geko Class Reference
 
