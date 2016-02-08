@@ -34,7 +34,7 @@ Note that the class name `Tmpl_Thing` corresponds exactly to the naming conventi
 The page can then be accessed from the following URL: `http://<some-domain>/thing/` or if the deployment is in a sub directory `http://<some-domain>/<sub-directory>/thing/`. Not that `.php` is not included in the URL.
 
 
-<span class="red">**(Add Screenshot of Result Here, Include URL of Browser Window)**</span>
+**{{{Add Screenshot of Result Here, Include URL of Browser Window}}}**
 
 ## Inflection
 
