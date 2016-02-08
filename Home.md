@@ -43,9 +43,13 @@ Welcome to the **Geko Framework** wiki! You will learn how to create a **Geko Th
 
 ## Standalone Development
 
+**Quickstart Tutorials
+
+* [[Standalone Create a Page]]
+
 **Basics**
 
-
+* [[Standalone Directory Structure]]
 
 ## Geko Class Reference
 
