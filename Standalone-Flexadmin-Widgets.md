@@ -1,3 +1,25 @@
+## Theory of Operation
+
+Flexadmin widgets are classes that extend Geko_Html_Widget. This provides a programmatic, server-side way to output Flexadmin markup, rather than manually hard-coding HTML markup.
+
+The Flexadmin widget classes are currently defined here:
+
+```
+<project>/
+	...
+	public/
+		...
+		library/
+			...
+			Tmpl/
+				...
+				Aux/
+					...
+					Widget/
+					Widget.php
+
+```
+
 ## `output()` Method
 
 This method is what renders a widget into HTML. Thus, you can define and output your widget all at once, within the markup (HTML) in the `echoContent()` function (as is demonstrated in the above example), or you can define the widget outside the markup and then output it in the markup like so:
