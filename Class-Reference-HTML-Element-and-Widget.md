@@ -1,10 +1,16 @@
-Provides a programmatic object-oriented means of generating HTML markup.
+## Theory of Operation
+
+The `Geko_Html_Element` and `Geko_Html_Widget` classes provide a programmatic object-oriented means of generating HTML markup.
 
 ## `Geko_Html_Element` Class
 
-Each class corresponds to HTML markup tags, such as `<a>`, `<div>`, `<span>`, etc.
+The `Geko_Html_Element` class is the base class of concrete classes such as `Geko_Html_A`, `Geko_Html_Div`, `Geko_Html_Span`, etc. that correspond to HTML tags. The `Geko_Html_Element::create( ... )` factory method returns an instance of `Geko_Html_Element`. It takes the following arguments:
 
-`_ge( $sElem, $aAtts = array(), $mContent = NULL )`
+| Argument | Description | Example Values |
+| --- | --- | --- |
+| `$sTag` (string, required) | Valid HTML tags | '`a`', '`div`', '`span`', etc. |
+| `$aAtts` (array, optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag |
+| `$mContent` (mixed, optional) | Tag content | Can be string, or instances of `Geko_Html_Element` |
 
 ```php
 <?php
@@ -21,6 +27,9 @@ $oElem = Geko_Html_Element::create( 'a', $aAtts, $mContent );
 $oElem2 = _ge( 'a', $aAtts, $mContent );
 
 ```
+
+Each class corresponds to HTML markup tags, such as `<a>`, `<div>`, `<span>`, etc.
+
 Elements can be nested together to form bigger blocks of markup.
 
 ## `Geko_Html_Widget` Class
