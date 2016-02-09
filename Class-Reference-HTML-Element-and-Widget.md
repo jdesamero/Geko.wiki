@@ -1,10 +1,10 @@
 ## Theory of Operation
 
-The `Geko_Html_Element` and `Geko_Html_Widget` classes provide a programmatic object-oriented means of generating HTML markup.
+The `Geko_Html_Element` and `Geko_Html_Widget` classes provide a programmatic object-oriented means of generating HTML markup. This can be very useful when there is a lot of conditional logic involved when generating markup code.
 
 ## `Geko_Html_Element` Class
 
-The `Geko_Html_Element` class is the base class of concrete classes such as `Geko_Html_A`, `Geko_Html_Div`, `Geko_Html_Span`, etc. that correspond to HTML tags. The `Geko_Html_Element::create( ... )` factory method returns an instance of `Geko_Html_Element`.
+The `Geko_Html_Element` class is the base class of concrete classes such as `Geko_Html_Element_A`, `Geko_Html_Element_Div`, `Geko_Html_Element_Span`, etc. that correspond to HTML tags. The `Geko_Html_Element::create( ... )` factory method returns an instance of `Geko_Html_Element`.
 
 It takes the following arguments:
 
@@ -79,6 +79,8 @@ $oA = _ge( 'a', array( ... ), 'Apple' );
 ```
 
 ## `Geko_Html_Widget` Class
+
+The `Geko_Html_Widget` classes is essentially a composite grouping of `Geko_Html_Element` instances that simplifies the generation of more complex markup groupings. A simple example is an HTML `<select>`, which would have nested `<option>` tags. 
 
 A composite of `Geko_Html_Element` instances that can generate more complex markup.
 
