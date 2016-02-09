@@ -67,7 +67,20 @@ echo strval( $oPortlet );
 **Result:**
 
 ```html
-
+<div id="portlet_1" class="col-md-6 col-md-offset-3">
+	<div class="portlet portlet-red">
+		<div class="portlet-heading">
+			<div class="portlet-title">
+				<h4>Defined Outside Markup</h4>
+			</div>
+			<div class="portlet-widgets"></div>
+			<div class="clearfix"></div>
+		</div>
+		<div class="portlet-body">
+			<p style="color: red">This portlet was defined outside the markup.</p>
+		</div>
+	</div>
+</div>
 ```
 
 **{{{Add Screenshot of Portlet Here}}}**
