@@ -117,6 +117,26 @@ $oP->prepend( ... );
 
 There are a number methods dedicated specifically to the manipulation of the `class` attributes of the element: `addClass()`, `setClass()`, `unsetClass()`, `removeClass()`, and `hasClass()`.
 
+Calling `set*()` methods will set the corresponding attribute for the element.
+
+```php
+<?php
+
+$oA = _ge( 'a', ... );
+
+$oA
+	->setId( 'someid' )
+	->setHref( 'http://github.com' )
+;
+
+```
+
+**Result:**
+
+```html
+<a id="someid" href="http://github.com">...</a>
+
+```
 
 ## `Geko_Html_Widget` Class
 
