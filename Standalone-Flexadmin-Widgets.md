@@ -57,6 +57,7 @@ $oPortlet = _gw( 'portlet', array(
 	'cols_size' => 'medium:6|3',
 	'title' => 'Defined Outside Markup',
 	'id' => 'portlet_1',
+	'color' => 'red'
 ), '<p style="color: red">This portlet was defined outside the markup.</p>' );
 
 echo strval( $oPortlet );
