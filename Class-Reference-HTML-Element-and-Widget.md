@@ -9,8 +9,28 @@ The `Geko_Html_Element` class is the base class of concrete classes such as `Gek
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
 | `$sTag` | String (required) | Valid HTML tags | '`a`', '`div`', '`span`', etc. |
-| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag |
+| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag) |
 | `$mContent` | Mixed (optional) | Tag content | Can be string, an instance of `Geko_Html_Element`, or an array of strings or `Geko_Html_Element` instances |
+
+Example usage:
+
+```php
+<?php
+
+$oA = Geko_Html_Element::create( 'a', array(
+	'title' => 'Link to Github',
+	'href' => 'http://github.com'
+), 'Github' );
+
+echo strval( $oA );
+
+```
+
+Result:
+
+```html
+<a title="Link to Github" href="http://github.com">Github</a>
+```
 
 ```php
 <?php
