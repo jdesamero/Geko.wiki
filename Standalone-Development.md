@@ -1,6 +1,6 @@
 ## Quickstart Tutorials
 
-* [Create a Page](wiki/Standalone Create a Page)
+* [Create a Page](/wiki/Standalone Create a Page)
 
 ## Basics
 
