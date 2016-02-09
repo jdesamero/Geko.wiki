@@ -1,6 +1,11 @@
 ## Quickstart Tutorials
 
 * [Create a Page](Standalone Create a Page)
+* [Define Entity/Query Classes](Standalone Define Entity/Query Classes)
+* [Display a Form](Standalone Display a Form)
+* [Populate a Form](Standalone Populate a Form)
+* [Save Form via Ajax](Standalone Save Form via Ajax)
+* [Define Service Class](Standalone Define Service Class)
 
 ## Basics
 
