@@ -4,7 +4,9 @@ The `Geko_Html_Element` and `Geko_Html_Widget` classes provide a programmatic ob
 
 ## `Geko_Html_Element` Class
 
-The `Geko_Html_Element` class is the base class of concrete classes such as `Geko_Html_A`, `Geko_Html_Div`, `Geko_Html_Span`, etc. that correspond to HTML tags. The `Geko_Html_Element::create( ... )` factory method returns an instance of `Geko_Html_Element`. It takes the following arguments:
+The `Geko_Html_Element` class is the base class of concrete classes such as `Geko_Html_A`, `Geko_Html_Div`, `Geko_Html_Span`, etc. that correspond to HTML tags. The `Geko_Html_Element::create( ... )` factory method returns an instance of `Geko_Html_Element`.
+
+It takes the following arguments:
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
@@ -58,27 +60,19 @@ echo strval( $oP );
 
 ```
 
+## `_ge( ... )` Shorthand Function
 
+Code can get verbose pretty quickly when using `Geko_Html_Element::create()`, especially when nesting elements. As an alternative, the `_ge()` function can be used to write shorter code.
 
 ```php
 <?php
 
-$aAtts = array( ... );
-$mContent = NULL;
+// Below is the same as:
+// Geko_Html_Element::create( 'a', array( ... ), 'Apple' )
 
-// call Geko_Html_Element::create( ... ) factory method
-$oElem = Geko_Html_Element::create( 'a', $aAtts, $mContent );
-
-// $oElem is an instance of Geko_Html_A
-
-// equivalent to using the Geko_Html_Element::create( ... ) factory method
-$oElem2 = _ge( 'a', $aAtts, $mContent );
+$oA = _ge( 'a', array( ... ), 'Apple' );
 
 ```
-
-Each class corresponds to HTML markup tags, such as `<a>`, `<div>`, `<span>`, etc.
-
-Elements can be nested together to form bigger blocks of markup.
 
 ## `Geko_Html_Widget` Class
 
