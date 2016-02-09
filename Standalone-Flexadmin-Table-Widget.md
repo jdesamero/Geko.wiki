@@ -75,3 +75,11 @@ echo strval( $oTableWidget );
 ```
 
 **{{{Add Screenshot of Generated Table Here}}}**
+
+## Attributes
+
+| Attribute | Type | Allowed Values |
+| --- | --- | --- |
+| `columns` | Array |  |
+| `format` | String | `bordered`, `condensed`, `striped`, `hover` |
+| `color` | String |  |
