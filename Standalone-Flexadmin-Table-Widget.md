@@ -53,7 +53,7 @@ echo strval( $oTableWidget );
 				<th>#</th>
 				<th>First Name</th>
 				<th>Last Name</th>
-				<th class=”right”>Username</th>
+				<th class="right">Username</th>
 			</tr>
 		</thead>
 		<tbody>
