@@ -1,6 +1,6 @@
 ## Quickstart Tutorials
 
-* [Create a Page](/jdesamero/Geko/wiki/Standalone Create a Page)
+* [Create a Page](Standalone Create a Page)
 
 ## Basics
 
