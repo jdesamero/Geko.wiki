@@ -11,5 +11,9 @@
 
 * [Directory Structure](Standalone Directory Structure)
 * [Flexadmin Widgets](Standalone Flexadmin Widgets)
+	* [Circle Tile Widget](Standalone Flexadmin Circle Tile Widget)
+	* [Dropdown Widget](Standalone Flexadmin Dropdown Widget)
+	* [Form/Controls Widget](Standalone Flexadmin Form Controls Widget)
+	* [Left Nav Widget](Standalone Flexadmin Left Nav Widget)
 	* [Portlet Widget](Standalone Flexadmin Portlet Widget)
 	* [Table Widget](Standalone Flexadmin Table Widget)
