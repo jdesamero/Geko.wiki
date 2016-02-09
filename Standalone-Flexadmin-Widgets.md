@@ -48,31 +48,24 @@ The Flexadmin widget classes are currently defined here:
 
 ```
 
-## `output()` Method
-
-This method is what renders a widget into HTML. Thus, you can define and output your widget all at once, within the markup (HTML) in the `echoContent()` function (as is demonstrated in the above example), or you can define the widget outside the markup and then output it in the markup like so:
+**Example:**
 
 ```php
 <?php
 
-...
+$oPortlet = _gw( 'portlet', array(
+	'cols_size' => 'medium:6|3',
+	'title' => 'Defined Outside Markup',
+	'id' => 'portlet_1',
+), '<p style="color: red">This portlet was defined outside the markup.</p>' );
 
-public function  echoContent() {
+echo strval( $oPortlet );
 
-	$oTestPortlet = _gw( 'portlet', array(
-		'cols_size' => 'medium:6|3',
-		'title' => 'Defined Outside Markup',
-		'id' => 'portlet_1',
-	), '<p style="color: red">This portlet was defined outside the markup.</p>' );
-	 
-	?>
-	<div class="page-wrapper">
-		<h1>This is the markup</h1>
-		<?php $oTestPortlet->output(); ?>
-	</div>
-}
+```
 
-...
+**Result:**
+
+```html
 
 ```
 
