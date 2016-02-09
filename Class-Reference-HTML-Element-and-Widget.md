@@ -26,6 +26,8 @@ $oA = Geko_Html_Element::create( 'a', array(
 
 echo strval( $oA );
 
+// $oA is an instance of Geko_Html_A
+
 ```
 
 **Result:**
@@ -46,6 +48,8 @@ $oP = Geko_Html_Element::create( 'p', NULL, array(
 ) );
 
 echo strval( $oP );
+
+// $oP is an instance of Geko_Html_P
 
 ```
 
