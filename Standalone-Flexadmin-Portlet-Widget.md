@@ -45,7 +45,7 @@ _gw(  'portlet', array(
 
 | Attribute | Type |
 | --- | --- |
-| `cols_size` | Mixed (Array/String) |
+| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) |
 | `color` | String |
 | `title` | String |
 | `format` | String |
