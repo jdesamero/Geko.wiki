@@ -43,16 +43,14 @@ echo strval( $oPortlet );
 
 The Flexadmin widget classes are currently defined in `<project>/public/library/Tmpl/Aux/`. The base class is `Tmpl_Aux_Widget`.
 
-| Widget Class |
-| --- |
-| `Tmpl_Aux_Widget_CircleTile` |
-| `Tmpl_Aux_Widget_Dropdown` |
-| `Tmpl_Aux_Widget_Form` |
-| `Tmpl_Aux_Widget_CircleTile` |
-| `Tmpl_Aux_Widget_Indicator` |
-| `Tmpl_Aux_Widget_LeftNav` |
-| `Tmpl_Aux_Widget_Portlet` |
-| `Tmpl_Aux_Widget_Table` |
+| Widget Class | Uses `col_size` |
+| --- | --- | 
+| `Tmpl_Aux_Widget_CircleTile` | yes |
+| `Tmpl_Aux_Widget_Dropdown` | no |
+| `Tmpl_Aux_Widget_Form` | (To be implemented still) |
+| `Tmpl_Aux_Widget_LeftNav` | no |
+| `Tmpl_Aux_Widget_Portlet` | yes |
+| `Tmpl_Aux_Widget_Table` | no |
 
 ## The `cols_size` Parameter
 
