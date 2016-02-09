@@ -12,7 +12,7 @@ The `Geko_Html_Element` class is the base class of concrete classes such as `Gek
 | `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag) |
 | `$mContent` | Mixed (optional) | Tag content | Can be string, an instance of `Geko_Html_Element`, or an array of strings or `Geko_Html_Element` instances |
 
-Example usage:
+**Example 1, Basic Usage:**
 
 ```php
 <?php
@@ -26,11 +26,39 @@ echo strval( $oA );
 
 ```
 
-Result:
+**Result:**
 
 ```html
 <a title="Link to Github" href="http://github.com">Github</a>
 ```
+
+**Example 2, Nested Elements:**
+
+```php
+<?php
+
+$oP = Geko_Html_Element::create( 'p', NULL, array(
+	Geko_Html_Element::create( 'a', array( ... ), 'Apple' ),
+	'Banana',
+	Geko_Html_Element::create( 'a', array( ... ), 'Cherry' ),
+) );
+
+echo strval( $oP );
+
+```
+
+**Result:**
+
+```html
+<p>
+	<a ...>Apple</a>
+	Banana
+	<a ...>Cherry</a>
+</p>
+
+```
+
+
 
 ```php
 <?php
