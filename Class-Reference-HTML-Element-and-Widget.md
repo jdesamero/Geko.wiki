@@ -80,25 +80,40 @@ $oA = _ge( 'a', array( ... ), 'Apple' );
 
 ## `Geko_Html_Widget` Class
 
-The `Geko_Html_Widget` classes is essentially a composite grouping of `Geko_Html_Element` instances that simplifies the generation of more complex markup groupings. A simple example is an HTML `<select>`, which would have nested `<option>` tags. 
+The `Geko_Html_Widget` classes is essentially a composite grouping of `Geko_Html_Element` instances that simplifies the generation of more complex markup groupings. A simple example is an HTML `<select>`, which would have nested `<option>` tags.
 
-A composite of `Geko_Html_Element` instances that can generate more complex markup.
-
-`_gw( $sWidget, $aAtts = array(), $mValue = NULL, $aParams = array() )`
+**Example:**
 
 ```php
 <?php
 
-$aAtts = array( ... );
-$mContent = NULL;
-$aParams = array( ... );
+$oSelect = Geko_Html_Widget::create(
+	'select',
+	array( 'id' => "fruit" ),
+	NULL,
+	array( 'choices' => array(
+		'Apple',
+		'Banana',
+		'Cherry'			
+	) )
+);
 
-// a "select" widget has instances of <select> and <option> Geko_Html_Element classes
-$oWidget = Geko_Html_Widget::create( 'select', $aAtts, $mValue, $aParams );
-
-// $oWidget is an instance of Geko_Html_Widget_Select
-
-$oWidget = _gw( 'select', $aAtts, $mValue, $aParams );
+echo strval( $oSelect );
 
 ```
+
+**Result:**
+
+```html
+<select id="fruit">
+	<option value="0" selected="selected">Apple</option>
+	<option value="1">Banana</option>
+	<option value="2">Cherry</option>
+</select>
+```
+
+## `_gw( ... )` Shorthand Function
+
+As with `Geko_Html_Element::create()` and `_ge()`, `Geko_Html_Widget::create()` has a shorthand function `_gw()`.
+
 
