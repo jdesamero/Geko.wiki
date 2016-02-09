@@ -4,7 +4,7 @@
 
 ## Basics
 
-* [Directory Structure](/jdesamero/Geko/wiki/Standalone Directory Structure)
-* [Flexadmin Widgets](/jdesamero/Geko/wiki/Standalone Flexadmin Widgets)
-	* [Portlet Widget](/jdesamero/Geko/wiki/Standalone Flexadmin Portlet Widget)
-	* [Table Widget](/jdesamero/Geko/wiki/Standalone Flexadmin Table Widget)
+* [Directory Structure](Standalone Directory Structure)
+* [Flexadmin Widgets](Standalone Flexadmin Widgets)
+	* [Portlet Widget](Standalone Flexadmin Portlet Widget)
+	* [Table Widget](Standalone Flexadmin Table Widget)
