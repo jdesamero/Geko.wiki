@@ -6,11 +6,11 @@ The `Geko_Html_Element` and `Geko_Html_Widget` classes provide a programmatic ob
 
 The `Geko_Html_Element` class is the base class of concrete classes such as `Geko_Html_A`, `Geko_Html_Div`, `Geko_Html_Span`, etc. that correspond to HTML tags. The `Geko_Html_Element::create( ... )` factory method returns an instance of `Geko_Html_Element`. It takes the following arguments:
 
-| Argument | Description | Example Values |
-| --- | --- | --- |
-| `$sTag` (string, required) | Valid HTML tags | '`a`', '`div`', '`span`', etc. |
-| `$aAtts` (array, optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag |
-| `$mContent` (mixed, optional) | Tag content | Can be string, or instances of `Geko_Html_Element` |
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$sTag` | String (required) | Valid HTML tags | '`a`', '`div`', '`span`', etc. |
+| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag |
+| `$mContent` | Mixed (optional) | Tag content | Can be string, an instance of `Geko_Html_Element`, or an array of strings or `Geko_Html_Element` instances |
 
 ```php
 <?php
