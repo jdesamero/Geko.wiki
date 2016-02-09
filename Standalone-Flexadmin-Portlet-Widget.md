@@ -6,7 +6,7 @@ Refer to [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_wi
 <?php
 
 _gw(  'portlet', array(
-	'cols' => 4,
+	'cols_size' => 'lg:4',
 	'color' => 'blue',
 	'title' => 'This is a portlet',
 	'format' => 'collapse',
@@ -40,3 +40,13 @@ _gw(  'portlet', array(
 ```
 
 **{{{Add screencap of portlet here}}}**
+
+## Attributes
+
+| Attribute | Type |
+| --- | --- |
+| `cols_size` | Mixed (Array/String) |
+| `color` | String |
+| `title` | String |
+| `format` | String |
+| `id` | String |
