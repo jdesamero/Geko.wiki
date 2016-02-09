@@ -78,6 +78,22 @@ $oA = _ge( 'a', array( ... ), 'Apple' );
 
 ```
 
+## `Geko_Html_Element` Methods
+
+Calling the `output()` method on the object instance is the same as performing an `echo strval()`.
+
+```php
+<?php
+
+$oA = _ge( 'a', ... );
+
+$oA->output();
+
+// above is the same as:
+// echo strval( $oA )
+
+```
+
 ## `Geko_Html_Widget` Class
 
 The `Geko_Html_Widget` classes is essentially a composite grouping of `Geko_Html_Element` instances that simplifies the generation of more complex markup groupings. A simple example is an HTML `<select>`, which would have nested `<option>` tags.
