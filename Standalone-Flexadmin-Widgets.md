@@ -49,7 +49,7 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | `Tmpl_Aux_Widget_Dropdown` | no |
 | `Tmpl_Aux_Widget_Form` | (To be implemented still) |
 | `Tmpl_Aux_Widget_LeftNav` | no |
-| `Tmpl_Aux_Widget_Portlet` | yes |
+| [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | yes |
 | `Tmpl_Aux_Widget_Table` | no |
 
 ## The `cols_size` Parameter
