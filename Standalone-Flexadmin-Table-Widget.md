@@ -63,7 +63,7 @@ echo strval( $oTableWidget );
 				<td>Otto</td>
 				<td>@mdo</td>
 			</tr>
-			<tr class=”custom-class”>
+			<tr class="custom-class">
 				<td>2</td>
 				<td>Jacob</td>
 				<td>Thornton</td>
