@@ -94,6 +94,30 @@ $oA->output();
 
 ```
 
+The `append()` and `prepend()` methods can be used to add elements to a tag after it has been instantiated.
+
+```php
+<?php
+
+$oP = _ge( 'p', ... );
+
+// plain text
+$oP->append( 'Text Content' );
+
+// another element
+$oP->append( _ge( ... ) );
+
+// array
+$oP->append( array( ... ) );
+
+// elements added to the beginning
+$oP->prepend( ... );
+
+```
+
+There are a number methods dedicated specifically to the manipulation of the `class` attributes of the element: `addClass()`, `setClass()`, `unsetClass()`, `removeClass()`, and `hasClass()`.
+
+
 ## `Geko_Html_Widget` Class
 
 The `Geko_Html_Widget` classes is essentially a composite grouping of `Geko_Html_Element` instances that simplifies the generation of more complex markup groupings. A simple example is an HTML `<select>`, which would have nested `<option>` tags.
@@ -132,4 +156,18 @@ echo strval( $oSelect );
 
 As with `Geko_Html_Element::create()` and `_ge()`, `Geko_Html_Widget::create()` has a shorthand function `_gw()`.
 
+## `Geko_Html_Widget` Methods
 
+Calling the `output()` method on the object instance is the same as performing an `echo strval()`.
+
+```php
+<?php
+
+$oSelect = _gw( 'select', ... );
+
+$oSelect->output();
+
+// above is the same as:
+// echo strval( $oSelect )
+
+```
