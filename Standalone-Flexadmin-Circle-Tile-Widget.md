@@ -53,6 +53,6 @@ _gw( 'circle_tile', array(
 | `content` | String |  |
 | `footer_link_text` | String |  |
 | `href` | String |  |
-| `icon` | String |  |
+| [`icon`](Standalone Flexadmin Widgets#the-icon-parameter) | String | See: [The `icon` Parameter](Standalone Flexadmin Widgets#the-icon-parameter) |
 | `id` | String |  |
 | `title` | String |  |
