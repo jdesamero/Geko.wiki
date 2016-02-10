@@ -51,7 +51,7 @@ echo strval( $oPortlet );
 | --- | --- | --- |
 | [`color`](Standalone Flexadmin Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone Flexadmin Widgets#the-color-attribute) |
 | [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-attribute) | Mixed (Array/String) | See: [The `cols_size` Attribute](Standalone Flexadmin Widgets#the-cols_size-attribute) |
-| `content` | String |  |
+| [`content`](Standalone Flexadmin Widgets#the-content-attribute) | String | See: [The `content` Attribute](Standalone Flexadmin Widgets#the-content-attribute) |
 | `format` | String | `collapse` |
 | `id` | String |  |
 | `title` | String |  |
