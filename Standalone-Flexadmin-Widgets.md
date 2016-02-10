@@ -45,7 +45,7 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 
 | Widget Class | Uses `col_size` |
 | --- | --- | 
-| `Tmpl_Aux_Widget_CircleTile` | yes |
+| [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | yes |
 | `Tmpl_Aux_Widget_Dropdown` | no |
 | `Tmpl_Aux_Widget_Form_Controls` | no |
 | `Tmpl_Aux_Widget_LeftNav` | no |
