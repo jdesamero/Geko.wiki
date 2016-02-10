@@ -55,7 +55,7 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | Widget Class | Key | Uses `color` | Uses `col_size` | Uses `content` |
 | --- | --- | --- | --- | --- |
 | [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | `circle_tile` | yes | yes | yes |
-| `Tmpl_Aux_Widget_Dropdown` | `dropdown` | no | no | ??? |
+| `Tmpl_Aux_Widget_Dropdown` | `dropdown` | no | no | yes |
 | `Tmpl_Aux_Widget_Form_Controls` | `form/controls` | no | no | yes |
 | `Tmpl_Aux_Widget_LeftNav` | `left_nav` | no | no | ??? |
 | [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | `portlet` | yes | yes | yes |
