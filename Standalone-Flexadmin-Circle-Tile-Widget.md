@@ -1,0 +1,57 @@
+Refer to [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_widget-class) for general usage.
+
+**Example:**
+
+```php
+<?php
+
+_gw( 'circle_tile', array(
+	'cols_size' => 'lg:3',
+	'id' => 'test-tile',
+	'color' => 'orange',
+	'icon' => 'fa-bolt',
+	'href' => 'http://google.ca',
+	'title' => 'Testing',
+	'content' => 'This is content',
+	'footerlinktext' => 'More Info &nbsp;'
+) )->output();
+
+```
+
+**Result:**
+
+```html
+<div id="test-tile" class="col-lg-3">
+	<div class="circle-tile">
+		<a href="http://google.ca">
+			<div class="circle-tile-heading orange">
+				<i class="fa fa-bolt fa-3x"></i>
+			</div>
+		</a>
+		<div class="circle-tile-content orange">
+			<div class="circle-tile-description text-faded">
+				Testing
+			</div>
+			<div class="circle-tile-number text-faded">
+				This is content
+			</div>
+			<a href="http://google.ca" class="circle-tile-footer">More Info <i class="fa fa-chevron-circle-right"></i></a>
+		</div>
+	</div>
+</div>
+```
+
+**{{{Add screencap of circle tile here}}}**
+
+## Attributes
+
+| Attribute | Type | Allowed Values |
+| --- | --- | --- |
+| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) |  |
+| `id` | String |  |
+| `color` | String |  |
+| `icon` | String |  |
+| `href` | String |  |
+| `title` | String |  |
+| `content` | String |  |
+| `footerlinktext` | String |  |
