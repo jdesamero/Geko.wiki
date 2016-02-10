@@ -54,7 +54,7 @@ echo strval( $oTile );
 | --- | --- | --- |
 | [`color`](Standalone Flexadmin Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone Flexadmin Widgets#the-color-attribute) |
 | [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-attribute) | Mixed (Array/String) | See: [The `cols_size` Attribute](Standalone Flexadmin Widgets#the-cols_size-attribute) |
-| `content` | String |  |
+| [`content`](Standalone Flexadmin Widgets#the-content-attribute) | String | See: [The `content` Attribute](Standalone Flexadmin Widgets#the-content-attribute) |
 | `footer_link_text` | String |  |
 | `href` | String |  |
 | [`icon`](Standalone Flexadmin Widgets#the-icon-attribute) | String | See: [The `icon` Attribute](Standalone Flexadmin Widgets#the-icon-attribute) |
