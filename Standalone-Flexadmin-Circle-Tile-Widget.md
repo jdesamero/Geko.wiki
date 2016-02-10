@@ -48,7 +48,7 @@ _gw( 'circle_tile', array(
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
-| `color` | String |  |
+| [`color`](Standalone Flexadmin Widgets#the-color-parameter) | String | See: [The `color` Parameter](Standalone Flexadmin Widgets#the-color-parameter) |
 | [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) | See: [The `cols_size` Parameter](Standalone Flexadmin Widgets#the-cols_size-parameter) |
 | `content` | String |  |
 | `footerlinktext` | String |  |
