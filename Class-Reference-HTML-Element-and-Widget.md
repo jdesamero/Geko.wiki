@@ -149,7 +149,7 @@ It takes the following arguments:
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
 | `$sWidgetKey` | String (required) | Valid widget keys | '`select`', '`text`', '`checkbox_multi`', etc. |
-| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag) |
+| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'id' => ... )` (for `select` or `text`) |
 | `$mValue` | Mixed (optional) | This sets the value of the widget |  |
 | `$aParams` | Array (optional) | Additional parameters for the widget |  |
 
