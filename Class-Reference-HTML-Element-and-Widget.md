@@ -64,7 +64,7 @@ echo strval( $oP );
 
 ```
 
-## `_ge( ... )` Shorthand Function
+### `_ge( ... )` Shorthand Function
 
 Code can get verbose pretty quickly when using `Geko_Html_Element::create()`, especially when nesting elements. As an alternative, the `_ge()` function can be used to write shorter code.
 
@@ -78,7 +78,7 @@ $oA = _ge( 'a', array( ... ), 'Apple' );
 
 ```
 
-## `Geko_Html_Element` Methods
+### `Geko_Html_Element` Methods
 
 Calling the `output()` method on the object instance is the same as performing an `echo strval()`.
 
@@ -172,11 +172,11 @@ echo strval( $oSelect );
 </select>
 ```
 
-## `_gw( ... )` Shorthand Function
+### `_gw( ... )` Shorthand Function
 
 As with `Geko_Html_Element::create()` and `_ge()`, `Geko_Html_Widget::create()` has a shorthand function `_gw()`.
 
-## `Geko_Html_Widget` Methods
+### `Geko_Html_Widget` Methods
 
 Calling the `output()` method on the object instance is the same as performing an `echo strval()`.
 
@@ -192,7 +192,7 @@ $oSelect->output();
 
 ```
 
-## Pre-defined Widgets
+### Pre-defined Widgets
 
 | Widget Class | Key |
 | --- | --- |
