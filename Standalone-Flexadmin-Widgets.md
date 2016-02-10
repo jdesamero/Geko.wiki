@@ -62,3 +62,18 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | `'large:3;small:5'` | string |  `col-lg-3 col-sm-5` |
 | `'lg:3;sm:5'` | string | `col-lg-3 col-sm-5` |
 | `'large:3|3'` | string | `col-lg-3 col-lg-offset-3` |
+
+## The `color` Parameter
+
+| Color |
+| --- |
+| `blue` |
+| `dark-blue` |
+| `dark-gray` |
+| `gray` |
+| `green` |
+| `light-gray` |
+| `orange` |
+| `purple` |
+| `red` |
+| `yellow` |
