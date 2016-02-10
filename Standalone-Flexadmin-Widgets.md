@@ -2,6 +2,15 @@
 
 Flexadmin widgets are classes that extend [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_widget-class). This provides a programmatic, server-side way to output Flexadmin markup, rather than manually hard-coding HTML markup.
 
+The `Geko_Html_Widget::create()` factory method, or the equivalent `_gw()` function takes the following arguments:
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$sWidgetKey` | String (required) | Valid widget keys | '`portlet`', '`table`', '`dropdown`', etc. |
+| `$aAtts` | Array (optional) | Associative array of Flexadmin attributes | `array( 'cols_size' => ..., 'color' => ... )` (for `<a>` tag) |
+| `$mContent` | Mixed (optional) | This sets the contents of the widget |  |
+| `$aParams` | Array (optional) | Additional parameters for the widget |  |
+
 **Example:**
 
 ```php
