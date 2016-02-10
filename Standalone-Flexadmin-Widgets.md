@@ -65,15 +65,15 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 
 ## The `color` Parameter
 
-| Color |
-| --- |
-| `blue` |
-| `dark-blue` |
-| `dark-gray` |
-| `gray` |
-| `green` |
-| `light-gray` |
-| `orange` |
-| `purple` |
-| `red` |
-| `yellow` |
+| Color | Hex Code |
+| --- | --- |
+| `blue` | `#2980b9` |
+| `dark-blue` | `#34495e` |
+| `dark-gray` | `#7f8c8d` |
+| `gray` | `#95a5a6` |
+| `green` | `#16a085` |
+| `light-gray` | `#bdc3c7` |
+| `orange` | `#f39c12` |
+| `purple` | `#8e44ad` |
+| `red` | `#e74c3c` |
+| `yellow` | `#f1c40f` |
