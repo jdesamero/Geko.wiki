@@ -61,7 +61,7 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | `portlet` | yes | yes |
 | [`Tmpl_Aux_Widget_Table`](Standalone Flexadmin Table Widget) | `table` | no | yes |
 
-## The `color` Parameter
+## The `color` Attribute
 
 | Color | Hex Code |
 | --- | --- |
@@ -76,7 +76,7 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | `red` | `#e74c3c` |
 | `yellow` | `#f1c40f` |
 
-## The `cols_size` Parameter
+## The `cols_size` Attribute
 
 | Parameter Value | Type | Resulting Flexadmin Column CSS Class |
 | --- | --- | --- |
@@ -87,6 +87,6 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | `'lg:3;sm:5'` | string | `col-lg-3 col-sm-5` |
 | `'large:3|3'` | string | `col-lg-3 col-lg-offset-3` |
 
-## The `icon` Parameter
+## The `icon` Attribute
 
 Icons are implemented using [Font Awesome](https://fortawesome.github.io/Font-Awesome/). A list of valid icon values can be found [here](https://fortawesome.github.io/Font-Awesome/icons/).
