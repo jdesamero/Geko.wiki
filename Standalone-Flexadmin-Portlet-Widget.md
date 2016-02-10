@@ -49,8 +49,8 @@ echo strval( $oPortlet );
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
-| [`color`](Standalone Flexadmin Widgets#the-color-parameter) | String | See: [The `color` Parameter](Standalone Flexadmin Widgets#the-color-parameter) |
-| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) | See: [The `cols_size` Parameter](Standalone Flexadmin Widgets#the-cols_size-parameter) |
+| [`color`](Standalone Flexadmin Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone Flexadmin Widgets#the-color-attribute) |
+| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-attribute) | Mixed (Array/String) | See: [The `cols_size` Attribute](Standalone Flexadmin Widgets#the-cols_size-attribute) |
 | `content` | String |  |
 | `format` | String | `collapse` |
 | `id` | String |  |
