@@ -142,6 +142,17 @@ $oA
 
 The `Geko_Html_Widget` classes is essentially a composite grouping of `Geko_Html_Element` instances that simplifies the generation of more complex markup groupings. A simple example is an HTML `<select>`, which would have nested `<option>` tags.
 
+As with `Geko_Html_Element`, `Geko_Html_Widget` has a `create()` factory method and returns an instance of `Geko_Html_Widget`.
+
+It takes the following arguments:
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$sWidgetKey` | String (required) | Valid widget keys | '`select`', '`text`', '`checkbox_multi`', etc. |
+| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag) |
+| `$mValue` | Mixed (optional) | This sets the value of the widget |  |
+| `$aParams` | Array (optional) | Additional parameters for the widget |  |
+
 **Example:**
 
 ```php
