@@ -5,13 +5,17 @@ Refer to [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_wi
 ```php
 <?php
 
-_gw(  'portlet', array(
+// instantiate widget
+$oPortlet = _gw( 'portlet', array(
 	'cols_size' => 'lg:4',
 	'color' => 'blue',
 	'title' => 'This is a portlet',
 	'format' => 'collapse',
 	'id' => 'first_portlet'
-), '<p>This is text</p>' )->output();
+), '<p>This is text</p>' );
+
+// output
+echo strval( $oPortlet );
 
 ```
 
