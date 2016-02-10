@@ -43,14 +43,14 @@ echo strval( $oPortlet );
 
 The Flexadmin widget classes are currently defined in `<project>/public/library/Tmpl/Aux/`. The base class is `Tmpl_Aux_Widget`.
 
-| Widget Class | Uses `col_size` |
-| --- | --- | 
-| [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | yes |
-| `Tmpl_Aux_Widget_Dropdown` | no |
-| `Tmpl_Aux_Widget_Form_Controls` | no |
-| `Tmpl_Aux_Widget_LeftNav` | no |
-| [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | yes |
-| [`Tmpl_Aux_Widget_Table`](Standalone Flexadmin Table Widget) | no |
+| Widget Class | Key | Uses `col_size` |
+| --- | --- | --- |
+| [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | `circle_tile` | yes |
+| `Tmpl_Aux_Widget_Dropdown` | `dropdown` | no |
+| `Tmpl_Aux_Widget_Form_Controls` | `form/controls` | no |
+| `Tmpl_Aux_Widget_LeftNav` | `left_nav` | no |
+| [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | `portlet` | yes |
+| [`Tmpl_Aux_Widget_Table`](Standalone Flexadmin Table Widget) | `table` | no |
 
 ## The `color` Parameter
 
