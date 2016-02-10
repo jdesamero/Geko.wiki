@@ -45,8 +45,9 @@ _gw(  'portlet', array(
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
-| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) |  |
 | `color` | String |  |
-| `title` | String |  |
+| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) |  |
+| `content` | String |  |
 | `format` | String | `collapse` |
 | `id` | String |  |
+| `title` | String |  |
