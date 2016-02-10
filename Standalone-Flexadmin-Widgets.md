@@ -44,7 +44,7 @@ echo strval( $oPortlet );
 The Flexadmin widget classes are currently defined in `<project>/public/library/Tmpl/Aux/`. The base class is `Tmpl_Aux_Widget`.
 
 | Widget Class | Key | Uses `col_size` | Uses `color` |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | `circle_tile` | yes | yes |
 | `Tmpl_Aux_Widget_Dropdown` | `dropdown` | no | no |
 | `Tmpl_Aux_Widget_Form_Controls` | `form/controls` | no | no |
