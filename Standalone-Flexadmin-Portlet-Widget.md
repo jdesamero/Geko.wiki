@@ -1,4 +1,4 @@
-Refer to [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_widget-class) for general usage.
+Refer to [Flexadmin Widgets Section](Standalone Flexadmin Widgets#theory-of-operation) for general usage.
 
 **Example:**
 
