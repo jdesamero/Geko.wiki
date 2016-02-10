@@ -52,14 +52,16 @@ echo strval( $oPortlet );
 
 The Flexadmin widget classes are currently defined in `<project>/public/library/Tmpl/Aux/`. The base class is `Tmpl_Aux_Widget`.
 
-| Widget Class | Key | Uses `col_size` | Uses `color` |
-| --- | --- | --- | --- |
-| [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | `circle_tile` | yes | yes |
-| `Tmpl_Aux_Widget_Dropdown` | `dropdown` | no | no |
-| `Tmpl_Aux_Widget_Form_Controls` | `form/controls` | no | no |
-| `Tmpl_Aux_Widget_LeftNav` | `left_nav` | no | no |
-| [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | `portlet` | yes | yes |
-| [`Tmpl_Aux_Widget_Table`](Standalone Flexadmin Table Widget) | `table` | no | yes |
+| Widget Class | Key | Uses `color` | Uses `col_size` | Uses `content` |
+| --- | --- | --- | --- | --- |
+| [`Tmpl_Aux_Widget_CircleTile`](Standalone Flexadmin Circle Tile Widget) | `circle_tile` | yes | yes | yes |
+| `Tmpl_Aux_Widget_Dropdown` | `dropdown` | no | no | ??? |
+| `Tmpl_Aux_Widget_Form_Controls` | `form/controls` | no | no | ??? |
+| `Tmpl_Aux_Widget_LeftNav` | `left_nav` | no | no | ??? |
+| [`Tmpl_Aux_Widget_Portlet`](Standalone Flexadmin Portlet Widget) | `portlet` | yes | yes | yes |
+| [`Tmpl_Aux_Widget_Table`](Standalone Flexadmin Table Widget) | `table` | yes | no | yes |
+
+Each widget will have its own set of applicable attributes, which is covered in their specific sections. Some of the same attributes are applicable to certain widgets.
 
 ## The `color` Attribute
 
@@ -86,6 +88,20 @@ The Flexadmin widget classes are currently defined in `<project>/public/library/
 | `'large:3;small:5'` | string |  `col-lg-3 col-sm-5` |
 | `'lg:3;sm:5'` | string | `col-lg-3 col-sm-5` |
 | `'large:3|3'` | string | `col-lg-3 col-lg-offset-3` |
+
+## The `content` Attribute
+
+There may be instances where specifying a `$mContent` argument would be cumbersome. It may be alternatively specified as a `content` attribute, with the result being the same.
+
+```php
+<?php
+
+$oPortlet = _gw( 'portlet', array( 'content' => '<p>Foo</p>' ) );
+
+// same as:
+// _gw( 'portlet', array( ... ), '<p>Foo</p>' );
+
+```
 
 ## The `icon` Attribute
 
