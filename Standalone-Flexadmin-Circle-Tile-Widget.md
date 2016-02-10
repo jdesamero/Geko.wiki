@@ -49,11 +49,11 @@ _gw( 'circle_tile', array(
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
-| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) |  |
-| `id` | String |  |
 | `color` | String |  |
-| `icon` | String |  |
-| `href` | String |  |
-| `title` | String |  |
+| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-parameter) | Mixed (Array/String) |  |
 | `content` | String |  |
 | `footerlinktext` | String |  |
+| `href` | String |  |
+| `icon` | String |  |
+| `id` | String |  |
+| `title` | String |  |
