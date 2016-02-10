@@ -5,53 +5,55 @@ Refer to [Flexadmin Widgets Section](Standalone Flexadmin Widgets#theory-of-oper
 ```php
 <?php
 
+$aAlerts = array(
+	array( ... ),
+	array( ... ),
+	...
+);
+
 // instantiate widget
-$oPortlet = _gw( 'portlet', array(
-	'cols_size' => 'lg:4',
-	'color' => 'blue',
-	'title' => 'This is a portlet',
-	'format' => 'collapse',
-	'id' => 'first_portlet'
-), '<p>This is text</p>' );
+$oDropdown = _gw( 'dropdown', array(
+	'type' => 'alert',
+	'icon' => 'bell',
+	'format' => 'link_class|show_num_items|scroll',
+	'header' => '##num_items## New Alerts',
+	'footer' => array(
+		'title' => 'View All Alerts',
+		'href' => sprintf( '%s/ref/message-center/alerts/', GEKO_STANDALONE_URL )
+	)
+), $aAlerts );
 
 // output
-echo strval( $oPortlet );
+echo strval( $oDropdown );
 
 ```
 
 **Result:**
 
 ```html
-<div class="col-lg-4">
-	<div class="portlet portlet-default">
-		<div class="portlet-heading">
-			<div class="portlet-title">
-				<h4>This is a portlet</h4>
-			</div>
-			<div class="portlet-widgets">
-				<a data-toggle="collapse" data-parent="#accordion" href="#basicFormExample"><i class="fa fa-chevron-down"></i></a>
-			</div>
-			<div class="clearfix"></div>
-		</div>
-		<div id="basicFormExample" class="panel-collapse collapse in">
-			<div class="portlet-body">
-				<p>This is text</p>
-			</div>
-		</div>
+<a href="#" data-toggle="dropdown" class="dropdown-toggle alert-link">
+	<i class="fa fa-bell"> ::before </i>
+	<span class="number">9</span>
+	<i class="fa fa-caret-down"> ::before </i>
+</a>
+<ul class="dropdown-menu dropdown-alert dropdown-scroll">
+	<li class="dropdown-header">
+		<i class="fa fa-bell"></i>9 New Alerts
+	</li>
+	<div class="slimScrollDiv" style="[styles]">
+		<li id="alert_scroll" style="[styles]">
+			<ul class="list-unstyled">
+				<!-- DropDown Items -->
+			</ul>
+		</li>
 	</div>
-	
-</div>
+	<li class="dropdown-footer">
+		<a href="[your URL]">View All Alerts</a>
+	</li>
+</ul>
 ```
 
 **{{{Add screencap of portlet here}}}**
 
 ## Attributes
 
-| Attribute | Type | Allowed Values |
-| --- | --- | --- |
-| [`color`](Standalone Flexadmin Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone Flexadmin Widgets#the-color-attribute) |
-| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-attribute) | Mixed (Array/String) | See: [The `cols_size` Attribute](Standalone Flexadmin Widgets#the-cols_size-attribute) |
-| [`content`](Standalone Flexadmin Widgets#the-content-attribute) | String | See: [The `content` Attribute](Standalone Flexadmin Widgets#the-content-attribute) |
-| `format` | String | `collapse` |
-| `id` | String |  |
-| `title` | String |  |
