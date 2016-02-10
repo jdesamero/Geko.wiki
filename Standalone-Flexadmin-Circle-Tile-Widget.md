@@ -12,9 +12,8 @@ _gw( 'circle_tile', array(
 	'icon' => 'fa-bolt',
 	'href' => 'http://google.ca',
 	'title' => 'Testing',
-	'content' => 'This is content',
 	'footerlinktext' => 'More Info &nbsp;'
-) )->output();
+), 'This is content' )->output();
 
 ```
 
