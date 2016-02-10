@@ -35,7 +35,9 @@ _gw( 'circle_tile', array(
 			<div class="circle-tile-number text-faded">
 				This is content
 			</div>
-			<a href="http://google.ca" class="circle-tile-footer">More Info <i class="fa fa-chevron-circle-right"></i></a>
+			<a href="http://google.ca" class="circle-tile-footer">
+				More Info <i class="fa fa-chevron-circle-right"></i>
+			</a>
 		</div>
 	</div>
 </div>
