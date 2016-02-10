@@ -191,3 +191,17 @@ $oSelect->output();
 // echo strval( $oSelect )
 
 ```
+
+## Pre-defined Widgets
+
+| Widget Class | Key |
+| --- | --- |
+| `Geko_Html_Widget_Checkbox` | `checkbox` |
+| `Geko_Html_Widget_CheckboxMulti` | `checkbox_multi` |
+| `Geko_Html_Widget_Hidden` | `hidden` |
+| `Geko_Html_Widget_Radio` | `radio` |
+| `Geko_Html_Widget_Select` | `select` |
+| `Geko_Html_Widget_SelectMulti` | `select_multi` |
+| `Geko_Html_Widget_Span` | `span` |
+| `Geko_Html_Widget_Text` | `Text` |
+| `Geko_Html_Widget_Textarea` | `Textarea` |
