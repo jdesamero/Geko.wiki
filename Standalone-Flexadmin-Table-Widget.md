@@ -1,3 +1,5 @@
+Refer to [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_widget-class) for general usage.
+
 **Example:**
 
 ```php
@@ -80,6 +82,6 @@ echo strval( $oTableWidget );
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
+| `color` | String |  |
 | `columns` | Array |  |
 | `format` | String | `bordered`, `condensed`, `striped`, `hover` |
-| `color` | String |  |
