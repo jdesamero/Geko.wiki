@@ -84,4 +84,5 @@ echo strval( $oTableWidget );
 | --- | --- | --- |
 | [`color`](Standalone Flexadmin Widgets#the-color-parameter) | String | See: [The `color` Parameter](Standalone Flexadmin Widgets#the-color-parameter) |
 | `columns` | Array |  |
+| `content` | Array |  |
 | `format` | String | `bordered`, `condensed`, `striped`, `hover` |
