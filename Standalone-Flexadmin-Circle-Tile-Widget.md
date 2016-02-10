@@ -5,7 +5,8 @@ Refer to [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_wi
 ```php
 <?php
 
-_gw( 'circle_tile', array(
+// instantiate widget
+$oTile = _gw( 'circle_tile', array(
 	'cols_size' => 'lg:3',
 	'id' => 'test-tile',
 	'color' => 'orange',
@@ -13,7 +14,10 @@ _gw( 'circle_tile', array(
 	'href' => 'http://google.ca',
 	'title' => 'Testing',
 	'footerlinktext' => 'More Info &nbsp;'
-), 'This is content' )->output();
+), 'This is content' );
+
+// output
+echo strval( $oTile );
 
 ```
 
