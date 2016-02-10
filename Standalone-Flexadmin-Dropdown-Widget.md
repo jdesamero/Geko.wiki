@@ -55,5 +55,13 @@ echo strval( $oDropdown );
 
 **{{{Add screencap of portlet here}}}**
 
-## Attributes
+## Dropdown Types
+
+### Alert
+
+### Message
+
+### Task
+
+### User
 
