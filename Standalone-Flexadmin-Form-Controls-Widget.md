@@ -57,3 +57,10 @@ echo strval( $oFormControls );
 ```
 
 **{{{Add screencap of form controls here}}}**
+
+## Attributes
+
+| Attribute | Type | Allowed Values |
+| --- | --- | --- |
+| `controls` | Array |  |
+| [`content`](Standalone Flexadmin Widgets#the-content-attribute) | String | See: [The `content` Attribute](Standalone Flexadmin Widgets#the-content-attribute) |
