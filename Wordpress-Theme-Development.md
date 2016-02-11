@@ -9,9 +9,9 @@ Geek Oracle enhances Wordpress theme development by implementing a class-based l
 * [[Directory Structure|Wordpress Theme Development#directory-structure]]
 * [[Bootstrap|Wordpress Theme Development#bootstrap]]
 * [[Main Layout|Wordpress Theme Development#main-layout]]
-	* [[Wordpress layout_main.php]]
+	* [layout_main.php](Wordpress layout_main.php)
 * [[Widgets|Wordpress Theme Development#widgets]]
-	* [[Wordpress layout_widgets.php]]
+	* [layout_widgets.php](Wordpress layout_widgets.php)
 * [[Page Templates|Wordpress Theme Development#page-templates]]
 
 Back to [Home](/jdesamero/Geko/wiki)
