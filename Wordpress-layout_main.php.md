@@ -1,11 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
 
-Main layout class `layout_main.php`.
-
-## Index
-
-* [Method Naming Conventions](Wordpress layout_main.php#method-naming-conventions)
-* [Layout Templates](Wordpress layout_main.php#layout-templates)
+The main layout class is defined in `.../<theme-folder>/layout_main.php`.
 
 ## Method Naming Conventions
 
