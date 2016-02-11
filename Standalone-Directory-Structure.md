@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
+
 The directory of a standalone deployment is as follows:
 
 ```
