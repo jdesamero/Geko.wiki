@@ -2,7 +2,7 @@
 
 For a comprehensive list of available options, see the [Bootstrap Class](Class Reference Bootstrap#wordpress-deployment).
 
-The Bootstrap class is in `functions.inc.php`.
+The Bootstrap class is defined in `.../<theme-folder>/includes/library/Gloc/Bootstrap.php`.
 
 ```php
 <?php
@@ -12,6 +12,13 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 {
 
 }
+
+```
+
+Being a singleton class, it is invoked in `.../<theme-folder>/includes/functions.inc.php`.
+
+```php
+<?php
 
 // get singleton instance
 $oBoot = Gloc_Bootstrap::getInstance();
@@ -29,6 +36,8 @@ The `config()` method takes an associative array of parameters as an argument.
 ```php
 <?php
 
+...
+
 $oBoot->config( array(
 	
 	'post.meta' => TRUE
@@ -43,6 +52,8 @@ The above is equivalent to:
 ```php
 <?php
 
+...
+
 Gloc_Post_Meta::getInstance()->init()		// -or-
 Geko_Wp_Post_Meta::getInstance()->init()
 
@@ -54,6 +65,8 @@ Geko_Wp_Post_Meta::getInstance()->init()
 
 ```php
 <?php
+
+...
 
 $oBoot->config( array(
 	
@@ -76,6 +89,8 @@ The above is equivalent to:
 ```php
 <?php
 
+...
+
 // Gloc_Login first, if it exists
 // methods are called before "init()"
 $oLogin = Geko_Wp_Login::getInstance();
@@ -97,6 +112,8 @@ $oLogin
 ```php
 <?php
 
+...
+
 $oBoot->config( array(
 	
 	'loc.mng' => array(
@@ -115,6 +132,8 @@ The above is equivalent to:
 
 ```php
 <?php
+
+...
 
 $oLocMng = Geko_Wp_Location_Manage::getInstance();
 		
