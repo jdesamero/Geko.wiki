@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [[Geko Base Themes]]
+
 Prerequisites: Wordpress deployment should already be set up.
 
 
