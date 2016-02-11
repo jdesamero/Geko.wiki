@@ -55,7 +55,7 @@ echo strval( $oDropdown );
 
 **Result (After jQuery Manipulation):**
 
-The `slimscroll` jQuery plugin is applied to `alert_scroll`.
+The `slimscroll` jQuery plugin is applied to `li#alert_scroll`.
 
 ```html
 <a href="#" data-toggle="dropdown" class="dropdown-toggle alert-link">
