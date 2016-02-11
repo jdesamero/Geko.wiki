@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]] → [[Class Reference Wordpress Management]]
+
 TO DO: Setup
 
 * Show detailed step-by-step setup of backend (adding navigation items, talk about navigation item types, indent/outdent, how to call in the Layout class, etc.)
