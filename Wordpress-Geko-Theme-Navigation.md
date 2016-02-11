@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+
 Page navigation is achieved via the [[Geko Navigation Management Plugin|Navigation Management]].
 
 
