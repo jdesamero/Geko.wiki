@@ -1,4 +1,4 @@
-For a comprehensive list of available options, see [[Bootstrap Class]].
+For a comprehensive list of available options, see [[Class Reference Bootstrap]].
 
 The Bootstrap class is in functions.inc.php
 
