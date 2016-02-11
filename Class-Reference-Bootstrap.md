@@ -30,7 +30,6 @@ class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 **Usage:**
 
 ```php
-
 <?php
 
 $aDb = array( 'Wp_Db_Adapter', array(
