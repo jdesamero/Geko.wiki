@@ -9,7 +9,7 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 * [Geko Base Themes](Wordpress Geko Base Themes)
 	* [Create a Geko Theme from Scratch](Wordpress Create a Geko Theme from Scratch)
 * [Theme Development](Wordpress Theme Development)
-	* [[includes\functions.inc.php]]
+	* [includes\functions.inc.php](Wordpress includes functions.inc.php)
 	* [[layout_main.php]]
 	* [[Layout Conditionals]]
 	* [[Layout Class Naming Conventions]]
