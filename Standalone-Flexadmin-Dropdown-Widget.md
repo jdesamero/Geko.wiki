@@ -32,6 +32,29 @@ echo strval( $oDropdown );
 
 ```html
 <a href="#" data-toggle="dropdown" class="dropdown-toggle alert-link">
+	<i class="fa fa-bell"></i>
+	<span class="number">2</span> 
+	<i class="fa fa-caret-down"></i>
+</a>
+<ul class="dropdown-menu dropdown-alert dropdown-scroll">
+	<li class="dropdown-header">
+		<i class="fa fa-bell"></i> 2 New Alerts
+	</li>
+	<li id="alert_scroll">
+		<ul class="list-unstyled">
+			<!-- DropDown Items -->
+		</ul>
+	</li>
+	<li class="dropdown-footer">
+		<a href="http://somedomain.com/alerts/">View All Alerts</a>
+	</li>
+</ul>
+```
+
+**Result (After jQuery Manipulation):**
+
+```html
+<a href="#" data-toggle="dropdown" class="dropdown-toggle alert-link">
 	<i class="fa fa-bell"> ::before </i>
 	<span class="number">9</span>
 	<i class="fa fa-caret-down"> ::before </i>
@@ -40,8 +63,8 @@ echo strval( $oDropdown );
 	<li class="dropdown-header">
 		<i class="fa fa-bell"></i>9 New Alerts
 	</li>
-	<div class="slimScrollDiv" style="[styles]">
-		<li id="alert_scroll" style="[styles]">
+	<div class="slimScrollDiv" style="position: relative; overflow: hidden; width: auto; height: 200px;">
+		<li id="alert_scroll" style="overflow: hidden; width: auto; height: 200px;">
 			<ul class="list-unstyled">
 				<!-- DropDown Items -->
 			</ul>
