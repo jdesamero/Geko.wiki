@@ -16,7 +16,7 @@
 	* [Enumerations](Class Reference Enumerations)
 	* [Email Notifications](Class Reference Email Notifications)
 	* [Points System](Class Reference Points System)
-* [Entity Metadata System](Class Reference Entity Metadata System)
+* [Entity Metadata System](Class Reference Wordpress Entity Metadata System)
 
 ## Standalone Only
 
