@@ -1,4 +1,4 @@
-[[Standalone Development]] → [[Standalone Development]]
+[Main](wiki) → [[Standalone Development]]
 
 ## Create the Template Class File
 
