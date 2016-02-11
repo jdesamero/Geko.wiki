@@ -55,6 +55,8 @@ The class naming convention follows a mixed-case/camel-case format, and sub-dire
 
 If you try to load the page and you're seeing a login screen, chances are that the project is set up in a way where all pages are password protected, unless specified as public. To resolve the issue, simply log in to the site; if the page is meant to be public, a rule should be added to `.../<project-dir>/index.php` file.
 
+For more information see the [Bootstrap Class Section](Class Reference Bootstrap#standalone-deployment).
+
 ```php
 <?php
 
