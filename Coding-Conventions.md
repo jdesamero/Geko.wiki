@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki)
+
 The purpose of these coding conventions is to ensure that code is written in a consistent manner. This has a number of key benefits as it makes the code:
 
 * more readable
