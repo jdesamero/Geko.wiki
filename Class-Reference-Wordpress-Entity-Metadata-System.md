@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
+
 Previously, the Meta system consisted of a mixture of HTML table and form elements, and PHP code to create custom fields for the admin interface. This system allows for more complex programming of fields, but also opens the programmer up to an increased potential to make errors, as the code is verbose.  For example, you need to enter the same value three separate times in this system for label, id, and name – each time opening yourself up to an opportunity to make an error.
 
 The previous system:
