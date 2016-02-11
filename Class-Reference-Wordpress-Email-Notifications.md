@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]] - [[Class Reference Wordpress Management]]
+
 The Geko email notification system provides a Wordpress backend interface that allows you to configure parameters, such as subject, body, default recipients, formatting, etc., which is represented by the `Geko_Wp_EmailMessage` class. Once configured, the slug or id is used to instantiate `Geko_Wp_EmailMessage_Delivery` which handles the actual delivery of the email.
 
 The email notification system API is handled by the `Geko_Wp_EmailMessage*` classes.
