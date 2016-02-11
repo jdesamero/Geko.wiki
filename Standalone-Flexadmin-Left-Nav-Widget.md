@@ -42,7 +42,28 @@ echo strval( $oLeftNav );
 
 ```html
 
-(Content to come...)
+<li>
+	<a href="http://somedomain.com">
+		<i class="fa fa-dashboard"></i> Dashboard
+	</a>
+</li>
+<li class="panel">
+	<a href="javascript:;" data-parent="#side" data-toggle="collapse" data-target="#building--units--amp--contacts" class="accordion-toggle">
+		<i class="fa fa- fi fi-single-unit"></i> Building, Units &amp; Contacts<i class="fa fa-caret-down"></i>
+	</a>
+	<ul id="building--units--amp--contacts" class="collapse nav">
+		<li>
+			<a href="http://somedomain.com/single-building/">
+				<i class="fa fa-angle-double-right"></i> Single Building
+			</a>
+		</li>
+		<li>
+			<a href="http://somedomain.com/single-unit/">
+				<i class="fa fa-angle-double-right"></i> Single Unit
+			</a>
+		</li>
+	</ul>
+</li>
 
 ```
 
