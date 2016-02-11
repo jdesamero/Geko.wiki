@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+
 Previously, each new page created while using the Geko Core Plugin declared a class like so: `class Gloc_Layout_Template extends Gloc_Layout { }`. This convention generally worked because each declaration of this class was occurring on a different page. 
 
 However, if you wanted to compile more than one template in one file, you would run into problems, as obviously you cannot declare more than once class of the same name in the same file.
