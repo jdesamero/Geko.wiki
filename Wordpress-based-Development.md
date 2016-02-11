@@ -8,7 +8,7 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 	* [Set Up Wordpress and Geko Framework from Scratch](Wordpress Set Up Geko Framework from Scratch)
 * [Geko Base Themes](Wordpress Geko Base Themes)
 	* [Create a Geko Theme from Scratch](Wordpress Create a Geko Theme from Scratch)
-* [[Theme Development]]
+* [Theme Development](Wordpress Theme Development)
 	* [[includes\functions.inc.php]]
 	* [[layout_main.php]]
 	* [[Layout Conditionals]]
