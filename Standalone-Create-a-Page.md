@@ -1,3 +1,5 @@
+[[Standalone Development]] → [[Standalone Development]]
+
 ## Create the Template Class File
 
 Create the following file: `.../<project-dir>/library/Tmpl/Thing.php`
