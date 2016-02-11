@@ -1,4 +1,4 @@
-[Main](wiki) → [[Standalone Development]]
+[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
 ## Create the Template Class File
 
