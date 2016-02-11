@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+
 Other features (section in development):
 
 * `ob*()` methods - does basically the same thing as `do*()`methods, but returns a string instead
