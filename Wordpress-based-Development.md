@@ -16,9 +16,9 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 	* [layout_widgets.php](Wordpress layout_widgets.php)
 	* [Advanced Custom Fields Pro Integration](Wordpress Advanced Custom Fields Pro Integration)
 	* [Working with Post and Page Attachments](Wordpress Working with Post and Page Attachments)
-	* [[Navigation]]
-	* [[Pagination]]
-	* [[Other Layout Class Features]]
+	* [Navigation](Wordpress Geko Theme Navigation)
+	* [Pagination](Wordpress Geko Theme Pagination)
+	* [Other Layout Class Features](Wordpress Other Layout Class Features)
 
 **Advanced Functionality**
 
