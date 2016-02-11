@@ -1,4 +1,4 @@
-For a comprehensive list of available options, see [[Class Reference Bootstrap]].
+For a comprehensive list of available options, see the (Bootstrap Class)[Class Reference Bootstrap#wordpress-deployment].
 
 The Bootstrap class is in functions.inc.php
 
