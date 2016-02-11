@@ -4,8 +4,8 @@ Main layout class `layout_main.php`.
 
 ## Index
 
-* [[Method Naming Conventions|layout_main.php#method-naming-conventions]]
-* [[Layout Templates|layout_main.php#layout-templates]]
+* [Method Naming Conventions](Wordpress layout_main.php#method-naming-conventions)
+* [Layout Templates](Wordpress layout_main.php#layout-templates)
 
 ## Method Naming Conventions
 
