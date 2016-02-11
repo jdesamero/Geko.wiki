@@ -44,6 +44,8 @@ echo strval( $oFormControls );
 
 **Result:**
 
+> **Note:** The output still needs to be wrapped in the appropriate `<form>` container to render properly.
+
 ```html
 <div class="form-group">
 	<label><i class="fa fa-phone fa-fw"></i> Phone</label>
