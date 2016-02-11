@@ -5,12 +5,12 @@
 Prerequisites: Know about Entity and Query classes.
 
 ```
-[theme_folder]\
-	includes\
-		library\
-			Gloc\
-				Page\
-					Location\
+[theme_folder]/
+	includes/
+		library/
+			Gloc/
+				Page/
+					Location/
 						Manage.php
 						Query.php
 					Location.php
@@ -22,11 +22,11 @@ Prerequisites: Know about Entity and Query classes.
 Set up classes in ``includes\library\Gloc\Page\`:
 
 * `Location.php`
-* `Location\Query.php`
-* `Location\Manage.php`
+* `Location/Query.php`
+* `Location/Manage.php`
 
 
-`includes\library\Gloc\Page\Location.php`
+`includes/library/Gloc/Page/Location.php`
 
 ```php
 <?php
@@ -39,7 +39,7 @@ class Gloc_Page_Location extends Geko_Wp_Page_Location
 
 ```
 
-`includes\library\Gloc\Page\Location\Query.php`
+`includes/library/Gloc/Page/Location/Query.php`
 
 ```php
 <?php
@@ -53,7 +53,7 @@ class Gloc_Page_Location_Query extends Geko_Wp_Page_Location_Query
 ```
 
 
-`includes\library\Gloc\Page\Location\Manage.php`
+`includes/library/Gloc/Page/Location/Manage.php`
 
 ```php
 <?php
@@ -99,7 +99,7 @@ class Gloc_Page_Location_Manage extends Geko_Wp_Page_Location_Manage
 
 Bind the Location classes to the Entity and Query classes:
 
-`includes\library\Gloc\Page.php`
+`includes/library/Gloc/Page.php`
 
 ```php
 <?php
@@ -118,7 +118,7 @@ class Gloc_Page extends Geko_Wp_Page
 
 ```
 
-`includes\library\Gloc\Page\Query.php`
+`includes/library/Gloc/Page/Query.php`
 
 ```php
 <?php
