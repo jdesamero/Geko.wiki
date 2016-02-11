@@ -1,3 +1,15 @@
+<aside class="notice">
+You must replace `meowmeowmeow` with your personal API key.
+</aside>
+
+<aside class="warning">
+You must replace `meowmeowmeow` with your personal API key.
+</aside>
+
+<aside class="success">
+You must replace `meowmeowmeow` with your personal API key.
+</aside>
+
 This is a test
 ~~TODAY~~
 * Apple
