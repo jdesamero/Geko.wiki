@@ -1,4 +1,6 @@
-Prerequisites:
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Installation/Setup](Wordpress Installation Setup)
+
+**Prerequisites:**
 
 * SSH terminal access
 * `git` command line package installed
