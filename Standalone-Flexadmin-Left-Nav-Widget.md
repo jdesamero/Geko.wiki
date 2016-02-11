@@ -40,7 +40,7 @@ echo strval( $oLeftNav );
 
 **Result:**
 
-Note that the output still needs to be wrapped in the appropriate `<ul>` container to render properly.
+> **Note:** that the output still needs to be wrapped in the appropriate `<ul>` container to render properly.
 
 ```html
 
