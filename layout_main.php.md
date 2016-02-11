@@ -1,11 +1,11 @@
+Back to [Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+
 Main layout class `layout_main.php`.
 
 ## Index
 
 * [[Method Naming Conventions|layout_main.php#method-naming-conventions]]
 * [[Layout Templates|layout_main.php#layout-templates]]
-
-Back to [Home](/jdesamero/Geko/wiki) > [[Theme Development]]
 
 ## Method Naming Conventions
 
