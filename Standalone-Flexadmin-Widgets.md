@@ -8,7 +8,7 @@ The `Geko_Html_Widget::create()` factory method, or the equivalent `_gw()` funct
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$sWidgetKey` | String (required) | Valid widget keys | '`portlet`', '`table`', '`dropdown`', etc. |
+| `$sWidgetKey` | String (required) | Valid widget keys | `portlet`, `table`, `dropdown`, etc. |
 | `$aAtts` | Array (optional) | Associative array of Flexadmin attributes | `array( 'cols_size' => ..., 'color' => ... )` (for `portlet` or `circle_tile`) |
 | `$mContent` | Mixed (optional) | This sets the contents of the widget |  |
 | `$aParams` | Array (optional) | Additional parameters for the widget |  |
