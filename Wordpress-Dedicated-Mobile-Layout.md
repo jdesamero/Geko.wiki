@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+
 There are scenarios where sometimes the deviation between the desktop and mobile version of a site is so great, that a responsive template cannot be implemented. Using the **Geko Framework**, it is possible to specify a custom template hierarchy that would only kick in if a site was being viewed through a mobile device.
 
 Do this in `includes/functions.inc.php`
