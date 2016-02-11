@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+
 Wordpress has a number of [[conditional functions|https://codex.wordpress.org/Conditional_Tags]] that let's you detect the type of content that is currently being displayed. These functions typically begin with `is_`. Commonly used ones are:
 
 * `is_home()`
