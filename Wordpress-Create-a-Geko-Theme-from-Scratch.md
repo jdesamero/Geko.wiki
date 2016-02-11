@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [[Geko Base Themes]]
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Geko Base Themes](Wordpress Geko Base Themes)
 
 Prerequisites: Wordpress deployment should already be set up.
 
