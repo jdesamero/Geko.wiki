@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+
 # Introduction
 
 Developing a **Geko Theme** using the **Geko Framework** differs in a number of ways from standard Wordpress theme development. It utilizes an object-oriented approach to development (rather than procedural) for better organization and structure of code, especially for more complex projects. It also employs OOP design patterns (*Singleton*, *Factory*, *Decorator*, *Composite*, etc.) which promotes better extensibility and code re-use.
