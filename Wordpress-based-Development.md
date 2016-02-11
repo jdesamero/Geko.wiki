@@ -19,6 +19,7 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 	* [Navigation](Wordpress Geko Theme Navigation)
 	* [Pagination](Wordpress Geko Theme Pagination)
 	* [Other Layout Class Features](Wordpress Other Layout Class Features)
+* [[Geko Core Plugin]]
 
 ## Advanced Functionality
 
@@ -29,12 +30,6 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 * [Dedicated Mobile Layout](Wordpress Dedicated Mobile Layout)
 * [Image Re-sizing](Wordpress Image Re-sizing)
 * [Geo-location with Google Maps API](Wordpress Geo-location with Google Maps API)
-
-## Geko Plugins
-
-* [[Geko Core Plugin]]
-* [[Navigation Management]]
-* [[Password Protection]]
 
 ## Re-organization in-progress
 
