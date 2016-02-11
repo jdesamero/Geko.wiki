@@ -10,13 +10,13 @@ Refer to [Dropdown Widget Section](Standalone Flexadmin Dropdown Widget) for gen
 $aMessages = array(
 	array(
 		'name' => 'Jane Smith',
-		'image' => sprintf( '%s/img/user-profile-1.jpg', GEKO_TEMPLATE_URL ),
+		'image' => 'http://somedomain.com/img/user-profile-1.jpg',
 		'message' => 'Hi again! I wanted to let you know that the order...',
 		'time' => '12 minutes ago'
 	),
 	array(
 		'name' => 'Roddy Austin',
-		'image' => sprintf( '%s/img/user-profile-2.jpg', GEKO_TEMPLATE_URL ),
+		'image' => 'http://somedomain.com/img/user-profile-2.jpg',
 		'message' => 'Thanks for the info, if you need anything from...',
 		'time' => '3:39 PM'
 	)
@@ -32,7 +32,7 @@ $aMessages = array(
 		<div class="row">
 			::before
 			<div class="col-xs-2">
-				<img src="[your image source]" alt="Avatar of: JAne Smith" class="img-circle">
+				<img src="http://somedomain.com/img/user-profile-1.jpg" alt="Avatar of: JAne Smith" class="img-circle">
 			</div>
 			<div class="col-xs-10">
 				<p>
@@ -52,7 +52,7 @@ $aMessages = array(
 		<div class="row">
 			::before
 			<div class="col-xs-2">
-				<img src="[your image source]" alt="Avatar of: Roddy Austin" class="img-circle">
+				<img src="http://somedomain.com/img/user-profile-2.jpg" alt="Avatar of: Roddy Austin" class="img-circle">
 			</div>
 			<div class="col-xs-10">
 				<p>
