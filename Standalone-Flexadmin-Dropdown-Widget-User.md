@@ -7,6 +7,8 @@ Refer to [Dropdown Widget Section](Standalone Flexadmin Dropdown Widget) for gen
 ```php
 <?php
 
+$aMessages = array( ... );
+
 $aUserActionItems = array(
 	array(
 		'title' => 'My Profile',
