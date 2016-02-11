@@ -12,10 +12,10 @@
 ## Wordpress Only
 
 * [Management Classes](Class Reference Wordpress Management)
-	* [Language Management](Class Reference Language Management)
-	* [Enumerations](Class Reference Enumerations)
-	* [Email Notifications](Class Reference Email Notifications)
-	* [Points System](Class Reference Points System)
+	* [Language Management](Class Reference Wordpress Language Management)
+	* [Enumerations](Class Reference Wordpress Enumerations)
+	* [Email Notifications](Class Reference Wordpress Email Notifications)
+	* [Points System](Class Reference Wordpress Points System)
 * [Entity Metadata System](Class Reference Wordpress Entity Metadata System)
 
 ## Standalone Only
