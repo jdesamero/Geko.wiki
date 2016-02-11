@@ -11,7 +11,7 @@
 
 ## Wordpress Only
 
-* [Management Classes](Class Reference Management)
+* [Management Classes](Class Reference Wordpress Management)
 	* [Language Management](Class Reference Language Management)
 	* [Enumerations](Class Reference Enumerations)
 	* [Email Notifications](Class Reference Email Notifications)
