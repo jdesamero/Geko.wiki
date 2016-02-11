@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]] - [[Class Reference Wordpress Management]]
+[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]] → [[Class Reference Wordpress Management]]
 
 The points system API is handled by the `Geko_Wp_Point*` classes.
 
