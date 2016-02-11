@@ -11,7 +11,7 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 * [Theme Development](Wordpress Theme Development)
 	* [includes/functions.inc.php](Wordpress includes functions.inc.php)
 	* [layout_main.php](Wordpress layout_main.php)
-	* [[Layout Conditionals]]
+	* [Layout Conditionals](Wordpress Layout Conditionals)
 	* [[Layout Class Naming Conventions]]
 	* [[layout_widgets.php]]
 	* [[Advanced Custom Fields Pro Integration]]
