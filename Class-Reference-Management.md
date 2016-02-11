@@ -1,1 +1,0 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
