@@ -12,19 +12,26 @@ Geko_Bootstrap
 
 The Bootstrap class is used initializing/setting up of the theme. You can define values, invoke plugins, etc. The idea is that we can define components that can be used in the theme (Layout Classes, Service Classes, Custom Hooks, etc.). Can be simple as passing `TRUE`, or passing a bunch of parameters, or creating a component from scratch.
 
-The bootstrap class file is located in `<theme-folder>/includes/functions.inc.php`. A class `Gloc_Bootstrap` is defined that extends the `Geko_Wp_Bootstrap` base class.
+The bootstrap class file is defined in `.../<theme-folder>/includes/library/Gloc/Bootstrap.php`, which extends the `Geko_Wp_Bootstrap` base class. It is then invoked in the `.../<theme-folder>/includes/functions.inc.php` file.
 
-Usage:
+**Class Definition:**
 
 ```php
-
 <?php
 
 //
 class Gloc_Bootstrap extends Geko_Wp_Bootstrap
 {
-
+	...
 }
+
+```
+
+**Usage:**
+
+```php
+
+<?php
 
 $aDb = array( 'Wp_Db_Adapter', array(
 	'adapterNamespace' => 'Geko',
