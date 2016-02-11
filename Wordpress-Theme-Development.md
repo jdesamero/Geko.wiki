@@ -172,7 +172,7 @@ Theme directory structure
 
 The `includes/functions.inc.php` should extend the `Geko_Wp_Bootstrap` class (which is a *Singleton*). This singleton is responsible for loading a number of optional components (via `config()` method) and rendering of the template (via `run()` method).
 
-For more details see [[includes/functions.inc.php|includes\functions.inc.php]] and [[Bootstrap Class]].
+For more details see [includes/functions.inc.php](Wordpress includes functions.inc.php) and [Bootstrap Class](Class Reference Bootstrap).
 
 ```php
 <?php
@@ -263,7 +263,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
-More details [here](layout_main.php).
+More details [here](Wordpress layout_main.php).
 
 ## Widgets
 
@@ -312,7 +312,7 @@ Instead of implementing calls to `get_header()`, `get_footer()`, etc., a page te
 
 The naming of the class is directly related to the name of the Wordpress template file (very important in ensuring the class is loaded correctly). The class name should be prefixed with `Gloc_Layout_` followed by the camel-cased inflection of the file name, not including the `.php` extension. So, for example, the class name for file name `foo_bar_baz.php` will be `Gloc_Layout_FooBarBaz`. Dashes in the file name will be treated like an underscore, so for file name `one-two-three.php` the class name would be `Gloc_Layout_OneTwoThree`.
 
-For more details see [[Layout Class Naming Conventions]].
+For more details see [[Wordpress Layout Class Naming Conventions]].
 
 ### Examples
 
