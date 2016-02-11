@@ -1,4 +1,4 @@
-Pre-requisites: Must have an existing Wordpress deployment
+**Pre-requisites:** Must have an existing Wordpress deployment
 
 1. Download the [[Geko Framework repository archive|https://github.com/jdesamero/Geko/archive/master.zip]] and uncompress
 2. Copy `plugins/geko_core` to the plugins directory of Wordpress deployment
@@ -7,7 +7,7 @@ Pre-requisites: Must have an existing Wordpress deployment
 5. Go to **Plugins** and activate the **Geek Oracle Core** plugin
 6. Go to **Themes** and activate theme selected in step 3
 
-Plugins:
+**Plugins:**
 
 The Geko Framework works in conjunction with a number of other plugins:
 
