@@ -22,13 +22,13 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 
 ## Advanced Functionality
 
-* [[Extending Geko Base Classes]]
-* [[User Registration]]
-* [[Layout with JSON Output]]
-* [[Populate a Form]]
-* [[Dedicated Mobile Layout]]
-* [[Image Re-sizing]]
-* [[Geo-location with Google Maps API]]
+* [Extending Geko Base Classes](Wordpress Extending Geko Base Classes)
+* [User Registration](Wordpress User Registration)
+* [Layout with JSON Output](Wordpress Layout with JSON Output)
+* [Populate a Form](Wordpress Populate a Form)
+* [Dedicated Mobile Layout](Wordpress Dedicated Mobile Layout)
+* [Image Re-sizing](Wordpress Image Re-sizing)
+* [Geo-location with Google Maps API](Wordpress Geo-location with Google Maps API)
 
 ## Geko Plugins
 
