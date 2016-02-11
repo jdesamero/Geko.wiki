@@ -56,12 +56,12 @@ echo strval( $oDropdown );
 ```html
 <a href="#" data-toggle="dropdown" class="dropdown-toggle alert-link">
 	<i class="fa fa-bell"> ::before </i>
-	<span class="number">9</span>
+	<span class="number">2</span>
 	<i class="fa fa-caret-down"> ::before </i>
 </a>
 <ul class="dropdown-menu dropdown-alert dropdown-scroll">
 	<li class="dropdown-header">
-		<i class="fa fa-bell"></i>9 New Alerts
+		<i class="fa fa-bell"></i>2 New Alerts
 	</li>
 	<div class="slimScrollDiv" style="position: relative; overflow: hidden; width: auto; height: 200px;">
 		<li id="alert_scroll" style="overflow: hidden; width: auto; height: 200px;">
