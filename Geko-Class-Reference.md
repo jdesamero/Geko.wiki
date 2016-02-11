@@ -15,6 +15,8 @@
 	* [Language Management](Class Reference Wordpress Language Management)
 	* [Enumerations](Class Reference Wordpress Enumerations)
 	* [Email Notifications](Class Reference Wordpress Email Notifications)
+	* [Navigation Management](Class Reference Wordpress Navigation Management)
+	* [Password Protection](Class Reference Wordpress Password Protection)
 	* [Points System](Class Reference Wordpress Points System)
 * [Entity Metadata System](Class Reference Wordpress Entity Metadata System)
 
