@@ -10,7 +10,7 @@ Refer to [Flexadmin Widgets Section](Standalone Flexadmin Widgets#theory-of-oper
 $aNav = array(
 	array(
 		'title' => 'Dashboard',
-		'href' => sprintf( '%s/', GEKO_STANDALONE_URL )
+		'href' => 'http://somedomain.com'
 	),
 	array(
 		'title' => 'Building, Units &amp; Contacts',
@@ -18,11 +18,11 @@ $aNav = array(
 		'subs' => array(
 			array(
 				'title' => 'Single Building',
-				'href' => sprintf( '%s/units/single-building/', GEKO_STANDALONE_URL )
+				'href' => 'http://somedomain.com/single-building/'
 			),
 			array(
 				'title' => 'Single Unit',
-				'href' => sprintf( '%s/units/single-unit/', GEKO_STANDALONE_URL )
+				'href' => 'http://somedomain.com/single-unit/'
 			),
 			...
 		)
