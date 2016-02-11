@@ -19,7 +19,7 @@ $oDropdown = _gw( 'dropdown', array(
 	'header' => '##num_items## New Alerts',
 	'footer' => array(
 		'title' => 'View All Alerts',
-		'href' => sprintf( '%s/ref/message-center/alerts/', GEKO_STANDALONE_URL )
+		'href' => 'http://somedomain.com/alerts/'
 	)
 ), $aAlerts );
 
@@ -48,7 +48,7 @@ echo strval( $oDropdown );
 		</li>
 	</div>
 	<li class="dropdown-footer">
-		<a href="[your URL]">View All Alerts</a>
+		<a href="http://somedomain.com/alerts/">View All Alerts</a>
 	</li>
 </ul>
 ```
