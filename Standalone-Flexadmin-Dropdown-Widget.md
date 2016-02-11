@@ -59,8 +59,8 @@ echo strval( $oDropdown );
 
 | Type |
 | --- |
-| `alert` |
-| `message` |
-| `task` |
-| `user` |
+| [`alert`](Standalone Flexadmin Dropdown Widget Alert) |
+| [`message`](Standalone Flexadmin Dropdown Widget Message) |
+| [`task`](Standalone Flexadmin Dropdown Widget Task) |
+| [`user`](Standalone Flexadmin Dropdown Widget User) |
 
