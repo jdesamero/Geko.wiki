@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+
 **Pre-requisites:** Must have an existing Wordpress deployment
 
 1. Download the [[Geko Framework repository archive|https://github.com/jdesamero/Geko/archive/master.zip]] and uncompress
