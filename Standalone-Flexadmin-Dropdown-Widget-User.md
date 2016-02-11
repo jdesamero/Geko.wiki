@@ -11,12 +11,11 @@ $aUserActionItems = array(
 	array(
 		'title' => 'My Profile',
 		'icon' => 'user',
-		'href' => sprintf( '%s/profile/', GEKO_STANDALONE_URL )
-	),
+		'href' => 'http://somedomain.com/profile/',
 	array(
 		'title' => 'My Messages',
 		'icon' => 'envelope',
-		'href' => sprintf( '%s/ref/message-center/mailbox/', GEKO_STANDALONE_URL ),
+		'href' => 'http://somedomain.com/mailbox/',
 		'badge' => array(
 			'color' => 'green',
 			'format' => 'pull_right',
@@ -38,13 +37,13 @@ $aUserActionItems = array(
 
 ```html
 <li>
-	<a href="[your profile URL]">
+	<a href="http://somedomain.com/profile/">
 		<i class="fa fa-user"> ::before </i>
 		My Profile
 	</a>
 </li>
 <li>
-	<a href="[your mailbox URL]">
+	<a href="http://somedomain.com/mailbox/">
 		<i class="fa fa-envelope"> ::before </i>
 		<span class="badge green pull-right">6</span>
 		My Messages
@@ -52,7 +51,7 @@ $aUserActionItems = array(
 </li>
 <li class="divider"></li>
 <li>
-	<a href="[your settings URL]">
+	<a href="#">
 		<i class="fa fa-gear"> ::before </i>
 		Settings
 	</a>
