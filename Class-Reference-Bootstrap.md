@@ -161,4 +161,4 @@ Geko_Bootstrap
 		Gloc_Bootstrap
 ```
 
-The bootstrap class is located in `<project-folder>/index.php`. A class `Gloc_Bootstrap` is defined that extends the `Geko_App_Bootstrap` base class.
+The bootstrap class is located in `.../<project-folder>/index.php`. A class `Gloc_Bootstrap` is defined that extends the `Geko_App_Bootstrap` base class.
