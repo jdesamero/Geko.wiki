@@ -20,7 +20,7 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 	* [Pagination](Wordpress Geko Theme Pagination)
 	* [Other Layout Class Features](Wordpress Other Layout Class Features)
 
-**Advanced Functionality**
+## Advanced Functionality
 
 * [[Extending Geko Base Classes]]
 * [[User Registration]]
