@@ -1,12 +1,14 @@
 [Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
 
+## Wordpress Deployment
+
 Entity and query classes can be likened to the model/collection paradigm for MVC frameworks. It provides a true object-oriented way of working with Wordpress posts, pages, categories, etc.
 
-## Index
+### Index
 
-* [[Working with Wordpress Posts|Class Reference Entity and Query Classes#working-with-wordpress-posts]]
-* [[Method Naming Conventions|Class Reference Entity and Query Classes#method-naming-conventions]]
-* [[Standard Entity and Query Classes|Class Reference Entity and Query Classes#standard-entity-and-query-classes]]
+* [[Working with Wordpress Posts|Class Reference Entity and Query#working-with-wordpress-posts]]
+* [[Method Naming Conventions|Class Reference Entity and Query#method-naming-conventions]]
+* [[Standard Entity and Query Classes|Class Reference Entity and Query#standard-entity-and-query-classes]]
 
 ## Working with Wordpress Posts
 
@@ -82,7 +84,7 @@ The example below performs the same functionality above, but instead uses entity
 
 <?php endif; ?>
 ```
-## Method Naming Conventions
+### Method Naming Conventions
 
 In the examples above, there are a number of methods that begin with `echo`, such as `echoTitle()`. There may be instances where you want to manipulate the value further. You can use a corresponding `get` method to accomplish this. Using `echoTitle()` as an example, you can do the following:
 
@@ -100,7 +102,7 @@ For convenience, you can use methods that begin with `escecho` and `escget` when
 <a href="..." title="Link to <?php echo strtoupper( $oPost->escgetTitle() ); ?>">...</a>
 ```
 
-## Standard Entity and Query Classes
+### Standard Entity and Query Classes
 
 _For background, see [Wordpress: Database Description](http://codex.wordpress.org/Database_Description)._
 
@@ -146,4 +148,6 @@ foreach ( $aCats as $oCat ) {
 }
 
 ```
+
+## Standalone Deployment
 
