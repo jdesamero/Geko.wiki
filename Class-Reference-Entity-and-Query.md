@@ -4,11 +4,9 @@ Entity and query classes can be likened to the model/collection paradigm for MVC
 
 ## Index
 
-* [[Working with Wordpress Posts|Entity and Query Classes#working-with-wordpress-posts]]
-* [[Method Naming Conventions|Entity and Query Classes#method-naming-conventions]]
-* [[Standard Entity and Query Classes|Entity and Query Classes#standard-entity-and-query-classes]]
-
-Back to [Home](/jdesamero/Geko/wiki)
+* [[Working with Wordpress Posts|Class Reference Entity and Query Classes#working-with-wordpress-posts]]
+* [[Method Naming Conventions|Class Reference Entity and Query Classes#method-naming-conventions]]
+* [[Standard Entity and Query Classes|Class Reference Entity and Query Classes#standard-entity-and-query-classes]]
 
 ## Working with Wordpress Posts
 
