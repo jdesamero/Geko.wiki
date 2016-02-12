@@ -100,7 +100,7 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 By adding the code above to the `Gloc_Thing_Manage` class, the table `##pfx##thing` will be created in the database if it doesn't exist. But first, the `Gloc_Thing_Manage` class has to be initialized when the web application first loads. This can be done a number of ways, but the most succinct way is by defining a parameter when calling the `$oBoot->config()` method in the [`index.php`](Standalone index.php) file.
 
-```
+```php
 <?php
 
 ...
