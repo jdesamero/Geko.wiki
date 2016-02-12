@@ -119,6 +119,6 @@ $oBoot->config( array(
 
 ## The Entity Class
 
-
+## Troubleshooting
 
 
