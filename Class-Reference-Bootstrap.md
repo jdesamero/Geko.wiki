@@ -245,15 +245,15 @@ The bootstrap class file is defined in `.../<project-folder>/public/library/Gloc
 | `logger` | Logger |
 | `path` | Path |
 | `load_ext` | Load Extensions |
-| `db` | Database |
-| `sess` | Session |
-| `match` | Match |
-| `router` | Router |
-| `router.file` | Router_Route_File |
-| `router.service` | Router_Route_Service |
-| `router.layout` | Router_Route_Layout |
-| `auth` | Zend_Auth |
-| `rounter.auth` | Router_Route_Auth_Auth |
+| `db` | `Geko_Db_*` |
+| `sess` | `Geko_App_Session` |
+| `match` | `*Match` |
+| `router` | `*Router` |
+| `router.file` | `*Router_Route_File` |
+| `router.service` | `*Router_Route_Service` |
+| `router.layout` | `*Router_Route_Layout` |
+| `auth` | `Zend_Auth` |
+| `rounter.auth` | `*Router_Route_Auth_Auth` |
 
 **Abbreviation Map:**
 
