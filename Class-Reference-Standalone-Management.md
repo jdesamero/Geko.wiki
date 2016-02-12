@@ -36,8 +36,6 @@ The Geko_App_Entity_Manage class is a singleton, and the instance of the object 
 ```php
 <?php
 
-<?php
-
 class Gloc_Bootstrap extends Geko_App_Bootstrap
 {
 	...
