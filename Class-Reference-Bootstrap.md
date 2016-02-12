@@ -39,7 +39,9 @@ So, to further clarify the example above, the existence of classes based on `foo
 
 ### Abbreviation Maps
 
-Abbreviation maps provide a way to shorten parameter names, which can aid in writing more concise code. Both Wordpress-based and standalone deployments will have it's own abbreviation map.
+Abbreviation maps provide a way to shorten parameter names, which can aid in writing more concise code and possibly save a whole bunch of typing. Both Wordpress-based and standalone deployments will have it's own abbreviation map.
+
+> **Tip:** The use of abbreviation maps is completely optional, so something like `foo.manage` will resolve accordingly to `Foo_Manage`, `Gloc_Foo_Manage`, etc.
 
 The abbreviation map can be manipulated at run time by calling the boostrap instance constructor and calling the `mergeAbbrMap()`. Simply provide an associative array with custom values, and those will be merged with the default map. Existing values will be replaced, so make sure you know what you're doing.
 
@@ -65,8 +67,6 @@ class Gloc_Bootstrap extends Geko_App_Bootstrap
 }
 
 ```
-
-> **Tip:** The use of abbreviation maps is completely optional, so something like `foo.manage` will resolve accordingly to `Foo_Manage`, `Gloc_Foo_Manage`, etc.
 
 ## Wordpress Deployment
 
