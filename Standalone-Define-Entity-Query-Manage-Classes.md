@@ -106,7 +106,6 @@ By adding the code above to the `Gloc_Thing_Manage` class, the table `##pfx##thi
 
 ```php
 <?php
-
 ...
 
 $oBoot->config( array(
