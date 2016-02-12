@@ -1,8 +1,26 @@
 [Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
 
+## Theory of Operation
+
+### Inflection of Configuration Array Members
+
+```php
+<?php
+
+...
+
+$oBoot->config( array(
+	...	
+	'foo.mng' => TRUE
+	
+) )->init()->run();
+
+```
+
+
 ## Wordpress Deployment
 
-Class hierarchy:
+**Class hierarchy:**
 
 ```
 Geko_Bootstrap
@@ -62,7 +80,7 @@ $oDb = $this->regGet( 'db' );
 ...
 ```
 
-Example
+**Example:**
 
 ```php
 <?php
@@ -153,7 +171,7 @@ Abbreviation Map
 
 ## Standalone Deployment
 
-Class hierarchy:
+**Class hierarchy:**
 
 ```
 Geko_Bootstrap
@@ -162,3 +180,5 @@ Geko_Bootstrap
 ```
 
 The bootstrap class file is defined in `.../<project-folder>/public/library/Gloc/Bootstrap.php`, which extends the `Geko_App_Bootstrap` base class. It is then invoked in the `.../<project-folder>/index.php` file.
+
+
