@@ -128,9 +128,9 @@ $oBoot->config( array(
 
 | `id` | `name` | `label` | `description` | `date_created` | `date_modified` |
 | --- |  --- |  --- |  --- |  --- |  --- | 
-| `1` |  `apple` | `Apple` | `I am a fruit.` |  |  |
-| `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` |  |  |
-| `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` |  |  |
+| `1` |  `apple` | `Apple` | `I am a fruit.` | `2016-02-04 10:36:29` | `2016-02-04 10:36:29` |
+| `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` | `2016-02-04 14:36:41` | `2016-02-04 14:36:41` |
+| `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
 ## The Entity Class
 
