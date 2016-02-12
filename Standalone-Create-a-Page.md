@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
+## Goal
+
+The goal of this tutorial is to...
+
 ## Create the Template Class File
 
 Create the following file: `.../<project-dir>/library/Tmpl/Thing.php`
