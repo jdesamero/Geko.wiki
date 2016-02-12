@@ -29,6 +29,12 @@ The components are then brought together, using an underscore (`_`), which resul
 
 If the class does not exist, it is then prefixed until a matching class is found. First, it starts with `Gloc_`, and then `Geko_Wp_` for a Wordpress deployment, and `Geko_App_` for a standalone deployment, and finally `Geko_`.
 
+* `Foo_Manage`
+* `Gloc_Foo_Manage`
+* `Geko_Wp_Foo_Manage` or `Geko_App_Foo_Manage` (depending on the deployment)
+* `Geko_Foo_Manage`
+* Finally, give up silently if no match is found
+
 ## Wordpress Deployment
 
 **Class hierarchy:**
