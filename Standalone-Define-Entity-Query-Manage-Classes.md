@@ -126,6 +126,10 @@ $oBoot->config( array(
 
 > **Important:** Please manually populate the database table with some dummy values before proceeding with the next series of actions.
 
+| `id` | `name` | `label` | `description` | `date_created` | `date_modified` |
+| --- |  --- |  --- |  --- |  --- |  --- | 
+| 1 |  `apple` | `Apple` | `I am a fruit.` |  |  |
+
 ## The Entity Class
 
 ## Troubleshooting
