@@ -1,6 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
-```
+```php
 <?php
 
 require_once( 'config.inc.php' );
