@@ -50,6 +50,20 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 {
 	
+}
+
+```
+
+## The Entity Manage Class
+
+The classes above don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class. The table schema is constructed by using a [[`Geko_Sql_Table`]] object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
+
+```php
+<?php
+
+class Gloc_Thing_Manage extends Geko_App_Entity_Manage
+{
+	
 	public function start() {
 		
 		parent::start();
@@ -81,10 +95,6 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 }
 
 ```
-
-## The Entity Manage Class
-
-
 
 ## The Entity Query Class
 
