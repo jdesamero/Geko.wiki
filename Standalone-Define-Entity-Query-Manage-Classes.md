@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
+## Goal
+
+The goal of this tutorial is to...
+
 ## Create Class Files
 
 Create the following files in `.../<project-name>/public/library/Gloc/`
