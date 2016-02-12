@@ -151,3 +151,5 @@ foreach ( $aCats as $oCat ) {
 
 ## Standalone Deployment
 
+Entity and query classes can be likened to the model/collection paradigm for MVC frameworks. It provides an object-oriented way of working with data, typically from (but not limited to) databases.
+
