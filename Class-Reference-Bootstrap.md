@@ -37,6 +37,8 @@ So, to further clarify the example above, the existence of classes based on `foo
 * `Geko_Foo_Manage`
 * Finally, give up silently if no match is found
 
+What if the class we want to initialize is something like `Gloc_FooBar_Manage`? The `FooBar` component should be lowercase/underscore inflected to `foo_bar`, so the key can be written as `foo_bar.mng`. The key for something like `Gloc_FooBa_BazQuux_Manage` would be written as `foo_bar.baz_quux.mng`.
+
 ### Abbreviation Maps
 
 Abbreviation maps provide a way to shorten parameter names, which can aid in writing more concise code and possibly save a whole bunch of typing. Both Wordpress-based and standalone deployments will have it's own abbreviation map.
