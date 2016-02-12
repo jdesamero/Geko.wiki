@@ -113,6 +113,7 @@ $oBoot->config( array(
 
 > **Warning:** If the database already exists and the database schema has been modified, then the database will not be automatically updated. You must either delete the database, or update the existing database table manually.
 
+
 > **Tip:** The `<db-prefix>` is defined in [[`config.inc.php`]].
 
 ## The Entity Query Class
