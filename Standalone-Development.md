@@ -12,8 +12,8 @@
 ## Basics
 
 * [Directory Structure](Standalone Directory Structure)
-	* [index.php](Standalone index.php)
 	* [config.inc.php](Standalone config.inc.php)
+	* [index.php](Standalone index.php)
 * [Flexadmin Widgets](Standalone Flexadmin Widgets)
 	* [Circle Tile Widget](Standalone Flexadmin Circle Tile Widget)
 	* [Dropdown Widget](Standalone Flexadmin Dropdown Widget)
