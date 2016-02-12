@@ -2,7 +2,11 @@
 
 ## Theory of Operation
 
+The Bootstrap class (`Geko_Bootstrap`), as the name suggests, is responsible for setting up the various components required to make the web site or application function. This applies to both Wordpress-based and standalone deployments.
+
 ### Inflection of Configuration Array Members
+
+Take the following example:
 
 ```php
 <?php
@@ -17,6 +21,7 @@ $oBoot->config( array(
 
 ```
 
+The string `foo.mng` is broken up into 2 individual components, `foo` and `mng`.
 
 ## Wordpress Deployment
 
