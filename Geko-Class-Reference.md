@@ -8,6 +8,7 @@
 * [Query Object Methods](Class Reference Query Object Methods)
 * [Service Class](Class Reference Service)
 * [HTML Element and Widget Classes](Class Reference HTML Element and Widget)
+* [SQL Query Builder Classes](Class Reference SQL Query Builder)
 
 ## Wordpress Only
 
