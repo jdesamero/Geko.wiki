@@ -56,7 +56,7 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 ## The Entity Manage Class
 
-The classes above don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class. The table schema is constructed by using a [[`Geko_Sql_Table`]] object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
+The classes above don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class (which is an instance of [[`Geko_App_Entity_Manage`]]. The table schema is constructed by using a [[`Geko_Sql_Table`]] object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
 
 ```php
 <?php
@@ -95,6 +95,21 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 }
 
 ```
+
+By adding the code above to the `Gloc_Thing_Manage` class, the table `<db-prefix>thing` will be created in the database if it doesn't exist. But first, the `Gloc_Thing_Manage` class has to be initialized when the web application first loads. This can be done a number of ways, but the most succinct way is by defining a parameter when calling the `$oBoot->config()` method in the [[`index.php`]] file.
+
+```
+<?php
+
+...
+
+$oBoot->config( array(
+	...	
+	'thing.mng' => TRUE
+) )->init()->run();
+
+```
+
 
 ## The Entity Query Class
 
