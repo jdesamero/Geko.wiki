@@ -123,6 +123,8 @@ $oBoot->config( array(
 
 ## The Entity Query Class
 
+> **Important:** Please manually populate the database table with some dummy values before proceeding with the next series of actions.
+
 ## The Entity Class
 
 ## Troubleshooting
