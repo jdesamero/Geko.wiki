@@ -21,7 +21,13 @@ $oBoot->config( array(
 
 ```
 
-The string `foo.mng` is broken up into 2 individual components, `foo` and `mng`.
+Inflection takes place if a configuration array member has a boolean `TRUE` value.
+
+In the example above, the key `foo.mng` is broken up into 2 individual components, `foo` and `mng`. The components are looked up in an abbreviation map to see if it can be expanded. In the case of `mng` it is expanded to `Manage`, and `foo`, which doesn't have a match is capitalized to `Foo`.
+
+The components are then brought together, using an underscore (`_`), which results into `Foo_Manage`. It is then checked to see if the `Foo_Manage` class exists, and if it does, `init()` is called on it, assuming it's a singleton class.
+
+If the class does not exist, it is then prefixed until a matching class is found. First, it starts with `Gloc_`, and then `Geko_Wp_` for a Wordpress deployment, and `Geko_App_` for a standalone deployment, and finally `Geko_`.
 
 ## Wordpress Deployment
 
