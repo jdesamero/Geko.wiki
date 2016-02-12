@@ -65,15 +65,17 @@ class Gloc_Bootstrap extends Geko_App_Bootstrap
 
 Another method to instantiate the manage class is via the `config()` method of the `Gloc_Bootstrap` class, which is called in the [`index.php`](Standalone index.php) file. This is the preferred method of instantiation.
 
-```
+```php
 <?php
 
 ...
 
 $oBoot->config( array(
 	...	
-	'thing.mng' => TRUE
+	'foo.mng' => TRUE
 	
 ) )->init()->run();
 
 ```
+
+> **Tip:** The `foo.mng` parameter above is inflected and ultimately resolves to `Gloc_Foo_Manage`. For more information see [Bootstrap Class: Inflection of Configuration Array Members](Class Reference Bootstrap#inflection-of-configuration-array-members).
