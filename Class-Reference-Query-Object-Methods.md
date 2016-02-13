@@ -98,6 +98,22 @@ Array (
 
 $aThings = new Gloc_Thing_Query();
 
+$sDefaultDelimiter = $aThings->implodeId();
+
+$sCustomDelimiter = $aThings->implodeThingType( ' | ' );
+
+```
+
+**Result:**
+
+```php
+<?php
+// value of $sDefaultDelimiter 
+1, 2, 3, 4
+
+// value of $sCustomDelimiter 
+fruit | meat | pastry | fruit
+
 ```
 
 ### `implode()` Method
