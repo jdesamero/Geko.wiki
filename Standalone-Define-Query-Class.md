@@ -93,4 +93,26 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 
 ```
 
+
+```php
+<?php
+...
+
+$aThing = new Gloc_Thing_Query( array(
+	'thing_type' => 'fruit'
+) );
+
+foreach ( ... ) {
+...
+
+```
+
+**Result:**
+
+```html
+1: apple - Apple<br />
+4: banana - Banana<br />
+```
+
+
 **Next:** Let's add more functionality to the [Entity Class](Standalone Define Entity Class).
