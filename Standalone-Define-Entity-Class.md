@@ -29,6 +29,24 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 
 ```
 
+Next, we now modify the `Gloc_Thing` class and define the `$_sEntityIdVarName` and `$_sEntitySlugVarName` properties. The values must match the parameter keys defined in `Gloc_Thing_Query::modifyQuery()`.
+
+```php
+<?php
+
+class Gloc_Thing extends Geko_App_Entity
+{
+	
+	protected $_sEntityIdVarName = 'id';
+	protected $_sEntitySlugVarName = 'name';
+	
+	
+}
+
+```
+
+We can now instantiate `Gloc_Thing` directly, and we can supply either an "id" or "slug". If the supplied argument is numeric, then it is treated as an "id" and supplied to the query, otherwise it is treated as a "slug".
+
 **Example:**
 
 ```php
