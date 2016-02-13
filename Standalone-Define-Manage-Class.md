@@ -18,7 +18,7 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 		$oSqlTable = new Geko_Sql_Table( $oDb );
 		$oSqlTable
-			->create( '##pfx##thing', 'ac' )
+			->create( '##pfx##thing', 't' )
 			->fieldBigInt( 'id', array( 'unsgnd', 'notnull', 'autoinc', 'prky' ) )
 			->fieldVarChar( 'name', array( 'size' => 256, 'unq' ) )
 			->fieldLongText( 'label' )
