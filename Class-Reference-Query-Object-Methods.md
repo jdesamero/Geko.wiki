@@ -27,7 +27,7 @@ For illustrative purposes, we'll be working with a hypothetical concrete instanc
 
 These methods are used to get data from the `Geko_Entity_Query` instance.
 
-### `gather*()` and `gather()` Methods
+### `gather*()` Methods
 
 **Example:**
 
@@ -47,7 +47,6 @@ $aTypes = $aItemTypes->gatherThingType();
 **Result:**
 
 ```
-
 // value of $aIds
 Array (
     [0] => 1
@@ -57,17 +56,17 @@ Array (
 )
 
 // value of $aTypes
-Array
-(
+Array (
     [0] => fruit
     [1] => meat
     [2] => pastry
     [3] => fruit
 )
-
 ```
 
+### `gather()` Method
 
+**Example:**
 
 ```php
 <?php
@@ -75,10 +74,20 @@ Array
 $aThings = new Gloc_Thing_Query();
 
 // This does the same thing as above
-$aIds = $aItemTypes->gather( '##Id##' ) );
+$aData = $aItemTypes->gather( '##Id##: ##Name## (##TypeThing##)' );
 
 ```
+**Result:**
 
+```
+// value of $aData
+Array (
+    [0] => 1: apple (fruit)
+    [1] => 2: beef_jerky (meat)
+    [2] => 3: cinnamon_rolls (pastry)
+    [3] => 4: banana (fruit)
+)
+```
 
 ### `implode()` Method
 
