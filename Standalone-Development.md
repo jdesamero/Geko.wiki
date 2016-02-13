@@ -7,9 +7,8 @@
 	* [Define Manage Class](Standalone Define Manage Class)
 	* [Define Query Class](Standalone Define Query Class)
 	* [Define Entity Class](Standalone Define Entity Class)
-* [Display a Form](Standalone Display a Form)
-* [Populate a Form](Standalone Populate a Form)
-* [Save Form via Ajax](Standalone Save Form via Ajax)
+* [Display and Populate a Form](Standalone Display and Populate a Form)
+* [Save Form Data via Ajax](Standalone Save Form Data via Ajax)
 * [Define Service Class](Standalone Define Service Class)
 
 ## Basics
