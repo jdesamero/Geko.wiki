@@ -1,5 +1,7 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
 
+## Add Dummy Data
+
 > **Important:** Please manually populate the database table with some dummy values before proceeding with the next series of actions.
 
 | `id` | `name` | `label` | `description` | `thing_type` | `date_created` | `date_modified` |
