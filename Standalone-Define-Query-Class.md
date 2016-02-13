@@ -90,25 +90,6 @@ public function modifyQuery( $oQuery, $aParams ) {
 
 Since we set the property `$_bUseManageQuery` as `TRUE`, this basically tells the class to use the `Geko_Sql_Table` defined in `Gloc_Thing_Manage` and create a `Geko_Sql_Select` out of it.
 
-> **Tip:** If `$_bUseManageQuery` is not defined, then `$oQuery` needs to be defined with the appropriate clauses.
->
-> ```php
-> <?php
-> ...
-> 
-> public function modifyQuery( $oQuery, $aParams ) {
-> 	
-> 	$oQuery = parent::modifyQuery( $oQuery, $aParams );
-> 	
-> 	// manipulate $oQuery here
-> 		...
-> 	
-> 	return $oQuery;
-> }
-> ...
-> 
-> ```
-
 ```php
 <?php
 
@@ -155,6 +136,31 @@ foreach ( ... ) {
 1: apple - Apple<br />
 4: banana - Banana<br />
 ```
+
+
+> **Tip:** If `$_bUseManageQuery` is not defined, then `$oQuery` needs to be defined with the appropriate clauses.
+>
+> ```php
+> <?php
+> ...
+> 
+> public function modifyQuery( $oQuery, $aParams ) {
+> 	
+> 	$oQuery = parent::modifyQuery( $oQuery, $aParams );
+> 	
+> 	$oQuery
+> 		->field( 't.id' )
+> 		->field( 't.name' )
+> 		->field( 't.label' )
+> 		...
+> 		->from( '##pfx##thing', 't' )
+> 	;
+> 	
+> 	return $oQuery;
+> }
+> ...
+> 
+> ```
 
 
 **Next:** Let's add more functionality to the [Entity Class](Standalone Define Entity Class).
