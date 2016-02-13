@@ -131,6 +131,8 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 >
 > ```
 
+For a more detailed explanation of the `modifyQuery()`method, please see the [Entity Query Methods Section](Class Reference Query Object Methods#modifyquery-method).
+
 **Example:**
 
 ```php
