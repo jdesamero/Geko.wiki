@@ -180,3 +180,6 @@ Implementing the `modifyQuery()` hook method allows us to manipulate the `Geko_S
 | `$oQuery` | `Geko_Sql_Select` (required) | SQL query object which we can manipulate |  |
 | `$aParams` | Array (required) | Associative array of parameters passed to the constructor of the `Geko_Entity_Query` object | `array( 'foo' => ... )` |
 
+The current state of `$oQuery` is determined when the `Geko_Entity_Query` object is first initialize. If the `$_bUseManageQuery` property is set to `TRUE`, the setup of `$oQuery` is derived from the `Geko_Sql_Table` defined in the corresponding `Geko_Entity_Manage` class.
+
+On the other hand, if the `$_bUseManageQuery` property is set to `FALSE` (which is default), then `$oQuery` is essentially empty and must be set up with the various "field", "from", "join", etc. clauses.
