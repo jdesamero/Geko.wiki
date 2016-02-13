@@ -12,18 +12,48 @@ Both Wordpress and Standalone Geko Framework development utilizes the entity que
 | &nbsp;&nbsp;&nbsp;`Geko_App_Entity_Query` | Standalone Sub-class | `.../geko_core/library/Geko/App/Entity/Query.php` |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*_Query` | Standalone Concrete Class | `.../<standalone-project-folder>/public/library/Gloc/*/Query.php` |
 
+## Hypothetical Scenario
+
+For illustrative purposes, we'll be working with a hypothetical concrete instance of `Gloc_Thing_Query` (this could either be Wordpress or Standalone, it doesn't matter). It will also have the following dummy data associated with it:
+
+| `id` | `name` | `label` | `description` | `thing_type` | `date_created` | `date_modified` |
+| --- |  --- |  --- |  --- |  --- |  --- | --- |
+| `1` |  `apple` | `Apple` | `I am a fruit.` | `fruit` | `2016-02-04 10:36:29` | `2016-02-04 10:36:29` |
+| `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` | `meat` | `2016-02-04 14:36:41` | `2016-02-04 14:36:41` |
+| `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
+| `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
+
 ## Accessor Methods
 
 These methods are used to get data from the `Geko_Entity_Query` instance.
 
-### `gather()` Method
+### `gather*()` and `gather()` Method
 
 ```php
 <?php
-echo '<br /><br />';
-$aItemTypes = new Geko_Wp_Form_ItemType_Query();
-var_dump( $aItemTypes->gather( '##Id##' ) );
+
+$aThings = new Gloc_Thing_Query();
+
+// "Id" is inflected to "id"
+$aIds = $aItemTypes->gatherId();
+
+// "ThingType" is inflected to "thing_type"
+$aTypes = $aItemTypes->gatherThingType();
+
 ```
+
+
+
+```php
+<?php
+
+$aThings = new Gloc_Thing_Query();
+
+// This does the same thing as above
+$aIds = $aItemTypes->gather( '##Id##' ) );
+
+```
+
 
 ### `implode()` Method
 
