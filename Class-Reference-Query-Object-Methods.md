@@ -29,7 +29,9 @@ These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `gather*()` Methods
 
-The `gather*()` methods allows us to obtain individual values from the entities in a query object and put them together into an array. The `Geko_Entity_Query` class overloads methods that begin with "gather". The trailing value (which must be camel-cased) is then checked for corresponding values in the entity. **(TO DO: see entity section)**
+The `gather*()` methods allows us to obtain individual values from the entities in a query object and put them together into an array. The `Geko_Entity_Query` class overloads methods that begin with "gather". The trailing value (which must be camel-cased) is then checked for corresponding values in the entity.
+
+For more information on how values are retrieved, please see the [Entity Object Methods Section](Class-Reference-Entity-Object-Methods#get-methods).
 
 **Example:**
 
