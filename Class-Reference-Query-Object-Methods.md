@@ -178,5 +178,5 @@ Implementing the `modifyQuery()` hook method allows us to manipulate the `Geko_S
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
 | `$oQuery` | `Geko_Sql_Select` (required) | SQL query object which we can manipulate |  |
-| `$aParams` | Array (required) | Parameters passed to the constructor of the `Geko_Entity_Query` object |  |
+| `$aParams` | Array (required) | Associative array of parameters passed to the constructor of the `Geko_Entity_Query` object | `array( 'foo' => ... )` |
 
