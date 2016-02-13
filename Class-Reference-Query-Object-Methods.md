@@ -131,7 +131,7 @@ fruit | meat | pastry | fruit
 
 ### `implode()` Method
 
-The `implode()` method is the counterpart of the `gather()` method.
+The `implode()` method is the counterpart of the `gather()` method, with the results being imploded into a string rather than being returned as an array.
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
