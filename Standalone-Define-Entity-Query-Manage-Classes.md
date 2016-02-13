@@ -132,6 +132,27 @@ $oBoot->config( array(
 | `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` | `2016-02-04 14:36:41` | `2016-02-04 14:36:41` |
 | `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
+[Create a Page](Standalone Create a Page)
+
+```php
+<?php
+
+class Tmpl_Thing extends Gloc_Layout
+{
+	
+	public function echoContent() {
+		
+		$aThing = new Gloc_Thing_Query();
+		
+		// with the dummy data above, the result is:
+		// 3
+		echo count( $aThing );
+	}
+
+}
+
+```
+
 ## The Entity Class
 
 ## Troubleshooting
