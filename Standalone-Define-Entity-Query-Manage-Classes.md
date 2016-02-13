@@ -58,11 +58,11 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 ```
 
-## The Entity Manage Class
+Now that the files are created, we're going to add functionality to each class to make them more useful. In their current form, the class files above will not do much.
 
-## The Entity Query Class
-
-## The Entity Class
+* [`Entity Manage Class`](Standalone Define Manage Class)
+* [`Entity Query Class`](Standalone Define Query Class)
+* [`Entity Class`](Standalone Define Entity Class)
 
 ## Troubleshooting
 
