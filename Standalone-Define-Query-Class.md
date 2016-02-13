@@ -69,7 +69,45 @@ foreach ( $aThing as $oThing ) {
 
 ## Customize the Query
 
-Let's now revisit the `Gloc_Thing_Query` class.
+Let's now revisit the `Gloc_Thing_Query` class and see what it actually does. An instance of `Geko_App_Entity_Query` has a [`Geko_Sql_Select`](Class Reference SQL Query Builder#geko_sql_select-class) property, which can be mutated by implementing the `modifyQuery()` method in `Gloc_Thing_Query`.
+
+```php
+<?php
+...
+
+public function modifyQuery( $oQuery, $aParams ) {
+	
+	$oQuery = parent::modifyQuery( $oQuery, $aParams );
+	
+	// manipulate $oQuery here
+		...
+	
+	return $oQuery;
+}
+...
+
+```
+
+Since we set the property `$_bUseManageQuery` as `TRUE`, this basically tells the class to use the `Geko_Sql_Table` defined in `Gloc_Thing_Manage` and create a `Geko_Sql_Select` out of it.
+
+> **Tip:** If `$_bUseManageQuery` is not defined, then `$oQuery` needs to be defined with the appropriate clauses.
+>
+> ```php
+<?php
+...
+
+public function modifyQuery( $oQuery, $aParams ) {
+	
+	$oQuery = parent::modifyQuery( $oQuery, $aParams );
+	
+	// manipulate $oQuery here
+		...
+	
+	return $oQuery;
+}
+...
+
+```
 
 ```php
 <?php
