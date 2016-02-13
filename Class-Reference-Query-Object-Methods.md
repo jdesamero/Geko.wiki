@@ -2,6 +2,8 @@
 
 ## Class Hierarchy
 
+Both Wordpress and Standalone Geko Framework development utilizes the entity query classes `Geko_Wp_Entity_Query` and `Geko_App_Entity_Query` respectively, which both ultimately inherits from `Geko_Entity_Query`.
+
 | Class | Description | Path |
 | --- | --- | --- |
 | `Geko_Entity_Query` | Super Class | `.../geko_core/library/Geko/Entity/Query.php` |
