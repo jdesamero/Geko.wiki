@@ -80,3 +80,4 @@ Finally, we add some minor modifications to the [`Entity Class`](Standalone Defi
 
 
 | **Prev:** [Create a Page](Standalone Create a Page) | **Next:** [Define Manage Class](Standalone Define Manage Class) |
+| --- | --- |
