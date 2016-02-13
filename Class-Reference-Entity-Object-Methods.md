@@ -29,15 +29,42 @@ These methods are used to get data from the Geko_Entity_Query instance.
 
 ### `get*()` Methods
 
+**Example:**
+
 ```php
 <?php
 
-$oEntity->getSomething();
-$oEntity->getTheSomething();
+// supplying "beef_jerky" to the constructor below will yield the same results
+$oMeat = new Gloc_Thing( 2 );
+
+$iId = $oMeat->getId();
+$sLabel = $oMeat->getLabel();
+$sType = $oMeat->getThingType();
+
+```
+
+**Result:**
+
+```
+// value of $iId
+2
+
+// value of $sLabel
+Beef Jerky
+
+// value of $sType
+meat
+```
+
+
+```php
+<?php
+
 $oEntity->getDateTimeCreated( 'Y-m-d' );
 $oEntity->getDateTimeSomeOther( 'Y-m-d' );
 
 ```
+
 
 ### `echo*()` Methods
 
