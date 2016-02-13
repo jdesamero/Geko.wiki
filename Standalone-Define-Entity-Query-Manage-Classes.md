@@ -9,7 +9,7 @@ Let's create a hypothetical entity called "Thing". We would define the following
 | Class | Super Class | Description |
 | --- | --- | --- |
 | `Gloc_Thing` | `Geko_App_Entity` | We can think of this as a "model", containing data fields and attributes. |
-| `Gloc_Thing_Query` | This is a collection of models, which implements `Iterator`, `ArrayAccess`, and `Countable`, so this can be treated like an array.
+| `Gloc_Thing_Query` | `Geko_App_Entity_Query` | This is a collection of models, which implements `Iterator`, `ArrayAccess`, and `Countable`, so this can be treated like an array.
 | `Gloc_Thing_Manage` | `Geko_App_Entity_Manage` | This is a singleton class, responsible for initializing the table schema |
 
 ## Create Class Files
