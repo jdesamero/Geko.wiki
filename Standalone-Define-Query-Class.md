@@ -13,6 +13,8 @@
 
 Once we have some dummy data in place, we should be able to work with the query class. To test it, we'll use it within a [layout class](Standalone Create a Page). As mentioned in an earlier section, the query object can be treated as an array, as it implements `Iterator`, `ArrayAccess`, and `Countable`.
 
+## Get the Number of Retrieved Entities
+
 Let's keep it simple and obtain the number of entities retrieved.
 
 ```php
