@@ -95,6 +95,12 @@ Array (
 
 ### `implode*()` Methods
 
+The `implode*()` methods are essentially a counterpart of the `gather*()` methods, but instead of returning an array, the results are imploded into a string. It takes an optional string argument which is the delimiter of the imploded string.
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$sDelimiter` | String (optional) | Delimiter used to implode results. If not specified, the default delimiter is a comma followed by space (`, `). | ` | `, ` : `, etc. (any string really) |
+
 **Example:**
 
 ```php
