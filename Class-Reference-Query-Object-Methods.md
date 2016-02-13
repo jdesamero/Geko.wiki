@@ -89,21 +89,44 @@ Array (
 )
 ```
 
-### `implode()` Method
+### `implode*()` Methods
+
+**Example:**
 
 ```php
 <?php
 
-$aPosts = new Geko_Wp_Post_Query( ... );
-
-// outputs "1, 2, 3 ..."
-echo $aPosts->implode( '##Id##' );
-
-// change delimiter to something else, like " | "
-// outputs "1 | 2 | 3 ..."
-echo $aPosts->implode( array( '##Id##', ' | ' ) );
-
-// Work with multiple fields
-echo $aPosts->implode( array( '<a href="##Url##">##Title##</a>', ' | ' ) );
+$aThings = new Gloc_Thing_Query();
 
 ```
+
+### `implode()` Method
+
+**Example:**
+
+```php
+<?php
+
+$aThings = new Gloc_Thing_Query();
+
+$sDefaultDelimiter = $aThings->implode( '##Id##' );
+
+$sCustomDelimiter = $aThings->implode( array( '##Id##', ' | ' ) );
+
+$sComplexImploded = $aThings->implode( array( '<span class="##ThingType##">##Label##</span>', ' | ' ) );
+
+```
+
+**Result:**
+
+```
+// value of $sDefaultDelimiter
+1, 2, 3, 4
+
+// value of $sCustomDelimiter
+1 | 2 | 3 | 4
+
+// value of $sComplexImploded 
+<span class="fruit">Apple</span> | <span class="meat">Beef Jerky</span> | <span class="pastry">Cinnamon Rolls</span> | <span class="fruit">Banana</span>
+
+```php
