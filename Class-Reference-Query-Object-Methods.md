@@ -6,7 +6,7 @@
 | --- | --- |
 | `Geko_Entity_Query` | `.../geko_core/library/Geko/Entity/Query.php` |
 | &nbsp;&nbsp;&nbsp;`Geko_Wp_Entity_Query` | `.../geko_core/library/Geko/Wp/Entity/Query.php` |
-
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*_Query` | `.../<wordpress-theme-folder>/includes/library/Gloc/*/Query.php` |
 
 ## Accessor Methods
 
