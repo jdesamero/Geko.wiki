@@ -23,6 +23,7 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 			->fieldVarChar( 'name', array( 'size' => 256, 'unq' ) )
 			->fieldLongText( 'label' )
 			->fieldLongText( 'description' )
+			->fieldVarChar( 'thing_type', array( 'size' => 255 ) )
 			->fieldDateTime( 'date_created' )
 			->fieldDateTime( 'date_modified' )
 		;
