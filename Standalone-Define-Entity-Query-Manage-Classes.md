@@ -2,7 +2,7 @@
 
 ## Goal
 
-The goal of this tutorial is to understand the relationship between Entity, Entity Query, and Entity Manage classes. These classes provide a consistent, object-oriented way to work with data, resulting in code that is cleaner and easy to maintain.
+The goal of this tutorial is to understand the relationship between Entity, Entity Query, and Entity Manage classes, which all work in concert with each other. These classes provide a consistent, object-oriented way to work with data, resulting in code that is cleaner and easy to maintain.
 
 Let's create a hypothetical entity called "Thing". We would define the following classes:
 
@@ -68,9 +68,9 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 Now that the files are created, we're going to add functionality to each class to make them more useful. In their current form, the class files above will not do much.
 
-* [`Entity Manage Class`](Standalone Define Manage Class)
-* [`Entity Query Class`](Standalone Define Query Class)
-* [`Entity Class`](Standalone Define Entity Class)
+1. [`Entity Manage Class`](Standalone Define Manage Class)
+2. [`Entity Query Class`](Standalone Define Query Class)
+3. [`Entity Class`](Standalone Define Entity Class)
 
 ## Troubleshooting
 
