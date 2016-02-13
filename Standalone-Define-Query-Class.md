@@ -9,7 +9,9 @@
 | `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 | `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
-[Create a Page](Standalone Create a Page)
+Once we have some dummy data in place, we should be able to work with the query class. To test it, we'll use it within a [layout class](Standalone Create a Page). As mentioned in an earlier section, the query object can be treated as an array, as it implements `Iterator`, `ArrayAccess`, and `Countable`.
+
+Let's keep it simple and obtain the number of entities retrieved.
 
 ```php
 <?php
@@ -22,13 +24,17 @@ class Tmpl_Thing extends Gloc_Layout
 		$aThing = new Gloc_Thing_Query();
 		
 		// with the dummy data above, the result is:
-		// 3
+		// 4
 		echo count( $aThing );
 	}
 
 }
 
 ```
+
+We can then iterate the query object which then yields the individual entities. Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. More on that on the next section.
+
+**Example:**
 
 ```php
 <?php
@@ -37,17 +43,21 @@ class Tmpl_Thing extends Gloc_Layout
 $aThing = new Gloc_Thing_Query();
 
 foreach ( $aThing as $oThing ) {
-	printf( '%s - %s<br />', $oThing->getName(), $oThing->getLabel() );			
+	printf( '%d: %s - %s<br />', $oThing->getId(), $oThing->getName(), $oThing->getLabel() );
 }
 
 ...
 ```
 
+**Result:**
 
 ```html
-apple - Apple<br />
-beef_jerky - Beef Jerky<br />
-cinnamon_rolls - Cinnamon Rolls<br />
+1: apple - Apple<br />
+2: beef_jerky - Beef Jerky<br />
+3: cinnamon_rolls - Cinnamon Rolls<br />
+4: banana - Banana<br />
 ```
+
+
 
 **Next:** Let's add more functionality to the [Entity Class](Standalone Define Entity Class).
