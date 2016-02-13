@@ -93,21 +93,21 @@ Since we set the property `$_bUseManageQuery` as `TRUE`, this basically tells th
 > **Tip:** If `$_bUseManageQuery` is not defined, then `$oQuery` needs to be defined with the appropriate clauses.
 >
 > ```php
-<?php
-...
-
-public function modifyQuery( $oQuery, $aParams ) {
-	
-	$oQuery = parent::modifyQuery( $oQuery, $aParams );
-	
-	// manipulate $oQuery here
-		...
-	
-	return $oQuery;
-}
-...
-
-```
+> <?php
+> ...
+> 
+> public function modifyQuery( $oQuery, $aParams ) {
+> 	
+> 	$oQuery = parent::modifyQuery( $oQuery, $aParams );
+> 	
+> 	// manipulate $oQuery here
+> 		...
+> 	
+> 	return $oQuery;
+> }
+> ...
+> 
+> ```
 
 ```php
 <?php
