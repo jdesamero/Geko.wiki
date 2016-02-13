@@ -12,6 +12,41 @@ The goal of the Geko SQL Query builder classes is to provide an object oriented 
 
 ## `Geko_Sql_Select` Class
 
+**Example:**
+
+```php
+<?php
+
+SELECT			t.id,
+				t.name,
+				t.label,
+				t.description,
+				t.thing_type,
+				t.date_created,
+				t.date_modified
+
+FROM			someapp_thing AS t
+
+WHERE			(t.thing_type = 'fruit') 
+
+```
+
+**Result:**
+
+```sql
+SELECT			t.id,
+				t.name,
+				t.label,
+				t.description,
+				t.thing_type,
+				t.date_created,
+				t.date_modified
+
+FROM			someapp_thing AS t
+
+WHERE			(t.thing_type = 'fruit') 
+```
+
 ## `Geko_Sql_Table` Class
 
 **Example:**
