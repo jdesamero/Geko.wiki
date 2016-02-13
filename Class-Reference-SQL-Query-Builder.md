@@ -14,5 +14,44 @@ The goal of the Geko SQL Query builder classes is to provide an object oriented 
 
 ## `Geko_Sql_Table` Class
 
+**Example:**
+
+```php
+<?php
+...
+
+$oSqlTable = new Geko_Sql_Table( $oDb );
+$oSqlTable
+	->create( '##pfx##thing', 't' )
+	->fieldBigInt( 'id', array( 'unsgnd', 'notnull', 'autoinc', 'prky' ) )
+	->fieldVarChar( 'name', array( 'size' => 256, 'unq' ) )
+	->fieldLongText( 'label' )
+	->fieldLongText( 'description' )
+	->fieldVarChar( 'thing_type', array( 'size' => 255 ) )
+	->fieldDateTime( 'date_created' )
+	->fieldDateTime( 'date_modified' )
+;
+
+echo strval( $oSqlTable );
+
+```
+
+**Result:**
+
+```sql
+CREATE TABLE ne_thing (
+	id			BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	name			VARCHAR(255),
+	label			LONGTEXT,
+	description		LONGTEXT,
+	thing_type		VARCHAR(255),
+	date_created		DATETIME,
+	date_modified		DATETIME,
+	PRIMARY KEY(id),
+	UNIQUE KEY name(name)
+);
+
+```
+
 ## `Geko_Sql_Delete` Class
 
