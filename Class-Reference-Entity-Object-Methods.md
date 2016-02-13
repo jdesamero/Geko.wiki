@@ -23,7 +23,11 @@ For illustrative purposes, we'll be working with a hypothetical `Gloc_Thing` ent
 | `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 | `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
-## `get*()` Methods
+## Accessor Methods
+
+These methods are used to get data from the Geko_Entity_Query instance.
+
+### `get*()` Methods
 
 ```php
 <?php
@@ -35,7 +39,7 @@ $oEntity->getDateTimeSomeOther( 'Y-m-d' );
 
 ```
 
-## `echo*()` Methods
+### `echo*()` Methods
 
 ```php
 <?php
@@ -45,14 +49,22 @@ $oEntity->echoTheSomething();
 
 ```
 
-
 ## Wordpress Specific Methods
+
+### `inCategory()` Method
 
 ```php
 <?php
 
 $oPost->inCategory( 'some-slug' );
 $oPost->inCategory( array( 'some-slug', 'other-slug' ) );
+
+```
+
+### `getCategories()` Method
+
+```php
+<?php
 
 $oPost->getCategories();
 
