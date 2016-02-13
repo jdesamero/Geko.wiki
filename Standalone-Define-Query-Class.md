@@ -32,6 +32,8 @@ class Tmpl_Thing extends Gloc_Layout
 
 ```
 
+## Iterate the Query Entities
+
 We can then iterate the query object which then yields the individual entities.
 
 > **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. More on that on the next section.
