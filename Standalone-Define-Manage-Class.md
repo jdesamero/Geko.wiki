@@ -1,6 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
 
-The classes above don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class (which is an instance of [`Geko_App_Entity_Manage`](Class Reference Standalone Management). The table schema is constructed by using a [`Geko_Sql_Table`](Class Reference SQL Query Builder#geko_sql_table-class) object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
+The classes defined in the previous section don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class (which is an instance of [`Geko_App_Entity_Manage`](Class Reference Standalone Management). The table schema is constructed by using a [`Geko_Sql_Table`](Class Reference SQL Query Builder#geko_sql_table-class) object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
 
 ```php
 <?php
