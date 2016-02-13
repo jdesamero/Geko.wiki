@@ -129,4 +129,4 @@ $sComplexImploded = $aThings->implode( array( '<span class="##ThingType##">##Lab
 // value of $sComplexImploded 
 <span class="fruit">Apple</span> | <span class="meat">Beef Jerky</span> | <span class="pastry">Cinnamon Rolls</span> | <span class="fruit">Banana</span>
 
-```php
+```
