@@ -106,8 +106,7 @@ $sCustomDelimiter = $aThings->implodeThingType( ' | ' );
 
 **Result:**
 
-```php
-<?php
+```
 // value of $sDefaultDelimiter 
 1, 2, 3, 4
 
