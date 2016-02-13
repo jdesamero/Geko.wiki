@@ -2,11 +2,12 @@
 
 > **Important:** Please manually populate the database table with some dummy values before proceeding with the next series of actions.
 
-| `id` | `name` | `label` | `description` | `date_created` | `date_modified` |
-| --- |  --- |  --- |  --- |  --- |  --- | 
-| `1` |  `apple` | `Apple` | `I am a fruit.` | `2016-02-04 10:36:29` | `2016-02-04 10:36:29` |
-| `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` | `2016-02-04 14:36:41` | `2016-02-04 14:36:41` |
-| `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
+| `id` | `name` | `label` | `description` | `thing_type` | `date_created` | `date_modified` |
+| --- |  --- |  --- |  --- |  --- |  --- | --- |
+| `1` |  `apple` | `Apple` | `I am a fruit.` | `fruit` | `2016-02-04 10:36:29` | `2016-02-04 10:36:29` |
+| `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` | `meat` | `2016-02-04 14:36:41` | `2016-02-04 14:36:41` |
+| `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
+| `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
 [Create a Page](Standalone Create a Page)
 
