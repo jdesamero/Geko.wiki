@@ -48,3 +48,5 @@ apple - Apple<br />
 beef_jerky - Beef Jerky<br />
 cinnamon_rolls - Cinnamon Rolls<br />
 ```
+
+**Next:** Let's add more functionality to the [Entity Class](Standalone Define Entity Class).
