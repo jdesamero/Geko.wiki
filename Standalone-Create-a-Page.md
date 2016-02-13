@@ -86,3 +86,5 @@ $oBoot->config( array(
 ) )->init()->run();
 
 ```
+
+**Next**: [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
