@@ -174,5 +174,6 @@ foreach ( ... ) {
 > 
 > ```
 
-
-**Next:** Let's add more functionality to the [Entity Class](Standalone Define Entity Class).
+| Previous Topic | Next Topic |
+| :---: | :---: |
+| [Define Manage Class](Standalone Define Manage Class) | [Define Entity Class](Standalone Define Entity Class) |
