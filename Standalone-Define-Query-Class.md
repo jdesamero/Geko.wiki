@@ -15,7 +15,7 @@ Once we have some dummy data in place, we should be able to work with the query 
 
 ## Get the Number of Retrieved Entities
 
-Let's keep it simple and obtain the number of entities retrieved.
+The next step is to create an instance of `Gloc_Thing_Query`. Let's keep it simple and obtain the number of entities retrieved by using the `count()` function.
 
 ```php
 <?php
