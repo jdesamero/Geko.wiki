@@ -70,6 +70,10 @@ Array (
 
 The `gather()` method is a concrete method that takes a string argument that can contain placeholders. A valid placeholder will have two hashes (`#`) on both ends (e.g. `##Id##` or `##ThingType##`). The placeholders in the string are evaluated an the results are gathered into an array.
 
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$sOutputFormat` | String (required) | A string containing valid placeholders. | ` | `##Id##: ##Name## (##TypeThing##)` |
+
 **Example:**
 
 ```php
