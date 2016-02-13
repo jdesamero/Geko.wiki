@@ -96,6 +96,8 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 ```
 
 
+**Example:**
+
 ```php
 <?php
 ...
