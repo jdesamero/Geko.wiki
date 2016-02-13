@@ -103,7 +103,7 @@ The `implode*()` methods are essentially a counterpart of the `gather*()` method
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$sDelimiter` | String (optional) | Delimiter used to implode results. If not specified, the default delimiter is a comma followed by space (`, `). | ` | `, ` : `, etc. (any string really) |
+| `$sDelimiter` | String (optional) | Delimiter used to implode results. If not specified, the default delimiter is a comma followed by space (`, `). | ` | `, ` : `, etc. |
 
 **Example:**
 
@@ -130,6 +130,13 @@ fruit | meat | pastry | fruit
 ```
 
 ### `implode()` Method
+
+The `implode()` method is the counterpart of the `gather()` method.
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$mFormat` | String or Array (required) | At a minimum, a string with valid placeholders must be specified. To specify a custom delimiter, you need to provide an array with two elements: `array( $sPlaceholder, $sDelimiter )` | '##Id##' or `array( '##Id##', ' | ' )` |
+
 
 **Example:**
 
