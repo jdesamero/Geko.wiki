@@ -61,3 +61,5 @@ $oBoot->config( array(
 <!--- -->
 
 > **Tip:** The `##pfx##` value used in the database table name is a placeholder that is automatically replaced by the `GEKO_DB_TABLE_PREFIX` constant, defined in [`config.inc.php`](Standalone config.inc.php). So say the value of the prefix constant is `someapp_`, then the full table name above will be `someapp_thing`.
+
+**Next:** Let's add more functionality to the [Entity Query Class](Standalone Define Query Class).
