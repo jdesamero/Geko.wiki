@@ -82,7 +82,7 @@ public function modifyQuery( $oQuery, $aParams ) {
 	$oQuery = parent::modifyQuery( $oQuery, $aParams );
 	
 	// manipulate $oQuery here
-		...
+	...
 	
 	return $oQuery;
 }
@@ -95,7 +95,6 @@ Since we set the property `$_bUseManageQuery` as `TRUE`, this basically tells th
 ```php
 <?php
 
-//
 class Gloc_Thing_Query extends Geko_App_Entity_Query
 {
 	
