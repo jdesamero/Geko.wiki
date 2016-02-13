@@ -87,6 +87,8 @@ $oBoot->config( array(
 
 ```
 
+<center>
 | Next Topic |
 | :---: |
 | [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes) |
+</center>
