@@ -39,17 +39,18 @@ echo strval( $oSqlTable );
 **Result:**
 
 ```sql
-CREATE TABLE ne_thing (
-	id			BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
-	name			VARCHAR(255),
-	label			LONGTEXT,
-	description		LONGTEXT,
-	thing_type		VARCHAR(255),
+CREATE TABLE someapp_thing (
+	id					BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	name				VARCHAR(255),
+	label				LONGTEXT,
+	description			LONGTEXT,
+	thing_type			VARCHAR(255),
 	date_created		DATETIME,
 	date_modified		DATETIME,
 	PRIMARY KEY(id),
 	UNIQUE KEY name(name)
 );
+
 
 ```
 
