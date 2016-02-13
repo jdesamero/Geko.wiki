@@ -81,6 +81,8 @@ printf(
 2: beef_jerky - Beef Jerky<br />
 ```
 
-| Previous Topic | Next Topic |
-| :---: | :---: |
-| [Define Query Class](Standalone Define Query Class) | [Display a Form](Standalone Display a Form) |
+<table><tr><td>
+<b>Previous Topic:</b> [[Define Query Class|Standalone Define Query Class]]
+</td><td>
+<b>Next Topic:</b> [[Display a Form|Standalone Display a Form]]
+</td></tr></table>
