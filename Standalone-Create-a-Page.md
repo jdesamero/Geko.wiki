@@ -13,11 +13,9 @@ Enter the following code in the file above:
 ```php
 <?php
 
-//
 class Tmpl_Thing extends Gloc_Layout
 {
-		
-	//
+	
 	public function echoContent() {
 		
 		?>
