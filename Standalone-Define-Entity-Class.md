@@ -80,3 +80,7 @@ printf(
 3: cinnamon_rolls - Cinnamon Rolls<br />
 2: beef_jerky - Beef Jerky<br />
 ```
+
+| Previous Topic | Next Topic |
+| :---: | :---: |
+| [Define Query Class](Standalone Define Query Class) | [Display a Form](Standalone Display a Form) |
