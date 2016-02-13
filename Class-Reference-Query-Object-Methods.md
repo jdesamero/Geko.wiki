@@ -2,13 +2,13 @@
 
 ## Class Hierarchy
 
-| Class | Path |
-| --- | --- |
-| `Geko_Entity_Query` | `.../geko_core/library/Geko/Entity/Query.php` |
-| &nbsp;&nbsp;&nbsp;`Geko_Wp_Entity_Query` | `.../geko_core/library/Geko/Wp/Entity/Query.php` |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*_Query` | `.../<wordpress-theme-folder>/includes/library/Gloc/*/Query.php` |
-| &nbsp;&nbsp;&nbsp;`Geko_App_Entity_Query` | `.../geko_core/library/Geko/App/Entity/Query.php` |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*_Query` | `.../<standalone-project-folder>/public/library/Gloc/*/Query.php` |
+| Class | Description | Path |
+| --- | --- | --- |
+| `Geko_Entity_Query` | Super Class | `.../geko_core/library/Geko/Entity/Query.php` |
+| &nbsp;&nbsp;&nbsp;`Geko_Wp_Entity_Query` | Wordpress Sub-class | `.../geko_core/library/Geko/Wp/Entity/Query.php` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*_Query` | Wordpress Concrete Class | `.../<wordpress-theme-folder>/includes/library/Gloc/*/Query.php` |
+| &nbsp;&nbsp;&nbsp;`Geko_App_Entity_Query` | Standalone Sub-class | `.../geko_core/library/Geko/App/Entity/Query.php` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*_Query` | Standalone Concrete Class | `.../<standalone-project-folder>/public/library/Gloc/*/Query.php` |
 
 ## Accessor Methods
 
