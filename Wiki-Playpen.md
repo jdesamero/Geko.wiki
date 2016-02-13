@@ -2,7 +2,24 @@
 
 <!--- -->
 
-> You must replace `meowmeowmeow` with your personal API key.
+> This is the next line. There is code below:
+>
+> ```php
+> <?php
+> ...
+> 
+> echo 'This is a test';
+>
+> ```
+> 
+
+<table><tr><td>
+<b>Previous Topic:</b> [[Define Entity/Query/Manage Classes|Standalone Define Entity Query Manage Classes]]
+</td><td>
+<b>Next Topic:</b> [[Define Query Class|Standalone Define Query Class]]
+</td></tr></table>
+
+
 
 This is a test
 ~~TODAY~~
