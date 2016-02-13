@@ -29,6 +29,8 @@ These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `gather*()` and `gather()` Methods
 
+**Example:**
+
 ```php
 <?php
 
@@ -39,6 +41,29 @@ $aIds = $aItemTypes->gatherId();
 
 // "ThingType" is inflected to "thing_type"
 $aTypes = $aItemTypes->gatherThingType();
+
+```
+
+**Result:**
+
+```
+
+// value of $aIds
+Array (
+    [0] => 1
+    [1] => 2
+    [2] => 3
+    [3] => 4
+)
+
+// value of $aTypes
+Array
+(
+    [0] => fruit
+    [1] => meat
+    [2] => pastry
+    [3] => fruit
+)
 
 ```
 
