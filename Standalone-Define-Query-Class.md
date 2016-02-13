@@ -50,6 +50,7 @@ foreach ( $aThing as $oThing ) {
 		$oThing->getName(),
 		$oThing->getLabel()
 	);
+	
 }
 
 ...
@@ -64,6 +65,32 @@ foreach ( $aThing as $oThing ) {
 4: banana - Banana<br />
 ```
 
+## Customize the Query
 
+Let's now revisit the `Gloc_Thing_Query` class.
+
+```php
+<?php
+
+//
+class Gloc_Thing_Query extends Geko_App_Entity_Query
+{
+	
+	protected $_bUseManageQuery = TRUE;
+	
+	public function modifyQuery( $oQuery, $aParams ) {
+		
+		$oQuery = parent::modifyQuery( $oQuery, $aParams );
+		
+		if ( $sThingCat = trim( $aParams[ 'thing_type' ] ) ) {
+			$oQuery->where( 't.thing_type = ?', $sThingCat );			
+		}
+		
+		return $oQuery;
+	}
+	
+}
+
+```
 
 **Next:** Let's add more functionality to the [Entity Class](Standalone Define Entity Class).
