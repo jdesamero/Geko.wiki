@@ -10,13 +10,14 @@ The goal of the Geko SQL Query builder classes is to provide an object oriented 
 | `Geko_Sql_Select` | Generates `SELECT` statements |
 | `Geko_Sql_Table` | Generates `CREATE TABLE` statements |
 
+> **Note:** For the examples below, it is assumed that the value of constant `GEKO_DB_TABLE_PREFIX` is `someapp_`.
+
 ## `Geko_Sql_Select` Class
 
 **Example:**
 
 ```php
 <?php
-
 ...
 
 $sThingType = 'fruit';
