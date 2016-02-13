@@ -153,6 +153,26 @@ class Tmpl_Thing extends Gloc_Layout
 
 ```
 
+```php
+<?php
+...
+
+$aThing = new Gloc_Thing_Query();
+
+foreach ( $aThing as $oThing ) {
+	printf( '%s - %s<br />', $oThing->getName(), $oThing->getLabel() );			
+}
+
+...
+```
+
+
+```html
+apple - Apple<br />
+beef_jerky - Beef Jerky<br />
+cinnamon_rolls - Cinnamon Rolls<br />
+```
+
 ## The Entity Class
 
 ## Troubleshooting
