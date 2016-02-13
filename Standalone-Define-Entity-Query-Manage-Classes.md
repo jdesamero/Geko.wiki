@@ -83,8 +83,8 @@ Finally, we add some minor modifications to the [`Entity Class`](Standalone Defi
 | [Create a Page](Standalone Create a Page) | [Define Manage Class](Standalone Define Manage Class) |
 
 
-<table><tr><td>
-**Previous Topic:** [[Create a Page|Standalone Create a Page]]
+<table width="100%"><tr><td>
+<b>Previous Topic:</b> [[Create a Page|Standalone Create a Page]]
 </td><td>
-**Next Topic:** [[Define Manage Class|Standalone Define Manage Class]]
+<b>Next Topic:</b> [[Define Manage Class|Standalone Define Manage Class]]
 </td></tr></table>
