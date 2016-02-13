@@ -68,9 +68,11 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 Now that the files are created, we're going to add functionality to each class to make them more useful. In their current form, the class files above will not do much.
 
-1. [`Entity Manage Class`](Standalone Define Manage Class)
-2. [`Entity Query Class`](Standalone Define Query Class)
-3. [`Entity Class`](Standalone Define Entity Class)
+First, we need to define the table schema in [`Entity Manage Class`](Standalone Define Manage Class). Once defined, this will instantiate the table if it doesn't exist. The defined table schema also provides a default query object that is used in the `Entity Query Class`.
+
+Next, as useful the default query object is, it needs to be be further customized in the [`Entity Query Class`](Standalone Define Query Class) so that query parameters can be passed to it.
+
+Finally, we add some minor modifications to the [`Entity Class`](Standalone Define Entity Class), so that we can access individual entities directly (e.g. by id), without having to use the `Entity Query Class`.
 
 ## Troubleshooting
 
