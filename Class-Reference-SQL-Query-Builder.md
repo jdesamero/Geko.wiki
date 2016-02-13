@@ -66,6 +66,8 @@ WHERE			(t.thing_type = 'fruit')
 <?php
 ...
 
+$oDb = Geko_App::get( 'db' );
+
 $oSqlTable = new Geko_Sql_Table( $oDb );
 $oSqlTable
 	->create( '##pfx##thing', 't' )
@@ -97,7 +99,38 @@ CREATE TABLE someapp_thing (
 	UNIQUE KEY name(name)
 );
 
+```
 
+
+### The `getSelect()` Method
+
+The `getSelect()` method can be called on a `Geko_Sql_Table` object, which in turn yields `Geko_Sql_Select` object.
+
+**Example:**
+
+```php
+<?php
+...
+
+$oSqlTable = new Geko_Sql_Table( $oDb );
+...
+
+$oQuery = $oSqlTable->getSelect();
+
+```
+
+**Result:**
+
+```sql
+SELECT			t.id,
+				t.name,
+				t.label,
+				t.description,
+				t.thing_type,
+				t.date_created,
+				t.date_modified
+				
+FROM			someapp_thing AS t
 ```
 
 ## `Geko_Sql_Delete` Class
