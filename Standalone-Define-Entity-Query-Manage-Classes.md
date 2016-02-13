@@ -78,6 +78,6 @@ Finally, we add some minor modifications to the [`Entity Class`](Standalone Defi
 
 (Content to come...)
 
-|  |  |
+| Previous Topic | Next Topic |
 | --- | --- |
-| **Prev:** [Create a Page](Standalone Create a Page) | **Next:** [Define Manage Class](Standalone Define Manage Class) |
+| [Create a Page](Standalone Create a Page) | [Define Manage Class](Standalone Define Manage Class) |
