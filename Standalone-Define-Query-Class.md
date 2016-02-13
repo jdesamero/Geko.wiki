@@ -133,14 +133,21 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 
 For a more detailed explanation of the `modifyQuery()`method, please see the [Entity Query Methods Section](Class Reference Query Object Methods#modifyquery-method).
 
+## Supply Parameters to the Constructor
+
+After setting up the query above, we can now supply parameters to the constructor that will allow us to filter results based on `thing_type`.
+
 **Example:**
 
 ```php
 <?php
 ...
 
+// can be "meat" or "pastry" as well
+$sThingType = 'fruit';
+
 $aThing = new Gloc_Thing_Query( array(
-	'thing_type' => 'fruit'
+	'thing_type' => $sThingType
 ) );
 
 foreach ( ... ) {
