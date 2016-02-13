@@ -2,7 +2,7 @@
 
 ## Goal
 
-The goal of this tutorial is to...
+The goal of this tutorial is to create and define a basic layout class which then resolves to a particular URL. The layout class is used to render the HTML markup for a particular URL.
 
 ## Create the Template Class File
 
