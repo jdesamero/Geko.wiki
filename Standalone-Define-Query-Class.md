@@ -43,7 +43,12 @@ We can then iterate the query object which then yields the individual entities. 
 $aThing = new Gloc_Thing_Query();
 
 foreach ( $aThing as $oThing ) {
-	printf( '%d: %s - %s<br />', $oThing->getId(), $oThing->getName(), $oThing->getLabel() );
+	printf(
+		'%d: %s - %s<br />',
+		$oThing->getId(),
+		$oThing->getName(),
+		$oThing->getLabel()
+	);
 }
 
 ...
