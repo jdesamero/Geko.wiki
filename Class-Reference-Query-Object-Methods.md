@@ -1,6 +1,8 @@
 [Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
 
-_(Content to come...)_
+## Accessor Methods
+
+These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `gather()` Method
 
