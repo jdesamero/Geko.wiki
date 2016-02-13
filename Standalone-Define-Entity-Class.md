@@ -86,5 +86,5 @@ printf(
 <table><tr><td>
 <b>Previous Topic:</b> [[Define Query Class|Standalone Define Query Class]]
 </td><td>
-<b>Next Topic:</b> [[Display a Form|Standalone Display a Form]]
+<b>Next Topic:</b> [[Display a Form|Standalone Display and Populate a Form]]
 </td></tr></table>
