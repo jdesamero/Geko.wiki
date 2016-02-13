@@ -44,7 +44,11 @@ These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `get*()` Methods
 
-The `get*()` methods are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are overloaded, the trailing value is used to retrieve meaningful information when possible.
+The `get*()` methods are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are overloaded, and the trailing value is used to retrieve meaningful information when possible.
+
+### Matching Properties
+
+
 
 **Example:**
 
@@ -54,9 +58,9 @@ The `get*()` methods are used to retrieve the various data points that belong to
 // supplying "beef_jerky" to the constructor below will yield the same results
 $oMeat = new Gloc_Thing( 2 );
 
-$iId = $oMeat->getId();
-$sLabel = $oMeat->getLabel();
-$sType = $oMeat->getThingType();
+$iId = $oMeat->getId();				// matches property "id"
+$sLabel = $oMeat->getLabel();			// matches property "label"
+$sType = $oMeat->getThingType();		// matches property "thing_type"
 
 ```
 
