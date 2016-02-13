@@ -72,7 +72,7 @@ The `gather()` method is a concrete method that takes a string argument that can
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$sOutputFormat` | String (required) | A string containing valid placeholders. | ` | `##Id##: ##Name## (##TypeThing##)` |
+| `$sOutputFormat` | String (required) | A string containing valid placeholders. | `##Id##: ##Name## (##TypeThing##)` |
 
 **Example:**
 
