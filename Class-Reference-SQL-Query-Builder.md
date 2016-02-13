@@ -17,17 +17,27 @@ The goal of the Geko SQL Query builder classes is to provide an object oriented 
 ```php
 <?php
 
-SELECT			t.id,
-				t.name,
-				t.label,
-				t.description,
-				t.thing_type,
-				t.date_created,
-				t.date_modified
+...
 
-FROM			someapp_thing AS t
+$sThingType = 'fruit';
 
-WHERE			(t.thing_type = 'fruit') 
+$oQuery = new Geko_Sql_Select();
+$oQuery
+		
+		->field( 't.id' )
+		->field( 't.name' )
+		->field( 't.label' )
+		->field( 't.description' )
+		->field( 't.thing_type' )
+		->field( 't.date_created' )
+		->field( 't.date_modified' )
+		
+		->from( '##pfx##thing', 't' )
+		
+		->where( 't.thing_type = ?', $sThingType )
+;
+
+echo strval( $oQuery );
 
 ```
 
