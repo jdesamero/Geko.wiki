@@ -23,11 +23,28 @@ For illustrative purposes, we'll be working with a hypothetical `Gloc_Thing` ent
 | `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 | `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
+The entity with `id` 2 will reference a plain object that has the various data points as properties.
+
+```
+stdClass Object
+(
+    [id] => 2
+    [name] => beef_jerky
+    [label] => Beef Jerky
+    [description] => I am a meat snack.
+    [thing_type] => meat
+    [date_created] => 2016-02-04 14:36:41
+    [date_modified] => 2016-02-04 14:36:41
+)
+```
+
 ## Accessor Methods
 
-These methods are used to get data from the Geko_Entity_Query instance.
+These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `get*()` Methods
+
+The `get*()` methods are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are overloaded, the trailing value is used to retrieve meaningful information when possible.
 
 **Example:**
 
