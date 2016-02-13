@@ -135,7 +135,7 @@ The `implode()` method is the counterpart of the `gather()` method.
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$mFormat` | String or Array (required) | At a minimum, a string with valid placeholders must be specified. To specify a custom delimiter, you need to provide an array with two elements: `array( $sPlaceholder, $sDelimiter )` | '##Id##' or `array( '##Id##', ' | ' )` |
+| `$mFormat` | String or Array (required) | At a minimum, a string with valid placeholders must be specified. To specify a custom delimiter, you need to provide an array with two elements: `array( $sPlaceholder, $sDelimiter )` | `##Id##` or `array( '##Id##', ' | ' )` |
 
 
 **Example:**
