@@ -1,5 +1,7 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
 
+## Retrieve Individual Entities Based on "id" or "slug"
+
 We can set things up so that we can access individual entities by "id" (usually a unique numerical identified), and sometimes by a unique key value, referred to as a "slug".
 
 First, we need to modify the `Gloc_Thing_Query` class so that it can accept a few other parameters, namely `id` and `name`.
