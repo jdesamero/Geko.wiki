@@ -174,6 +174,10 @@ foreach ( ... ) {
 > 
 > ```
 
-| Previous Topic | Next Topic |
-| :---: | :---: |
-| [Define Manage Class](Standalone Define Manage Class) | [Define Entity Class](Standalone Define Entity Class) |
+<table><tr><td>
+<b>Previous Topic:</b> [[Define Manage Class|Standalone Define Manage Class]]
+</td><td>
+<b>Next Topic:</b> [[Define Entity Class|Standalone Define Entity Class]]
+</td></tr></table>
+
+
