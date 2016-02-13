@@ -166,3 +166,17 @@ $sComplexImploded = $aThings->implode( array( '<span class="##ThingType##">##Lab
 <span class="fruit">Apple</span> | <span class="meat">Beef Jerky</span> | <span class="pastry">Cinnamon Rolls</span> | <span class="fruit">Banana</span>
 
 ```
+
+## Hook Methods
+
+There are a number of hook methods we can implement in the concrete class to allow us to add our own custom functionality.
+
+### `modifyQuery()` Method
+
+Implementing the `modifyQuery()` hook method allows us to manipulate the `Geko_Sql_Select` object contained in the entity query class.
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$oQuery` | `Geko_Sql_Select` (required) | SQL query object which we can manipulate |  |
+| `$aParams` | Array (required) | Parameters passed to the constructor of the `Geko_Entity_Query` object |  |
+
