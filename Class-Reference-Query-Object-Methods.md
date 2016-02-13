@@ -1,5 +1,12 @@
 [Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
 
+## Class Hierarchy
+
+| Class | Path |
+| `Geko_Entity_Query` | `.../geko_core/library/Geko/Entity/Query.php`
+| \t`Geko_Wp_Entity_Query` | `.../geko_core/library/Geko/Wp/Entity/Query.php`
+
+
 ## Accessor Methods
 
 These methods are used to get data from the `Geko_Entity_Query` instance.
