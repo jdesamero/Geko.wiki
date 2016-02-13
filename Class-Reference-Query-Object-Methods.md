@@ -27,7 +27,7 @@ For illustrative purposes, we'll be working with a hypothetical concrete instanc
 
 These methods are used to get data from the `Geko_Entity_Query` instance.
 
-### `gather*()` and `gather()` Method
+### `gather*()` and `gather()` Methods
 
 ```php
 <?php
