@@ -36,7 +36,7 @@ class Tmpl_Thing extends Gloc_Layout
 
 We can then iterate the query object which then yields the individual entities.
 
-> **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. More on that on the next section.
+> **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. More on that on the [next section](Standalone Define Entity Class).
 
 **Example:**
 
@@ -115,6 +115,17 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 
 ```
 
+> **Tip:** The `t` alias was defined in the `Gloc_Thing_Manage` class.
+> 
+> ```php
+> <?php
+> ...
+>
+> $oSqlTable
+>	->create( '##pfx##thing', 't' )
+> ...
+>
+> ```
 
 **Example:**
 
