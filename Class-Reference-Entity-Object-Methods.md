@@ -1,24 +1,52 @@
 [Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
 
-_(In progress...)_
+## Class Hierarchy
 
-General
+Both Wordpress and Standalone Geko Framework development utilizes the entity classes `Geko_Wp_Entity` and `Geko_App_Entity` respectively, which both ultimately inherits from `Geko_Entity`.
+
+| Class | Description | Path |
+| --- | --- | --- |
+| `Geko_Entity` | Super Class | `.../geko_core/library/Geko/Entity.php` |
+| &nbsp;&nbsp;&nbsp;`Geko_Wp_Entity` | Wordpress Sub-class | `.../geko_core/library/Geko/Wp/Entity.php` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*` | Wordpress Concrete Class | `.../<wordpress-theme-folder>/includes/library/Gloc/*.php` |
+| &nbsp;&nbsp;&nbsp;`Geko_App_Entity` | Standalone Sub-class | `.../geko_core/library/Geko/App/Entity.php` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Gloc_*` | Standalone Concrete Class | `.../<standalone-project-folder>/public/library/Gloc/*.php` |
+
+## Hypothetical Scenario
+
+For illustrative purposes, we'll be working with a hypothetical `Gloc_Thing` entities (this could either be Wordpress or Standalone, it doesn't matter) with following dummy data:
+
+| `id` | `name` | `label` | `description` | `thing_type` | `date_created` | `date_modified` |
+| --- |  --- |  --- |  --- |  --- |  --- | --- |
+| `1` |  `apple` | `Apple` | `I am a fruit.` | `fruit` | `2016-02-04 10:36:29` | `2016-02-04 10:36:29` |
+| `2` |  `beef_jerky` | `Beef Jerky` | `I am a meat snack.` | `meat` | `2016-02-04 14:36:41` | `2016-02-04 14:36:41` |
+| `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
+| `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
+
+## `get*()` Methods
 
 ```php
 <?php
 
 $oEntity->getSomething();
-$oEntity->echoSomething();
-
 $oEntity->getTheSomething();
-$oEntity->echoTheSomething();
-
 $oEntity->getDateTimeCreated( 'Y-m-d' );
 $oEntity->getDateTimeSomeOther( 'Y-m-d' );
 
 ```
 
-Post specific
+## `echo*()` Methods
+
+```php
+<?php
+
+$oEntity->echoSomething();
+$oEntity->echoTheSomething();
+
+```
+
+
+## Wordpress Specific Methods
 
 ```php
 <?php
