@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
+## Display a Form
+
+Display a form using widgets.
+
 ```php
 <?php
 ...
@@ -52,6 +56,33 @@ public function echoContent() {
 	</div>
 	<?php
 	
+}
+
+```
+
+## Populate a Form
+
+```php
+<?php
+...
+
+//
+public function echoContent() {
+
+	$sSlug = 'beef_jerky';
+
+	$oThing = new Gloc_Thing( $sSlug );
+
+	// set up form widget here
+	...
+
+	// instantiate widget
+	$oFormControls = _gw( 'form/controls', array(
+		'controls' => $aControls
+	), $oThing );
+	
+	// output form here
+	...
 }
 
 ```
