@@ -147,12 +147,14 @@ class Gloc_Thing extends Geko_App_Entity
 
 	public function getTheName() {
 		// enclose name with parentheses "()"
-		return sprintf( '(%s)', $this->getName() );
+		return sprintf( '%s (%s)', $this->getLabel(), $this->getName() );
 	}
 	...
 }
 
 ```
+
+**Example:**
 
 ```php
 <?php
@@ -164,6 +166,23 @@ $oMeat->echoLabel();
 $oMeat->echoThingType();
 
 $oMeat->echoTheName();
+
+```
+
+**Result:**
+
+```
+// output of echoId()
+2
+
+// output of echoLabel()
+Beef Jerky
+
+// output of echoThingType()
+meat
+
+// output of echoTheName()
+Beef Jerky (meat)
 
 ```
 
