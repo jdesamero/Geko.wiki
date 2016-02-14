@@ -157,7 +157,7 @@ foreach ( ... ) {
 
 ```
 
-> **Tip:** The code above is being run in the `echoContent()` method of `Tmpl_Thing`.
+> **Tip:** The code above is being run in the [`echoContent()`](Standalone Define Query Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
 
 **Result:**
 
