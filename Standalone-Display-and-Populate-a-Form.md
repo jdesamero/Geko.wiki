@@ -62,6 +62,38 @@ public function echoContent() {
 
 ## Populate a Form
 
+### Using an Associative Array
+
+```php
+<?php
+...
+
+//
+public function echoContent() {
+
+	$aFormData = array(
+		'name' => 'black_forest_cake',
+		'label' => 'Black Forest Cake',
+		'thing_type' => 'pastry',
+		'description' => 'I am yummy and delicious!'
+	);
+
+	// set up form widget here
+	...
+
+	// instantiate widget
+	$oFormControls = _gw( 'form/controls', array(
+		'controls' => $aControls
+	), $aFormData );
+	
+	// output form here
+	...
+}
+
+```
+
+### Using an Entity Object
+
 ```php
 <?php
 ...
