@@ -1,6 +1,44 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
-Content to come...
+```php
+<?php
+
+class Tmpl_Thing extends Gloc_Layout
+{
+	
+	public function echoContent() {
+		
+		// retrieve a bunch of entities
+		$aThings = new Gloc_Thing_Query( ... );
+
+		// retrieve a single entity
+		$oThing = new Gloc_Thing( ... );
+		
+		...
+	}
+	
+}
+```
+
+```php
+<?php
+
+class Tmpl_Thing extends Gloc_Layout
+{
+	
+	public function echoContent() {
+		
+		// retrieve a bunch of entities
+		$aThings = $this->newThing_Query( ... );
+
+		// retrieve a single entity
+		$oThing = $this->newThing( ... );
+		
+		...
+	}
+	
+}
+```
 
 <table><tr><td>
 <b>Previous Topic:</b> [[2.3. Define an Entity Class|Standalone Define an Entity Class]]
