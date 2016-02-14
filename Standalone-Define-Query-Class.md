@@ -40,7 +40,7 @@ class Tmpl_Thing extends Gloc_Layout
 
 We can then iterate the query object which then yields the individual entities.
 
-> **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. More on that on the [next section](Standalone Define Entity Class).
+> **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. For more detailed discussion on how this works, see the [Entity Object Methods Section](Class Reference Entity Object Methods#get-methods).
 
 **Example:**
 
