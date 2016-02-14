@@ -83,6 +83,48 @@ printf(
 2: beef_jerky - Beef Jerky<br />
 ```
 
+## Implement Convenience Methods
+
+```php
+<?php
+
+//
+class Gloc_Thing extends Geko_App_Entity
+{
+	...
+	
+	public function getLink() {
+		
+		return sprintf(
+			'<a href="http://somedomain.com/%s/">%s</a>',
+			$this->getName(),
+			$this->getLabel()
+		);
+	}
+	...
+
+}
+
+```
+
+**Example:**
+
+```php
+<?php
+
+$oMeat = new Gloc_Thing( 'beef_jerky' );
+
+$sLink = $oMeat->getLink();
+
+```
+
+**Result:**
+
+```
+// value of $sLink
+<a href="http://somedomain.com/beef_jerky/">Beef Jerky</a>
+```
+
 <table><tr><td>
 <b>Previous Topic:</b> [[Define Query Class|Standalone Define Query Class]]
 </td><td>
