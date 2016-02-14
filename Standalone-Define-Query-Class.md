@@ -64,6 +64,8 @@ foreach ( $aThing as $oThing ) {
 ...
 ```
 
+> **Tip:** The code above is being run in the `echoContent()` method of `Tmpl_Thing`.
+
 **Result:**
 
 ```html
@@ -152,6 +154,8 @@ $aThing = new Gloc_Thing_Query( array(
 
 foreach ( ... ) {
 ...
+
+> **Tip:** The code above is being run in the `echoContent()` method of `Tmpl_Thing`.
 
 ```
 
