@@ -76,6 +76,8 @@ printf(
 
 ```
 
+> **Tip:** The code above is being run in the `echoContent()` method of `Tmpl_Thing`.
+
 **Result:**
 
 ```html
@@ -117,6 +119,8 @@ $oMeat = new Gloc_Thing( 'beef_jerky' );
 $sLink = $oMeat->getLink();
 
 ```
+
+> **Tip:** The code above is being run in the `echoContent()` method of `Tmpl_Thing`.
 
 **Result:**
 
