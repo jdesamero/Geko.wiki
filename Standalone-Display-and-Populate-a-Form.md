@@ -7,6 +7,7 @@
 //
 public function echoContent() {
 	
+	// thing types
 	$aThingTypes = array(
 		'fruit' => 'Fruit',
 		'meat' => 'Meat',
@@ -42,9 +43,7 @@ public function echoContent() {
 	
 	?>
 	
-	<br />
-	<br />
-	
+	...
 	<div class="col-lg-4">
 		<form>
 			<?php echo strval( $oFormControls ); ?>
