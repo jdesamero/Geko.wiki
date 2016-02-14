@@ -194,9 +194,9 @@ foreach ( ... ) {
 > ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[Define Manage Class|Standalone Define a Manage Class]]
+<b>Previous Topic:</b> [[Define a Manage Class|Standalone Define a Manage Class]]
 </td><td>
-<b>Next Topic:</b> [[Define Entity Class|Standalone Define an Entity Class]]
+<b>Next Topic:</b> [[Define an Entity Class|Standalone Define an Entity Class]]
 </td></tr></table>
 
 
