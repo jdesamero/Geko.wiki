@@ -68,7 +68,7 @@ $oBoot->config( array(
 <table><tr><td>
 <b>Previous Topic:</b> [[Define Entity/Query/Manage Classes|Standalone Define Entity Query Manage Classes]]
 </td><td>
-<b>Next Topic:</b> [[Define Query Class|Standalone Define Query Class]]
+<b>Next Topic:</b> [[Define a Query Class|Standalone Define a Query Class]]
 </td></tr></table>
 
 
