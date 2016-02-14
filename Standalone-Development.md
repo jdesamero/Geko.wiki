@@ -2,15 +2,17 @@
 
 ## Quickstart Tutorials
 
-* [Create a Page](Standalone Create a Page)
-* [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
-	* [Define a Manage Class](Standalone Define a Manage Class)
-	* [Define a Query Class](Standalone Define a Query Class)
-	* [Define an Entity Class](Standalone Define an Entity Class)
-* [Use `new*()` Method in a Layout Class](Standalone Use new*() Method in a Layout Class)
-* [Display and Populate a Form](Standalone Display and Populate a Form)
-* [Save Form Data via Ajax](Standalone Save Form Data via Ajax)
-* [Define Service Class](Standalone Define Service Class)
+> **Tip:** Follow the tutorials outlined below in sequence.
+
+1. [Create a Page](Standalone Create a Page)
+2. [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
+	2.1. [Define a Manage Class](Standalone Define a Manage Class)
+	2.2. [Define a Query Class](Standalone Define a Query Class)
+	2.3. [Define an Entity Class](Standalone Define an Entity Class)
+3. [Use `new*()` Method in a Layout Class](Standalone Use new*() Method in a Layout Class)
+4. [Display and Populate a Form](Standalone Display and Populate a Form)
+5. [Save Form Data via Ajax](Standalone Save Form Data via Ajax)
+6. [Define Service Class](Standalone Define Service Class)
 
 ## Basics
 
