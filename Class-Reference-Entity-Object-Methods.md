@@ -112,6 +112,8 @@ $sSpan = $oMeat->getBazQuux();
 <span class="meat">Beef Jerky</span>
 ```
 
+### Date/Time Formatting
+
 ```php
 <?php
 
