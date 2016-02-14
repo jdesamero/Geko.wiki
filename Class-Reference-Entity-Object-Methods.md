@@ -40,7 +40,7 @@ stdClass Object
 
 ## Accessor Methods
 
-These methods are used to get data from the `Geko_Entity_Query` instance.
+These methods are used to get data from the `Geko_Entity_Query` instance. Method overloading is employed heavily to reduce the amount of boilerplate code that needs to be written.
 
 ### `get*()` Methods
 
