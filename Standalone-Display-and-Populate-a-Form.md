@@ -121,7 +121,7 @@ public function echoContent() {
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[Define an Entity Class|Standalone Define an Entity Class]]
+<b>Previous Topic:</b> [[Use `new*()` Method in a Layout Class|Standalone Use new*() Method in a Layout Class]]
 </td><td>
 <b>Next Topic:</b> [[Save Form Data via Ajax|Standalone Save Form Data via Ajax]]
 </td></tr></table>
