@@ -170,5 +170,5 @@ public function echoContent() {
 <table><tr><td>
 <b>Previous Topic:</b> [[Define a Query Class|Standalone Define a Query Class]]
 </td><td>
-<b>Next Topic:</b> [[Display and Populate a Form|Standalone Display and Populate a Form]]
+<b>Next Topic:</b> [[Use `new*()` Method in a Layout Class|Standalone Use new*() Method in a Layout Class]]
 </td></tr></table>
