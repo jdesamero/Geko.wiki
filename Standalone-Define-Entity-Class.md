@@ -129,6 +129,38 @@ $sLink = $oMeat->getLink();
 <a href="http://somedomain.com/beef_jerky/">Beef Jerky</a>
 ```
 
+## Call `echo*()` Methods
+
+Simply change your method calls from `get*()` to `echo*()` and the values will be output directly, saving you from having to write `echo $oMeat->getLink()` (which can be simply written as `$oMeat->echoLink()`).
+
+```php
+<?php
+...
+
+public function echoContent() {
+
+	$oMeat = new Gloc_Thing( 'beef_jerky' );
+	...
+
+	?>
+	<p class="<?php $oMeat->echoThingType(); ?>">
+		<?php $oMeat->echoLink(); ?>
+	</p>
+	<?php
+
+	...
+}
+
+```
+
+**Result:**
+
+```html
+<p class="meat">
+	<a href="http://somedomain.com/beef_jerky/">Beef Jerky</a>
+</p>
+```
+
 <table><tr><td>
 <b>Previous Topic:</b> [[Define Query Class|Standalone Define Query Class]]
 </td><td>
