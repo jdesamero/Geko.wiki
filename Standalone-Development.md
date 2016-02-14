@@ -6,9 +6,9 @@
 
 &nbsp;&nbsp;&nbsp; 1. [Create a Page](Standalone Create a Page)<br />
 &nbsp;&nbsp;&nbsp; 2. [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1. [Define a Manage Class](Standalone Define a Manage Class)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2. [Define a Query Class](Standalone Define a Query Class)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.3. [Define an Entity Class](Standalone Define an Entity Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1. [Define a Manage Class](Standalone Define a Manage Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2. [Define a Query Class](Standalone Define a Query Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.3. [Define an Entity Class](Standalone Define an Entity Class)<br />
 &nbsp;&nbsp;&nbsp; 3. [Use `new*()` Method in a Layout Class](Standalone Use new*() Method in a Layout Class)<br />
 &nbsp;&nbsp;&nbsp; 4. [Display and Populate a Form](Standalone Display and Populate a Form)<br />
 &nbsp;&nbsp;&nbsp; 5. [Save Form Data via Ajax](Standalone Save Form Data via Ajax)<br />
