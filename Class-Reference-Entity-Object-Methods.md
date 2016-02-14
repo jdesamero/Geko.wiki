@@ -46,7 +46,7 @@ These methods are used to get data from the `Geko_Entity_Query` instance. Method
 
 The `get*()` methods are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are overloaded, and the trailing value (camel-cased) is used to retrieve meaningful information when possible.
 
-### Matching Properties
+#### Matching Properties
 
 The camel-cased trailing value is inflected to lowercase and underscore format, so something like `FooBar` will be inflected to `foo_bar`. If a matching property is found, then that value is returned.
 
@@ -77,7 +77,7 @@ Beef Jerky
 meat
 ```
 
-### Matching `echo*()` Methods
+#### Matching `echo*()` Methods
 
 Another condition that is checked for is the existence of a matching `echo*()` method. For instance, if a concrete method, such as `echoBazQuux()` is implemented for `Gloc_Thing` (assuming that the method outputs string data), the results are output buffered into a string and returned.
 
@@ -112,7 +112,7 @@ $sSpan = $oMeat->getBazQuux();
 <span class="meat">Beef Jerky</span>
 ```
 
-### Date/Time Formatting
+#### Date/Time Formatting
 
 ```php
 <?php
