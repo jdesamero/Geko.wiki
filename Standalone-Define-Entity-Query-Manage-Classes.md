@@ -81,5 +81,5 @@ Now that the files are created, we're going to add functionality to each class t
 <table><tr><td>
 <b>Previous Topic:</b> [[Create a Page|Standalone Create a Page]]
 </td><td>
-<b>Next Topic:</b> [[Define a Manage Class|Standalone a Define Manage Class]]
+<b>Next Topic:</b> [[Define a Manage Class|Standalone Define a Manage Class]]
 </td></tr></table>
