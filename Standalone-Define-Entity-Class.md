@@ -87,6 +87,8 @@ printf(
 
 ## Implement Convenience Methods
 
+Take advantage of the `Gloc_Thing` class and implement convenience methods that encapsulates functionality for easy re-use and consistency.
+
 ```php
 <?php
 
@@ -133,6 +135,8 @@ $sLink = $oMeat->getLink();
 
 Simply change your method calls from `get*()` to `echo*()` and the values will be output directly, saving you from having to write `echo $oMeat->getLink()` (which can be simply written as `$oMeat->echoLink()`).
 
+**Example:**
+
 ```php
 <?php
 ...
@@ -152,6 +156,8 @@ public function echoContent() {
 }
 
 ```
+
+> **Tip:** The code above is a method of [`Tmpl_Thing`](Standalone Define Query Class#get-the-number-of-retrieved-entities).
 
 **Result:**
 
