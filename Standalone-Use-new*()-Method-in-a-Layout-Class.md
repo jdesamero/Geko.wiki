@@ -5,5 +5,5 @@ Content to come...
 <table><tr><td>
 <b>Previous Topic:</b> [[Define an Entity Class|Standalone Define an Entity Class]]
 </td><td>
-<b>Next Topic:</b> [[Save Form Data via Ajax|Standalone Save Form Data via Ajax]]
+<b>Next Topic:</b> [[Display and Populate a Form|Standalone Display and Populate a Form]]
 </td></tr></table>
