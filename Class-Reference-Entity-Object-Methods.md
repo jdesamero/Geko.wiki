@@ -144,10 +144,10 @@ The matching of properties work in the exact same way as with the `get*()` metho
 class Gloc_Thing extends Geko_App_Entity
 {
 	...
-
+	
 	public function getTheName() {
-		// enclose name with parentheses "()"
-		return sprintf( '%s (%s)', $this->getLabel(), $this->getName() );
+		// get the "label", followed by "thing_type" enclosed name with parentheses "()"
+		return sprintf( '%s (%s)', $this->getLabel(), $this->getThingType() );
 	}
 	...
 }
