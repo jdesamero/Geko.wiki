@@ -86,13 +86,14 @@ Another condition that is checked for is the existence of a matching `echo*()` m
 
 class Gloc_Thing extends Geko_App_Entity
 {
-	
+	...
+
 	public function echoBazQuux() {
 		?>
 		<span class="<?php $this->echoThingType(); ?>"><?php $this->echoLabel(); ?></span>
 		<?php
 	}
-	
+	...
 }
 
 ```
@@ -101,6 +102,7 @@ class Gloc_Thing extends Geko_App_Entity
 <?php
 
 $oMeat = new Gloc_Thing( 2 );
+
 $sSpan = $oMeat->getBazQuux();
 
 ```
@@ -117,19 +119,51 @@ $sSpan = $oMeat->getBazQuux();
 ```php
 <?php
 
-$oEntity->getDateTimeCreated( 'Y-m-d' );
-$oEntity->getDateTimeSomeOther( 'Y-m-d' );
+$oMeat = new Gloc_Thing( 2 );
+
+$oMeat->getDateTimeCreated( 'Y-m-d H:i:s' );
+$oMeat->getDateTimeModified( 'Y-m-d H:i:s' );
+
+$oMeat->getDateCreated( 'Y-m-d' );
+$oMeat->getDateModified( 'Y-m-d' );
+
+$oMeat->getTimeCreated( 'H:i:s' );
+$oMeat->getTimeModified( 'H:i:s' );
 
 ```
 
-
 ### `echo*()` Methods
+
+The `echo*()` methods are the counterparts of `get*()` methods, so that instead of returning a value, the values are simply output directly or echoed.
+
+The matching of properties work in the exact same way as with the `get*()` methods. This time around, we check for the existence of a concrete `get*()` method, and the contents of that are output directly.
 
 ```php
 <?php
 
-$oEntity->echoSomething();
-$oEntity->echoTheSomething();
+class Gloc_Thing extends Geko_App_Entity
+{
+	...
+
+	public function getTheName() {
+		// enclose name with parentheses "()"
+		return sprintf( '(%s)', $this->getName() );
+	}
+	...
+}
+
+```
+
+```php
+<?php
+
+$oMeat = new Gloc_Thing( 2 );
+
+$oMeat->echoId();
+$oMeat->echoLabel();
+$oMeat->echoThingType();
+
+$oMeat->echoTheName();
 
 ```
 
