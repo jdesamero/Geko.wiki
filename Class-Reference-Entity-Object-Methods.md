@@ -97,7 +97,20 @@ class Gloc_Thing extends Geko_App_Entity
 
 ```
 
+```php
+<?php
 
+$oMeat = new Gloc_Thing( 2 );
+$sSpan = $oMeat->getBazQuux();
+
+```
+
+**Result:**
+
+```
+// value of $sSpan
+<span class="meat">Beef Jerky</span>
+```
 
 ```php
 <?php
