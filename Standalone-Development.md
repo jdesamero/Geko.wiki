@@ -4,9 +4,9 @@
 
 * [Create a Page](Standalone Create a Page)
 * [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
-	* [Define a Manage Class](Standalone Define Manage Class)
-	* [Define a Query Class](Standalone Define Query Class)
-	* [Define an Entity Class](Standalone Define Entity Class)
+	* [Define a Manage Class](Standalone Define a Manage Class)
+	* [Define a Query Class](Standalone Define a Query Class)
+	* [Define an Entity Class](Standalone Define an Entity Class)
 * [Display and Populate a Form](Standalone Display and Populate a Form)
 * [Save Form Data via Ajax](Standalone Save Form Data via Ajax)
 * [Define Service Class](Standalone Define Service Class)
