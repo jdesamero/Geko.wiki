@@ -44,11 +44,11 @@ These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `get*()` Methods
 
-The `get*()` methods are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are overloaded, and the trailing value is used to retrieve meaningful information when possible.
+The `get*()` methods are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are overloaded, and the trailing value (camel-cased) is used to retrieve meaningful information when possible.
 
 ### Matching Properties
 
-
+The camel-cased trailing value is inflected to lowercase and underscore format, so something like `FooBar` will be inflected to `foo_bar`. If a matching property is found, then that value is returned.
 
 **Example:**
 
@@ -58,7 +58,7 @@ The `get*()` methods are used to retrieve the various data points that belong to
 // supplying "beef_jerky" to the constructor below will yield the same results
 $oMeat = new Gloc_Thing( 2 );
 
-$iId = $oMeat->getId();				// matches property "id"
+$iId = $oMeat->getId();					// matches property "id"
 $sLabel = $oMeat->getLabel();			// matches property "label"
 $sType = $oMeat->getThingType();		// matches property "thing_type"
 
@@ -76,6 +76,27 @@ Beef Jerky
 // value of $sType
 meat
 ```
+
+### Matching `echo*()` Methods
+
+Another condition that is checked for is the existence of a matching `echo*()` method. For instance, if a concrete method, such as `echoBazQuux()` is implemented for `Gloc_Thing` (assuming that the method outputs string data), the results are output buffered into a string and returned.
+
+```php
+<?php
+
+class Gloc_Thing extends Geko_App_Entity
+{
+	
+	public function echoBazQuux() {
+		?>
+		<span class="<?php $this->echoThingType(); ?>"><?php $this->echoLabel(); ?></span>
+		<?php
+	}
+	
+}
+
+```
+
 
 
 ```php
