@@ -71,6 +71,7 @@ public function echoContent() {
 //
 public function echoContent() {
 
+	// set up form data
 	$aFormData = array(
 		'name' => 'black_forest_cake',
 		'label' => 'Black Forest Cake',
@@ -100,10 +101,10 @@ public function echoContent() {
 
 //
 public function echoContent() {
-
+	
+	// set up entity
 	$sSlug = 'beef_jerky';
-
-	$oThing = new Gloc_Thing( $sSlug );
+	$oThing = $this->newThing( $sSlug );
 
 	// set up form widget here
 	...
@@ -118,3 +119,9 @@ public function echoContent() {
 }
 
 ```
+
+<table><tr><td>
+<b>Previous Topic:</b> [[Define an Entity Class|Standalone Define Entity Class]]
+</td><td>
+<b>Next Topic:</b> [[Save Form Data via Ajax|Standalone Save Form Data via Ajax]]
+</td></tr></table>
