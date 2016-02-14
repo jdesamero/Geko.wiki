@@ -36,6 +36,8 @@ class Tmpl_Thing extends Gloc_Layout
 
 ```
 
+> **Tip:** The layout class above resolves to `http://<your-app-domain>/thing/` or `http://<your-app-domain>/<sub-directory>/thing/`, depending on how your project is set up. See the [Create a Page Section](Standalone Create a Page) for more details.
+
 ## Iterate the Query Entities
 
 We can then iterate the query object which then yields the individual entities.
