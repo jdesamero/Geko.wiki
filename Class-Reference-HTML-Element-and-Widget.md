@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
 ## Theory of Operation
 
