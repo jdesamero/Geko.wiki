@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]] → [[Class Reference Wordpress Management]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference) → [Class Reference Wordpress Management](Class-Reference-Wordpress-Management)
 
 The Geko email notification system provides a Wordpress backend interface that allows you to configure parameters, such as subject, body, default recipients, formatting, etc., which is represented by the `Geko_Wp_EmailMessage` class. Once configured, the slug or id is used to instantiate `Geko_Wp_EmailMessage_Delivery` which handles the actual delivery of the email.
 
@@ -93,7 +93,7 @@ $oDeliverMail->addRecipients( array(
 
 ## Placeholder Replacements
 
-Placeholder values can used in the subject and body fields of the email notification. A placeholder begins with two hash symbols, followed by the placeholder name, and then ends with two hash symbols (eg: `##placeholder_name##`).
+[Placeholder](Geko-Framework-Features#placeholders) values can used in the subject and body fields of the email notification.
 
 <center>
 
@@ -142,7 +142,7 @@ $oDeliverMail->setMergeParams( array(
 
 ```
 
-__NOTE:__ The beginning and ending hash marks should not be included when using the `setMergeParam()` or `setMergeParams()` function.
+> **Note:** The beginning and ending hash marks should not be included when using the `setMergeParam()` or `setMergeParams()` function.
 
 ### Auto-Placeholders
 
