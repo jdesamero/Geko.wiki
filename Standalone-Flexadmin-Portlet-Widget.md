@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Flexadmin Widgets](Standalone Flexadmin Widgets)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Flexadmin Widgets](Standalone-Flexadmin-Widgets)
 
-Refer to [Flexadmin Widgets Section](Standalone Flexadmin Widgets#theory-of-operation) for general usage.
+Refer to [Flexadmin Widgets Section](Standalone-Flexadmin-Widgets#theory-of-operation) for general usage.
 
 **Example:**
 
@@ -51,9 +51,9 @@ echo strval( $oPortlet );
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
-| [`color`](Standalone Flexadmin Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone Flexadmin Widgets#the-color-attribute) |
-| [`cols_size`](Standalone Flexadmin Widgets#the-cols_size-attribute) | Mixed (Array/String) | See: [The `cols_size` Attribute](Standalone Flexadmin Widgets#the-cols_size-attribute) |
-| [`content`](Standalone Flexadmin Widgets#the-content-attribute) | String | See: [The `content` Attribute](Standalone Flexadmin Widgets#the-content-attribute) |
+| [`color`](Standalone-Flexadmin-Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone-Flexadmin-Widgets#the-color-attribute) |
+| [`cols_size`](Standalone-Flexadmin-Widgets#the-cols_size-attribute) | Mixed (Array/String) | See: [The `cols_size` Attribute](Standalone-Flexadmin-Widgets#the-cols_size-attribute) |
+| [`content`](Standalone-Flexadmin-Widgets#the-content-attribute) | String | See: [The `content` Attribute](Standalone-Flexadmin-Widgets#the-content-attribute) |
 | `format` | String | `collapse` |
 | `id` | String |  |
 | `title` | String |  |
