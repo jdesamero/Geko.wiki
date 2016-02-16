@@ -133,6 +133,22 @@ Tmpl.setNamespace( 'Thing', {
 
 ```
 
+```javascript
+...
+run: function( oParams ) {
+
+	var eThingForm = $( '#thing_form' );
+	
+	var oDetailsModel = new Tmpl.Thing.Details.Model();
+	
+	var oDetailsView = new Tmpl.Thing.Details.ItemView( {
+		el: eThingForm,
+		model: oDetailsModel
+	} );
+
+}
+...
+```
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
