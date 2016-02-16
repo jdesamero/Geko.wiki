@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
 ## Theory of Operation
 
@@ -90,7 +90,7 @@ class Tmpl_Thing extends Gloc_Layout
 
 ### Further Explained: Rendering of `<script>` and `<link>` Tags
 
-The [`Geko_App_Bootstrap`](Class Reference Bootstrap#standalone-deployment) class has a `load_ext` component that handles the loading of the `register.xml` file. It has hooks the `Geko_Loader_ExternalFiles` Class which is ultimately responsible for rendering the `<script>` and `<link>` markup code. The `Geko_App_Layout` class implements an `echoHead()` that calls the external files rendering methods, which in turn is called in `doHead()` on `Tmpl_Aux_Main`.
+The [`Geko_App_Bootstrap`](Class-Reference-Bootstrap#standalone-deployment) class has a `load_ext` component that handles the loading of the `register.xml` file. It has hooks the `Geko_Loader_ExternalFiles` Class which is ultimately responsible for rendering the `<script>` and `<link>` markup code. The `Geko_App_Layout` class implements an `echoHead()` that calls the external files rendering methods, which in turn is called in `doHead()` on `Tmpl_Aux_Main`.
 
 ```php
 <?php
