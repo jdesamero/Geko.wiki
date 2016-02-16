@@ -1,5 +1,11 @@
 [Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
 
+## Theory of Operation
+
+The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier.
+
+> **Tip:** The allowed characters in an identifier are: lowercase letters (`a-z`), dashes (`-`), and underscores (`_`) only.
+
 **Setup:**
 
 ```xml
