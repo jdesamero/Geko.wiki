@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Define Entity/Query/Manage Classes](Standalone-Define-Entity-Query-Manage-Classes)
 
 ## Add Dummy Data
 
@@ -11,7 +11,7 @@
 | `3` |  `cinnamon_rolls` | `Cinnamon Rolls` | `I am a gooey pastry.` | `pastry` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 | `4` |  `banana` | `Banana` | `I am a fruit too.` | `fruit` | `2016-02-03 16:37:00` | `2016-02-03 16:37:00` |
 
-Once we have some dummy data in place, we should be able to work with the query class. To test it, we'll use it within a [layout class](Standalone Create a Page). As mentioned in an earlier section, the query object can be treated as an array, as it implements `Iterator`, `ArrayAccess`, and `Countable`.
+Once we have some dummy data in place, we should be able to work with the query class. To test it, we'll use it within a [layout class](Standalone-Create-a-Page). As mentioned in an earlier section, the query object can be treated as an array, as it implements `Iterator`, `ArrayAccess`, and `Countable`.
 
 ## Get the Number of Retrieved Entities
 
@@ -36,13 +36,13 @@ class Tmpl_Thing extends Gloc_Layout
 
 ```
 
-> **Tip:** The layout class above resolves to `http://<your-app-domain>/thing/` or `http://<your-app-domain>/<sub-directory>/thing/`, depending on how your project is set up. See the [Create a Page Section](Standalone Create a Page) for more details.
+> **Tip:** The layout class above resolves to `http://<your-app-domain>/thing/` or `http://<your-app-domain>/<sub-directory>/thing/`, depending on how your project is set up. See the [Create a Page Section](Standalone-Create-a-Page) for more details.
 
 ## Iterate the Query Entities
 
 We can then iterate the query object which then yields the individual entities.
 
-> **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. For more detailed discussion on how this works, see the [Entity Object Methods Section](Class Reference Entity Object Methods#get-methods).
+> **Tip:** Notice that we can call a bunch of `get*()` methods on the entity, yet we haven't actually defined those methods. For more detailed discussion on how this works, see the [Entity Object Methods Section](Class-Reference-Entity-Object-Methods#get-methods).
 
 **Example:**
 
@@ -66,7 +66,7 @@ foreach ( $aThing as $oThing ) {
 ...
 ```
 
-> **Tip:** The code above is being run in the [`echoContent()`](Standalone Define Query Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
+> **Tip:** The code above is being run in the [`echoContent()`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
 
 **Result:**
 
@@ -79,7 +79,7 @@ foreach ( $aThing as $oThing ) {
 
 ## Customize the Query
 
-Let's now revisit the `Gloc_Thing_Query` class and see what it actually does. An instance of `Geko_App_Entity_Query` has a [`Geko_Sql_Select`](Class Reference SQL Query Builder#geko_sql_select-class) property, which can be mutated by implementing the `modifyQuery()` method in `Gloc_Thing_Query`.
+Let's now revisit the `Gloc_Thing_Query` class and see what it actually does. An instance of `Geko_App_Entity_Query` has a [`Geko_Sql_Select`](Class-Reference-SQL-Query-Builder#geko_sql_select-class) property, which can be mutated by implementing the `modifyQuery()` method in `Gloc_Thing_Query`.
 
 ```php
 <?php
@@ -135,7 +135,7 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 >
 > ```
 
-For a more detailed explanation of the `modifyQuery()`method, please see the [Entity Query Methods Section](Class Reference Query Object Methods#modifyquery-method).
+For a more detailed explanation of the `modifyQuery()`method, please see the [Entity Query Methods Section](Class-Reference-Query-Object-Methods#modifyquery-method).
 
 ## Supply Parameters to the Constructor
 
@@ -159,7 +159,7 @@ foreach ( ... ) {
 
 ```
 
-> **Tip:** The code above is being run in the [`echoContent()`](Standalone Define Query Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
+> **Tip:** The code above is being run in the [`echoContent()`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
 
 **Result:**
 
@@ -194,9 +194,8 @@ foreach ( ... ) {
 > ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[2.1. Define a Manage Class|Standalone Define a Manage Class]]
+<b>Previous Topic:</b> [[2.1. Define a Manage Class|Standalone-Define-a-Manage-Class]]
 </td><td>
-<b>Next Topic:</b> [[2.3. Define an Entity Class|Standalone Define an Entity Class]]
+<b>Next Topic:</b> [[2.3. Define an Entity Class|Standalone-Define-an-Entity-Class]]
 </td></tr></table>
-
 
