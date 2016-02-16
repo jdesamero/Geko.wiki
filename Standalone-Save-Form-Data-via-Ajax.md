@@ -2,8 +2,6 @@
 
 The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https://github.com/jdesamero/Backstab)/[Backbone](http://backbonejs.org/) to implement client-side Javascript functionality.
 
-[register.xml](Standalone public etc register.xml)
-
 ## Directory Structure
 
 ```
@@ -16,7 +14,6 @@ The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https:/
 			Tmpl/
 				Thing.php
 ```
-
 
 Javascript...
 
@@ -43,6 +40,19 @@ Javascript...
 	} );
 	
 } ).call( this );
+```
+
+[register.xml](Standalone public etc register.xml)
+
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<data>	
+	<scripts>
+		<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko" />
+		<file id="tmpl-thing" src="##geko_template_url##/js/Tmpl/Thing.js" dependencies="tmpl" />
+	</scripts>
+	...
+</data>
 ```
 
 ```php
