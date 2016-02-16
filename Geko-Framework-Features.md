@@ -25,6 +25,40 @@ So say you heavily use the `Geko_Wp_Post` function, and decide later to sub-clas
 
 ## Method Overloading
 
+Method overloading is always employed when appropriate to prevent the need of implementing concrete methods, especially if there is a very predictable pattern in how the various methods are named and used. This can save a lot of time in needlessly writing boilerplate code.
+
+Take the following example:
+
+```php
+<?php
+
+class FooBar extends Geko_Entity
+{
+	protected $_oRawEntity;
+
+	...	
+	public function getFirstName() {
+		return $this->_oRawEntity->first_name;
+	}
+	
+	public function getLastName() {
+		return $this->_oRawEntity->last_name;
+	}
+	
+	...	
+	public function echoFirstName() {
+		return $this->getFirstName();
+	}
+	
+	public function echoLastName() {
+		return $this->getLastName();
+	}
+
+	...
+}
+
+```
+
 **Examples:**
 
 | Overloaded Method | Class |
