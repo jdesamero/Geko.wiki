@@ -43,7 +43,7 @@ The parent node is `<data>`. Javascript and CSS mappings then go into their resp
 | Attribute | Description | Example |
 | --- | --- | --- |
 | `id` | The unique identified for a file. Must contain only lowercase letters (`a-z`), dashes (`-`), and underscores (`_`). | `thing-one`, `foo`, `bar_baz`, etc. |
-| `src` | The actual URL which the Javascript or CSS file maps to. If referencing internal files, a placeholder may be provided, such as: `##geko_template_url##` | `##geko_template_url##/css/thing.css` or `http://externaldomain.com/cool/script.js` |
+| `src` | The actual URL which the Javascript or CSS file maps to. If referencing internal files, a [placeholder](Geko Framework-Features#placeholders) may be provided, such as: `##geko_template_url##` | `##geko_template_url##/css/thing.css` or `http://externaldomain.com/cool/script.js` |
 | `dependencies` | Identifiers that the file depend on. Multiple identifiers are separated with a space (` `) | `foo`, `bar-baz`, `thing-two thing-three`, etc. |
 
 **Example:**
