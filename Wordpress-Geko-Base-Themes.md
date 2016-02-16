@@ -43,9 +43,9 @@ class Gloc_Layout extends Geko_Wp_Layout
 
 When developing using Geko, there are 3 base themes to choose from:
 
-* [[Geko Bare Minimum|Geko Base Themes#geko-bare-minimum]]
-* [[Geko Base|Geko Base Themes#geko-base]]
-* [[Geko Base with Login|Geko Base Themes#geko-base-with-login]]
+* [Geko Bare Minimum](Wordpress-Geko-Base-Themes#geko-bare-minimum)
+* [Geko Base](Wordpress-Geko-Base-Themes#geko-base)
+* [Geko Base with Login](Wordpress-Geko-Base-Themes#geko-base-with-login)
 
 # Geko Bare Minimum
 
