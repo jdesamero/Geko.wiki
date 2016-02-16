@@ -109,17 +109,12 @@ class Tmpl_Aux_Main extends Gloc_Layout
 			...
 		</head>
 		
-		<body ...>
-			...
-		</body>
-		
+		...
 		</html>
 		<?php
-		
 	}
 	
-	
-	
+	...
 }
 
 ```
