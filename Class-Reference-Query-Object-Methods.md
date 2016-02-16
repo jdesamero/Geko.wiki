@@ -29,7 +29,7 @@ These methods are used to get data from the `Geko_Entity_Query` instance.
 
 ### `gather*()` Methods
 
-The `gather*()` methods allows us to obtain individual values from the entities in a query object and put them together into an array. The `Geko_Entity_Query` class overloads methods that begin with "gather". The trailing value (which must be camel-cased) is then checked for corresponding values in the entity.
+The `gather*()` [overloaded methods](Geko Framework Features#method-overloading) allows us to obtain individual values from the entities in a query object and put them together into an array. The `Geko_Entity_Query` implements the `__call()` magic method to handle non-existent method calls that begin with "gather". The trailing value (which must be camel-cased) is then checked for corresponding values in the entity.
 
 For more information on how values are retrieved, please see the [Entity Object Methods Section](Class-Reference-Entity-Object-Methods#get-methods).
 
@@ -101,7 +101,7 @@ Array (
 
 ### `implode*()` Methods
 
-The `implode*()` methods are essentially a counterpart of the `gather*()` methods, but instead of returning an array, the results are imploded into a string. It takes an optional string argument which is the delimiter of the imploded string.
+The `implode*()` [overloaded methods](Geko Framework Features#method-overloading) are essentially a counterpart of the `gather*()` methods, but instead of returning an array, the results are imploded into a string. It takes an optional string argument which is the delimiter of the imploded string.
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
