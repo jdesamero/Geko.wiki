@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
 The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https://github.com/jdesamero/Backstab)/[Backbone](http://backbonejs.org/) to implement client-side Javascript functionality.
 
@@ -42,7 +42,7 @@ Javascript...
 } ).call( this );
 ```
 
-[register.xml](Standalone public etc register.xml)
+[register.xml](Standalone-public-etc-register.xml)
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -133,7 +133,7 @@ Tmpl.setNamespace( 'Thing', {
 
 ```
 
-To review, see the [previous section](Standalone Display and Populate a Form#display-a-form). Not the container element `<div id="thing_form_container" ...>...</div>`.
+To review, see the [previous section](Standalone-Display-and-Populate-a-Form#display-a-form). Not the container element `<div id="thing_form_container" ...>...</div>`.
 
 ```javascript
 ...
@@ -255,8 +255,8 @@ In Javascript Console:
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
+<b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone-Display-and-Populate-a-Form]]
 </td><td>
-<b>Next Topic:</b> [[6. Define Service Class|Standalone Define Service Class]]
+<b>Next Topic:</b> [[6. Define Service Class|Standalone-Define-Service-Class]]
 </td></tr></table>
 
