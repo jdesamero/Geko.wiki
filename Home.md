@@ -4,6 +4,6 @@ Welcome to the **Geko Framework** wiki!
 * [[Wordpress-based Development]]
 * [[Standalone Development]]
 * [Class Reference](Geko Class Reference)
-* [Framework Features](Geko Framework Reference)
+* [Framework Features](Geko Framework Features)
 * [jQuery Plugins](Geko jQuery Plugins)
 
