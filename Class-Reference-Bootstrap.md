@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
 ## Theory of Operation
 
@@ -25,7 +25,7 @@ Inflection takes place if a configuration array member has a boolean `TRUE` valu
 
 In the example above, the key `foo.mng` is broken up into 2 individual components, `foo` and `mng`. The components are looked up in an [abbreviation map](Class Reference Bootstrap#abbreviation-maps) to see if it can be expanded. In the case of `mng` it is expanded to `Manage`, and `foo`, which doesn't have a match is capitalized to `Foo`.
 
-The components are then brought together, using an underscore (`_`), which results into `Foo_Manage`. [Dynamic class resolution](Geko Framework Features#dynamic-class-resolution) rules are applied to `Foo_Manage` manage until a matching class is found, and fails silently if not resolved.
+The components are then brought together, using an underscore (`_`), which results into `Foo_Manage`. [Dynamic class resolution](Geko-Framework-Features#dynamic-class-resolution) rules are applied to `Foo_Manage` manage until a matching class is found, and fails silently if not resolved.
 
 So, to further clarify the example above, the existence of classes based on `foo.mng` is checked in the following order:
 
