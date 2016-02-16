@@ -46,6 +46,8 @@ The parent node is `<data>`. Javascript and CSS mappings then go into their resp
 | `src` | The actual URL which the Javascript or CSS file maps to. If referencing internal files, a [placeholder](Geko Framework-Features#placeholders) may be provided, such as: `##geko_template_url##` | `##geko_template_url##/css/thing.css` or `http://externaldomain.com/cool/script.js` |
 | `dependencies` | Identifiers that the file depend on. Multiple identifiers are separated with a space (` `) | `foo`, `bar-baz`, `thing-two thing-three`, etc. |
 
+## Using in a Layout Class
+
 **Example:**
 
 ```php
