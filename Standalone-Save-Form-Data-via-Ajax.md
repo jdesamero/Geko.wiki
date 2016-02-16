@@ -244,7 +244,6 @@ In Javascript Console:
 > }
 ```
 
-```
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
 </td><td>
