@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]] → [[Class Reference Wordpress Management]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference) → [Class Reference Wordpress Management](Class-Reference-Wordpress-Management)
 
 TO DO: Setup
 
