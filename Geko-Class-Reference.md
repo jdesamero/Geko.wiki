@@ -6,6 +6,7 @@
 * [Entity and Query Classes](Class Reference Entity and Query)
 * [Entity Object Methods](Class Reference Entity Object Methods)
 * [Query Object Methods](Class Reference Query Object Methods)
+* [Layout Class](Class Reference Layout)
 * [Service Class](Class Reference Service)
 * [HTML Element and Widget Classes](Class Reference HTML Element and Widget)
 * [SQL Query Builder Classes](Class Reference SQL Query Builder)
