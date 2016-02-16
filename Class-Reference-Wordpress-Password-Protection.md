@@ -6,8 +6,6 @@ To use, activate the plugin from the **Plugins** page from the backend of Wordpr
 
 Once activated, you can configure the plugin from **Settings > Password Protect**. Provide a username and password, and optional message, then click Update Options. Once saved, you will have to login once per session to view any frontend content.
 
-### Geko Password Protect Backend
-![Geko Password Protect Backend](http://geekoracle.com/clientview/doc/password-protect-backend.jpg)
-
-### Geko Password Protect Frontend
-![Geko Password Protect Frontend](http://geekoracle.com/clientview/doc/password-protect-frontend.jpg)
+| <a href="http://geekoracle.com/clientview/doc/password-protect-backend.jpg" target="_blank"><img src="http://geekoracle.com/clientview/doc/password-protect-backend.jpg" width="277" /></a> | <a href="http://geekoracle.com/clientview/doc/password-protect-frontend.jpg" target="_blank"><img src="http://geekoracle.com/clientview/doc/password-protect-frontend.jpg" width="277" /></a> |
+| :---: | :---: |
+| __Geko Password Protect Backend__ | __Geko Password Protect Frontend__ |
