@@ -231,6 +231,7 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 } ) );
 ...
+```
 
 ```
 In Javascript Console:
