@@ -25,17 +25,13 @@ Inflection takes place if a configuration array member has a boolean `TRUE` valu
 
 In the example above, the key `foo.mng` is broken up into 2 individual components, `foo` and `mng`. The components are looked up in an [abbreviation map](Class Reference Bootstrap#abbreviation-maps) to see if it can be expanded. In the case of `mng` it is expanded to `Manage`, and `foo`, which doesn't have a match is capitalized to `Foo`.
 
-The components are then brought together, using an underscore (`_`), which results into `Foo_Manage`. It is then checked to see if the `Foo_Manage` class exists, and if it does, `init()` is called on it, assuming it's a singleton class.
-
-If the class does not exist, it is then prefixed until a matching class is found. First, it starts with `Gloc_`, and then `Geko_Wp_` for a Wordpress deployment, and `Geko_App_` for a standalone deployment, and finally `Geko_`.
+The components are then brought together, using an underscore (`_`), which results into `Foo_Manage`. [Dynamic class resolution](Geko Framework Features#dynamic-class-resolution) rules are applied to `Foo_Manage` manage until a matching class is found, and fails silently if not resolved.
 
 So, to further clarify the example above, the existence of classes based on `foo.mng` is checked in the following order:
 
-* `Foo_Manage`
-* `Gloc_Foo_Manage`
-* `Geko_Wp_Foo_Manage` or `Geko_App_Foo_Manage` (depending on the deployment)
-* `Geko_Foo_Manage`
-* Finally, give up silently if no match is found
+`Foo_Manage` → `Gloc_Foo_Manage` → `Geko_Wp_Foo_Manage` or `Geko_App_Foo_Manage` (depending on the deployment) → `Geko_Foo_Manage` → Finally, give up silently if no match is found
+
+If a matching class is found and it is an instance of `Geko_Singleton_Abstract`, then it is initialized automatically by calling `init()` on it.
 
 What if the class we want to initialize is something like `Gloc_FooBar_Manage`? The `FooBar` component should be lowercase/underscore inflected to `foo_bar`, so the key can be written as `foo_bar.mng`. The key for something like `Gloc_FooBa_BazQuux_Manage` would be written as `foo_bar.baz_quux.mng`.
 
