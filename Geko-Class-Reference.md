@@ -2,27 +2,27 @@
 
 ## Wordpress and Standalone
 
-* [Bootstrap Class](Class Reference Bootstrap)
-* [Entity and Query Classes](Class Reference Entity and Query)
-* [Entity Object Methods](Class Reference Entity Object Methods)
-* [Query Object Methods](Class Reference Query Object Methods)
-* [Layout Class](Class Reference Layout)
-* [Service Class](Class Reference Service)
-* [HTML Element and Widget Classes](Class Reference HTML Element and Widget)
-* [SQL Query Builder Classes](Class Reference SQL Query Builder)
+* [Bootstrap Class](Class-Reference-Bootstrap)
+* [Entity and Query Classes](Class-Reference-Entity-and-Query)
+* [Entity Object Methods](Class-Reference-Entity-Object-Methods)
+* [Query Object Methods](Class-Reference-Query-Object-Methods)
+* [Layout Class](Class-Reference-Layout)
+* [Service Class](Class-Reference-Service)
+* [HTML Element and Widget Classes](Class-Reference-HTML-Element-and-Widget)
+* [SQL Query Builder Classes](Class-Reference-SQL-Query-Builder)
 
 ## Wordpress Only
 
-* [Management Classes](Class Reference Wordpress Management)
-	* [Language Management](Class Reference Wordpress Language Management)
-	* [Enumerations](Class Reference Wordpress Enumerations)
-	* [Email Notifications](Class Reference Wordpress Email Notifications)
-	* [Navigation Management](Class Reference Wordpress Navigation Management)
-	* [Password Protection](Class Reference Wordpress Password Protection)
-	* [Points System](Class Reference Wordpress Points System)
-* [Entity Metadata System](Class Reference Wordpress Entity Metadata System)
+* [Management Classes](Class-Reference-Wordpress-Management)
+	* [Language Management](Class-Reference-Wordpress-Language-Management)
+	* [Enumerations](Class-Reference-Wordpress-Enumerations)
+	* [Email Notifications](Class-Reference-Wordpress-Email-Notifications)
+	* [Navigation Management](Class-Reference-Wordpress-Navigation-Management)
+	* [Password Protection](Class-Reference-Wordpress-Password-Protection)
+	* [Points System](Class-Reference-Wordpress-Points-System)
+* [Entity Metadata System](Class-Reference-Wordpress-Entity-Metadata-System)
 
 ## Standalone Only
 
-* [Management Classes](Class Reference Standalone Management)
-* [Entity Metadata System](Class Reference Standalone Entity Metadata System)
+* [Management Classes](Class-Reference-Standalone-Management)
+* [Entity Metadata System](Class-Reference-Standalone-Entity-Metadata-System)
