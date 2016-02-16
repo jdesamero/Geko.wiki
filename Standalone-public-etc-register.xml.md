@@ -45,3 +45,25 @@ class Tmpl_Thing extends Gloc_Layout
 
 ```
 
+**Result:**
+
+```html
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+...
+
+<link id="thing" rel="stylesheet" type="text/css" href="https://somedomain.com/someproject/public/css/thing.css" />
+<link id="thing-bar" rel="stylesheet" type="text/css" href="https://somedomain.com/someproject/public/css/thing_bar.css" />
+
+...
+		
+<script id="thing" type="text/javascript" src="https://somedomain.com/someproject/public/js/Thing.js"></script>
+<script id="other" type="text/javascript" src="https://somedomain.com/someproject/public/js/Other.js"></script>
+<script id="thing-bar" type="text/javascript" src="https://somedomain.com/someproject/public/js/Thing/Bar.js"></script>
+
+...
+
+```
