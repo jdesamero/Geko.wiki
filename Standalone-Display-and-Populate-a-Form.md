@@ -133,7 +133,7 @@ public function echoContent() {
 | __Form Populated with Entity__ |
 
 <table><tr><td>
-<b>Previous Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone Use new*() Method in a Layout Class]]
+<b>Previous Topic:</b> [[[4. Display and Populate a Form|Standalone Display and Populate a Form)]]
 </td><td>
-<b>Next Topic:</b> [[5. Save Form Data via Ajax|Standalone Save Form Data via Ajax]]
+<b>Next Topic:</b> [[6. Define Service Class|Standalone Define Service Class]]
 </td></tr></table>
