@@ -60,7 +60,7 @@ public function echoContent() {
 
 ```
 
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" width="277" /></a> |
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_display_form.png" width="277" /></a> |
 | :---: |
 | __Listing Page__ |
 
