@@ -4,7 +4,7 @@
 
 ## Dynamic Class Resolution
 
-Dynamic class resolution allows for great flexibility in utilizing existing classes in the Geko Framework, while also allowing for them to be sub-classed if desired. Using hard-coded class names will paint you into a corner, and can be problematic if you decide to change your mind later on.
+Dynamic class resolution allows for great flexibility in utilizing existing classes in the Geko Framework, while also allowing for them to be sub-classed if desired. Using hard-coded class names will paint you into a corner, and can be problematic if you decide to change your mind later on. So, in some ways, this lets you future-proof your code.
 
 The general idea behind this is as follows, say you want to instantiate a class called `Thing`. Dynamic class resolution will see if the class exists, and if not, is then prefixed until a matching class is found. First, it starts with Gloc_, and then Geko_Wp_ for a Wordpress deployment, and Geko_App_ for a standalone deployment, and finally Geko_.
 
@@ -12,7 +12,16 @@ The order of resolution for `Thing` would be something like:
 
 `Thing` → `Gloc_Thing` → `Geko_Wp_Thing` or `Geko_App_Thing` → `Geko_Thing` → Finally, give up silently if no match is found
 
-The key here is the order of the prefixing used.
+The key here is the order of precedence, which essentially starts with the most specific case, and then will attempt to fall back onto more general classes:
+
+| Prefix | Description |
+| --- | --- |
+| (none) | Try exact name of class. |
+| `Gloc_` | Prefix of local project class hierarchy. |
+| `Geko_Wp_` or `Geko_App_` | Class hierarchy specific to Wordpress or Standalone deployment |
+| `Geko_` or `Geko_` | Main Geko Framework class hierarchy |
+
+So say you heavily use the `Geko_Wp_Post` function, and decide later to sub-class it to `Gloc_Post` because you want to add more functionality, then it won't be a problem. In a another scenario, say you're using a base class `Geko_Foo`. Down the future, if `Geko_Wp_Foo` or `Geko_App_Foo` were to be implemented, again there would be no further problems.
 
 ## Method Overloading
 
