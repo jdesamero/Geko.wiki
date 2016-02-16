@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
 ## Wordpress Deployment
 
@@ -6,13 +6,13 @@ Entity and query classes can be likened to the model/collection paradigm for MVC
 
 ### Index
 
-* [[Working with Wordpress Posts|Class Reference Entity and Query#working-with-wordpress-posts]]
-* [[Method Naming Conventions|Class Reference Entity and Query#method-naming-conventions]]
-* [[Standard Entity and Query Classes|Class Reference Entity and Query#standard-entity-and-query-classes]]
+* [Working with Wordpress Posts](Class-Reference-Entity-and-Query#working-with-wordpress-posts)
+* [Method Naming Conventions](Class-Reference-Entity-and-Query#method-naming-conventions)
+* [Standard Entity and Query Classes](Class-Reference-Entity-and-Query#standard-entity-and-query-classes)
 
 ## Working with Wordpress Posts
 
-_For background, see [Wordpress: The Loop](http://codex.wordpress.org/The_Loop)._
+> **Tip:** For background, see [Wordpress: The Loop](http://codex.wordpress.org/The_Loop).
 
 Below is some code, using standard Wordpress functions, that displays posts that excludes certain categories.
 
@@ -104,7 +104,7 @@ For convenience, you can use methods that begin with `escecho` and `escget` when
 
 ### Standard Entity and Query Classes
 
-_For background, see [Wordpress: Database Description](http://codex.wordpress.org/Database_Description)._
+> **Tip:** For background, see [Wordpress: Database Description](http://codex.wordpress.org/Database_Description).
 
 There are a number of entity and query classes which correspond to the various Wordpress database tables. These classes provide a uniform way to work with this data.
 
