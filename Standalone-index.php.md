@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
 ```php
 <?php
