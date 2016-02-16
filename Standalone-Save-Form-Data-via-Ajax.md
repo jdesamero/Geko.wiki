@@ -88,6 +88,14 @@ class Tmpl_Thing extends Gloc_Layout
 
 ```
 
+**Result:**
+
+```
+In Javascript Console:
+
+This is the thing...
+```
+
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
