@@ -17,6 +17,38 @@ The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https:/
 				Thing.php
 ```
 
+
+Javascript...
+
+```javascript
+( function() {
+	
+	var Geko = this.Geko;
+	var Gloc = this.Gloc;
+	
+	var Tmpl = this.Tmpl;
+	
+	var $ = this.jQuery;
+	
+	var scripts = Geko.Params.script;
+	
+	
+	Tmpl.setNamespace( 'Thing', {
+		
+		run: function( oParams ) {
+
+			console.log( 'This is the thing...' );
+			
+		}
+		
+	} );
+	
+	
+	
+} ).call( this );
+```
+
+
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
 </td><td>
