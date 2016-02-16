@@ -96,6 +96,24 @@ In Javascript Console:
 > This is the thing...
 ```
 
+## Step Two
+
+
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<data>	
+	<scripts>
+		
+		<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko" />
+		<file id="tmpl-status" src="##geko_template_url##/js/Tmpl/Status.js" dependencies="tmpl geko-jquery-geko_util geko-backstab-family" />
+		
+		<file id="tmpl-thing" src="##geko_template_url##/js/Tmpl/Thing.js" dependencies="tmpl-status" />
+		
+	</scripts>
+	...
+</data>
+```
+
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
