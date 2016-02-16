@@ -42,9 +42,9 @@ The parent node is `<data>`. Javascript and CSS mappings then go into their resp
 
 | Attribute | Description | Example |
 | --- | --- | --- |
-| `id` |  |  |
-| `src` |  |  |
-| `dependencies` |  |  |
+| `id` | The unique identified for a file. Must contain only lowercase letters (`a-z`), dashes (`-`), and underscores (`_`). | `thing-one`, `foo`, `bar_baz`, etc. |
+| `src` | The actual URL which the Javascript or CSS file maps to. |  |
+| `dependencies` | Identifiers that the file depend on. Multiple identifiers are separated with a space (` `) | `thing-two thing-three` |
 
 **Example:**
 
