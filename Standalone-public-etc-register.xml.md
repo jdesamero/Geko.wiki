@@ -2,7 +2,7 @@
 
 ## Theory of Operation
 
-The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier that are unique to each file. The identifiers can then be referenced in a [Layout Class](Standalone-public-etc-register.xml#using-in-a-layout-class) and the necessary `<script>` and `<link>` markups be generated automatically. This system handles dependencies between files, ensuring that files are loaded in the correct order, and also ensures that duplicates are not inadvertently loaded.
+The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier that are unique to each file. The identifiers can then be referenced in a [Layout Class](Standalone-public-etc-register.xml#using-identifiers-in-a-layout-class) and the necessary `<script>` and `<link>` markups be generated automatically. This system handles dependencies between files, ensuring that files are loaded in the correct order, and also ensures that duplicates are not inadvertently loaded.
 
 > **Tip:** The allowed characters in an identifier are: lowercase letters (`a-z`), dashes (`-`), and underscores (`_`) only.
 
@@ -46,7 +46,7 @@ The parent node is `<data>`. Javascript and CSS mappings then go into their resp
 | `src` | The actual URL which the Javascript or CSS file maps to. If referencing internal files, a [placeholder](Geko Framework-Features#placeholders) may be provided, such as: `##geko_template_url##` | `##geko_template_url##/css/thing.css` or `http://externaldomain.com/cool/script.js` |
 | `dependencies` | Identifiers that the file depend on. Multiple identifiers are separated with a space (` `) | `foo`, `bar-baz`, `thing-two thing-three`, etc. |
 
-## Using in a Layout Class
+## Using Identifiers in a Layout Class
 
 **Example:**
 
