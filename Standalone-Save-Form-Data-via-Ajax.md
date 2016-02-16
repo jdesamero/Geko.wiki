@@ -186,6 +186,16 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 ```
 
+Click the `Save` button and you should see the result below in the Javascript console.
+
+**Result:**
+
+```
+In Javascript Console:
+
+> Form was submitted
+```
+
 ## Step Four
 
 ```javascript
