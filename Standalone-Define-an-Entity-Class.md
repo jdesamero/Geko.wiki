@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Define Entity/Query/Manage Classes](Standalone-Define-Entity-Query-Manage-Classes)
 
 ## Retrieve Individual Entities Based on "id" or "slug"
 
@@ -76,7 +76,7 @@ printf(
 
 ```
 
-> **Tip:** The code above is being run in the [`echoContent()`](Standalone Define Query Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
+> **Tip:** The code above is being run in the [`echoContent()`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
 
 **Result:**
 
@@ -122,7 +122,7 @@ $sLink = $oMeat->getLink();
 
 ```
 
-> **Tip:** The code above is being run in the [`echoContent()`](Standalone Define Query Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
+> **Tip:** The code above is being run in the [`echoContent()`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
 
 **Result:**
 
@@ -157,7 +157,7 @@ public function echoContent() {
 
 ```
 
-> **Tip:** The code above is a method of [`Tmpl_Thing`](Standalone Define Query Class#get-the-number-of-retrieved-entities).
+> **Tip:** The code above is a method of [`Tmpl_Thing`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities).
 
 **Result:**
 
@@ -168,7 +168,7 @@ public function echoContent() {
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[2.2. Define a Query Class|Standalone Define a Query Class]]
+<b>Previous Topic:</b> [[2.2. Define a Query Class|Standalone-Define-a-Query-Class]]
 </td><td>
-<b>Next Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone Use new*() Method in a Layout Class]]
+<b>Next Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone-Use-new*()-Method-in-a-Layout Class]]
 </td></tr></table>
