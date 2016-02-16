@@ -154,6 +154,37 @@ run: function( oParams ) {
 
 ## Step Three
 
+```javascript
+...
+
+Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
+	...
+	collection: false,
+
+	itemView: {
+	
+		extend: {
+			
+			events: {
+				'submit form': 'submit'
+			},
+				
+			submit: function( e ) {
+				
+				console.log( 'Form was submitted' );
+					
+				return false;
+			}
+		}
+		
+	},
+		
+	listView: false
+
+} ) );
+...
+
+```
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
