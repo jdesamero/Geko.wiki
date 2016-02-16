@@ -120,7 +120,7 @@ var scripts = Geko.Params.script;
 Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 	
 	script: scripts,
-	name: 'profile',
+	name: 'thing',
 	
 	collection: false,
 		
