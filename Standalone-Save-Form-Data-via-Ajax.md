@@ -137,7 +137,7 @@ Tmpl.setNamespace( 'Thing', {
 ...
 run: function( oParams ) {
 
-	var eThingForm = $( '#thing_form' );
+	var eThingForm = $( '#thing_form_container' );
 	
 	var oDetailsModel = new Tmpl.Thing.Details.Model();
 	
