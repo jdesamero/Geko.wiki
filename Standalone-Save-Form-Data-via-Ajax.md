@@ -133,7 +133,7 @@ Tmpl.setNamespace( 'Thing', {
 
 ```
 
-To review, see the [previous section](Standalone Display and Populate a Form#display-a-form). The container `<div>` of the `<form>` has an id of `thing_form_container`.
+To review, see the [previous section](Standalone Display and Populate a Form#display-a-form). Not the container element `<div id="thing_form_container" ...>...</div>`.
 
 ```javascript
 ...
