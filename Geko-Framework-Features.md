@@ -28,6 +28,7 @@ So say you heavily use the `Geko_Wp_Post` function, and decide later to sub-clas
 **Examples:**
 
 | Overloaded Method | Class |
+| --- | --- |
 | `get*()` | `Geko_Entity` |
 | `echo*()` | `Geko_Entity` |
 | `new*()` | `Geko_Layout` |
