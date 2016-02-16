@@ -21,5 +21,5 @@ The only characters allowed are:
 | Example Values | Context |
 | --- | --- |
 | `##pfx##` | Database or SQL builder related |
-| `##Id##`, `##ThingType##`, `##foo_bar_baz##` | Entity related |
+| `##Id##`, `##ThingType##`, `##foo_bar_baz##`, etc. | Entity related |
 | `##geko_template_url##` | Constant evaluation |
