@@ -48,8 +48,8 @@ public function echoContent() {
 	?>
 	
 	...
-	<div class="col-lg-4">
-		<form id="thing_form">
+	<div id="thing_form_container" class="col-lg-4">
+		<form>
 			<?php echo strval( $oFormControls ); ?>
 			<button type="submit" class="btn btn-default">Save<span></span></button>
 		</form>
