@@ -2,7 +2,7 @@
 
 ## Theory of Operation
 
-The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier that are unique to each file. The identifiers can then be referenced in a [[Layout Class]] and the necessary `<script>` and `<link>` markups be generated automatically. This system handles dependencies between files, ensuring that files are loaded in the correct order, and also ensures that duplicates are not inadvertently loaded.
+The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier that are unique to each file. The identifiers can then be referenced in a [Layout Class](#using-in-a-layout-class) and the necessary `<script>` and `<link>` markups be generated automatically. This system handles dependencies between files, ensuring that files are loaded in the correct order, and also ensures that duplicates are not inadvertently loaded.
 
 > **Tip:** The allowed characters in an identifier are: lowercase letters (`a-z`), dashes (`-`), and underscores (`_`) only.
 
