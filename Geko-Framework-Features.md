@@ -59,6 +59,10 @@ class FooBar extends Geko_Entity
 
 ```
 
+The boilerplate code above is avoided since `Geko_Entity` implements the `__call()` magic method that dynamically handles non-existent `get*()` and `echo*()` calls and produces the expected behavior.
+
+> **Tip:** If the existing behavior of the overloaded methods is not quite what you want, you still have the option of implementing your own concrete methods. This simply overrides the default overloaded behavior with your own.
+
 **Examples:**
 
 | Overloaded Method | Class |
