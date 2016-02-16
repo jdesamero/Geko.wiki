@@ -75,14 +75,14 @@ class Tmpl_Thing extends Gloc_Layout
 
 ...
 
-<link id="thing" rel="stylesheet" type="text/css" href="https://somedomain.com/someproject/public/css/thing.css" />
-<link id="thing-bar" rel="stylesheet" type="text/css" href="https://somedomain.com/someproject/public/css/thing_bar.css" />
+<link id="thing" rel="stylesheet" type="text/css" href="http://somedomain.com/someproject/public/css/thing.css" />
+<link id="thing-bar" rel="stylesheet" type="text/css" href="http://somedomain.com/someproject/public/css/thing_bar.css" />
 
 ...
 		
-<script id="thing" type="text/javascript" src="https://somedomain.com/someproject/public/js/Thing.js"></script>
-<script id="other" type="text/javascript" src="https://somedomain.com/someproject/public/js/Other.js"></script>
-<script id="thing-bar" type="text/javascript" src="https://somedomain.com/someproject/public/js/Thing/Bar.js"></script>
+<script id="thing" type="text/javascript" src="http://somedomain.com/someproject/public/js/Thing.js"></script>
+<script id="other" type="text/javascript" src="http://somedomain.com/someproject/public/js/Other.js"></script>
+<script id="thing-bar" type="text/javascript" src="http://somedomain.com/someproject/public/js/Thing/Bar.js"></script>
 
 ...
 
