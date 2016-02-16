@@ -66,6 +66,7 @@ class Tmpl_Thing extends Gloc_Layout
 			jQuery( document ).ready( function( $ ) {
 				
 				Tmpl.Thing.run( oParams );
+				
 			} );
 			
 		</script>		
