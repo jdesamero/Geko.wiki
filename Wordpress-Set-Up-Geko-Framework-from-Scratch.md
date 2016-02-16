@@ -57,7 +57,7 @@ This will list the files and directories that have been added to your directory.
 
 Next, you can set up your database and `wp-config.php` file. Open your database software of choice (we're using Navicat). Connect to your server and create a new database. Once this is done, be sure to grant full privileges to the user you will use in the `wp_config.php` file.
 
-> **Note:** In Navicat, this is done by clicking 'User' on the menu bar, then right clicking the user and selecting 'Edit'. From here, click 'Add Privilege' above the list of existing privileges. This will open a window in which you can select your newly created database and check off all permissions. Be sure to save.
+> **Tip:** To set user privileges in Navicat, click 'User' on the menu bar, then right clicking the user and selecting 'Edit'. From here, click 'Add Privilege' above the list of existing privileges. This will open a window in which you can select your newly created database and check off all permissions. Be sure to save.
 
 Next, in your browser, navigate to your `[some.domain.com]/scratch/wp-admin/install.php`. Follow the steps and input your database name (the one you just created), your username (the one you just granted privileges to), and the password that corresponds to the username. Leave **Database Host** as `localhost`. Changing **Table Prefix** is optional - `wp_` is a standard Wordpress prefix. 
 
