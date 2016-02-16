@@ -107,6 +107,7 @@ class Tmpl_Aux_Main extends Gloc_Layout
 		
 		<head>
 			...
+			<!-- "script" and "link" tags rendered here -->
 			<?php $this->doHead(); ?>
 			...
 		</head>
