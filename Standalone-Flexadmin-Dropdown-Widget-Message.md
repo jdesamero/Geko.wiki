@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Flexadmin Widgets](Standalone Flexadmin Widgets) → [Dropdown Widget](Standalone Flexadmin Dropdown Widget)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Flexadmin Widgets](Standalone-Flexadmin-Widgets) → [Dropdown Widget](Standalone-Flexadmin-Dropdown-Widget)
 
-Refer to [Dropdown Widget Section](Standalone Flexadmin Dropdown Widget) for general usage.
+Refer to [Dropdown Widget Section](Standalone-Flexadmin-Dropdown-Widget) for general usage.
 
 **Example:**
 
