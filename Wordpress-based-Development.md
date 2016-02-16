@@ -4,22 +4,22 @@ You will learn how to create a **Geko Theme** which utilizes the **Geko Core Plu
 
 ## Basics
 
-* [Installation/Setup](Wordpress-Installation-Setup)
-	* [Set Up Wordpress and Geko Framework from Scratch](Wordpress-Set-Up-Geko-Framework-from-Scratch)
-* [Geko Base Themes](Wordpress-Geko-Base-Themes)
-	* [Create a Geko Theme from Scratch](Wordpress-Create-a-Geko-Theme-from-Scratch)
-* [Theme Development](Wordpress-Theme-Development)
-	* [includes/functions.inc.php](Wordpress-includes-functions.inc.php)
-	* [layout_main.php](Wordpress-layout_main.php)
-	* [Layout Conditionals](Wordpress-Layout-Conditionals)
-	* [Layout Class Naming Conventions](Wordpress-Layout-Class-Naming-Conventions)
-	* [layout_widgets.php](Wordpress-layout_widgets.php)
-	* [Advanced Custom Fields Pro Integration](Wordpress-Advanced-Custom-Fields-Pro-Integration)
-	* [Working with Post and Page Attachments](Wordpress-Working-with-Post-and-Page-Attachments)
-	* [Navigation](Wordpress-Geko-Theme-Navigation)
-	* [Pagination](Wordpress-Geko-Theme-Pagination)
-	* [Other Layout Class Features](Wordpress-Other-Layout-Class-Features)
-* [Wordpress Geko Core Plugin](Wordpress-Geko-Core-Plugin)
+&nbsp;&nbsp;&nbsp; 1. [Installation/Setup](Wordpress-Installation-Setup)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.1. [Set Up Wordpress and Geko Framework from Scratch](Wordpress-Set-Up-Geko-Framework-from-Scratch)<br />
+&nbsp;&nbsp;&nbsp; 2. [Geko Base Themes](Wordpress-Geko-Base-Themes)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2. [Create a Geko Theme from Scratch](Wordpress-Create-a-Geko-Theme-from-Scratch)<br />
+&nbsp;&nbsp;&nbsp; 3. [Theme Development](Wordpress-Theme-Development)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1. [includes/functions.inc.php](Wordpress-includes-functions.inc.php)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2. [layout_main.php](Wordpress-layout_main.php)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.3. [Layout Conditionals](Wordpress-Layout-Conditionals)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.4. [Layout Class Naming Conventions](Wordpress-Layout-Class-Naming-Conventions)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.5. [layout_widgets.php](Wordpress-layout_widgets.php)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.6. [Advanced Custom Fields Pro Integration](Wordpress-Advanced-Custom-Fields-Pro-Integration)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.7. [Working with Post and Page Attachments](Wordpress-Working-with-Post-and-Page-Attachments)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.8. [Navigation](Wordpress-Geko-Theme-Navigation)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.9. [Pagination](Wordpress-Geko-Theme-Pagination)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.10. [Other Layout Class Features](Wordpress-Other-Layout-Class-Features)<br />
+&nbsp;&nbsp;&nbsp; 4. [Wordpress Geko Core Plugin](Wordpress-Geko-Core-Plugin)<br />
 
 ## Advanced Functionality
 
