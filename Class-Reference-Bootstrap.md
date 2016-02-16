@@ -186,7 +186,7 @@ $oBoot->config( array(
 | `geo` | Geography |
 | `currency` | Currency |
 | `path` | Path |
-| `load_ext` | Load Extensions |
+| `load_ext` | Load External Files |
 | `db` | Database |
 | `sess` | Session |
 | `consts` | Constants |
@@ -240,7 +240,7 @@ The bootstrap class file is defined in `.../<project-folder>/public/library/Gloc
 | `currency` | Currency |
 | `logger` | Logger |
 | `path` | Path |
-| `load_ext` | Load Extensions |
+| `load_ext` | Load External Files |
 | `db` | `Geko_Db_*` |
 | `sess` | `Geko_App_Session` |
 | `match` | `*Match` |
