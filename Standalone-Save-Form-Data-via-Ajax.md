@@ -38,12 +38,9 @@ Javascript...
 		run: function( oParams ) {
 
 			console.log( 'This is the thing...' );
-			
 		}
 		
 	} );
-	
-	
 	
 } ).call( this );
 ```
