@@ -38,8 +38,13 @@ An example setup is illustrated below:
 </data>
 ```
 
-The parent node is `<data>`. Javascript and CSS mappings then go into their respective `<scripts>` and `<styles>` nodes. Inside the `<scripts>` and `<styles>` nodes go the `<file>` nodes which then map into actual files.
+The parent node is `<data>`. Javascript and CSS mappings then go into their respective `<scripts>` and `<styles>` nodes. Inside the `<scripts>` and `<styles>` nodes go the `<file>` nodes which then map into actual files. The `<file>` nodes have the following attributes:
 
+| Attribute | Description | Example |
+| --- | --- | --- |
+| `id` |  |  |
+| `src` |  |  |
+| `dependencies` |  |  |
 
 **Example:**
 
