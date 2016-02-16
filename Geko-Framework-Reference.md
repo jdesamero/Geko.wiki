@@ -19,6 +19,7 @@ The only characters allowed are:
 **Examples:**
 
 | Example Value | Context |
+| --- | --- |
 | `##pfx##` | Database or SQL builder related |
 | `##SomeThing##` | Entity related |
 | `##geko_template_url##` | Constant evaluation |
