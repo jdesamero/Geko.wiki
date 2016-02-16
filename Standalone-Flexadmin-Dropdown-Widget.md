@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Flexadmin Widgets](Standalone Flexadmin Widgets)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Flexadmin Widgets](Standalone-Flexadmin-Widgets)
 
-Refer to [Flexadmin Widgets Section](Standalone Flexadmin Widgets#theory-of-operation) for general usage.
+Refer to [Flexadmin Widgets Section](Standalone-Flexadmin-Widgets#theory-of-operation) for general usage.
 
 **Example:**
 
@@ -86,8 +86,8 @@ The `slimscroll` jQuery plugin is applied to `<li id="alert_scroll">...</li>`.
 
 | Type |
 | --- |
-| [`alert`](Standalone Flexadmin Dropdown Widget Alert) |
-| [`message`](Standalone Flexadmin Dropdown Widget Message) |
-| [`task`](Standalone Flexadmin Dropdown Widget Task) |
-| [`user`](Standalone Flexadmin Dropdown Widget User) |
+| [`alert`](Standalone-Flexadmin-Dropdown-Widget-Alert) |
+| [`message`](Standalone-Flexadmin-Dropdown-Widget-Message) |
+| [`task`](Standalone-Flexadmin-Dropdown-Widget-Task) |
+| [`user`](Standalone-Flexadmin-Dropdown-Widget-User) |
 
