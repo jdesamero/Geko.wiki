@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Installation/Setup](Wordpress Installation Setup)
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development) → [Installation/Setup](Wordpress-Installation-Setup)
 
 **Prerequisites:**
 
@@ -10,7 +10,7 @@ The following will outline how to set up a Wordpress installation and theme from
 
 Note that this type of setup has a number of uses/advantages:
 
-* when making enhancements to the **Geko Framework** itself, allows developers to push changes via `git` to the [[Geko repository|https://github.com/jdesamero/Geko]] on [[GitHub|https://github.com]]
+* when making enhancements to the **Geko Framework** itself, allows developers to push changes via `git` to the [Geko repository](https://github.com/jdesamero/Geko) on [GitHub](https://github.com)
 * makes it easy get most up-to-date code via `git pull`
 
 **1. Uncompress Wordpress**
@@ -44,7 +44,7 @@ The new directory the clone creates (`Geko`) will become your `wp-content` folde
 
 You will now need to copy some files and folders from `wp-content-old` to `wp-content`. First copy all sub-folders and files from `languages`. You can also copy all sub-folders and files of `plugins` and `themes` over into their respective folders.
 
-_Note: When moving files around, it may be easier to use an SFTP client rather than the terminal._
+> **Note:** When moving files around, it may be easier to use an SFTP client rather than the terminal.
 
 **5. Create a `.gitignore` file**
 
@@ -57,7 +57,7 @@ This will list the files and directories that have been added to your directory.
 
 Next, you can set up your database and `wp-config.php` file. Open your database software of choice (we're using Navicat). Connect to your server and create a new database. Once this is done, be sure to grant full privileges to the user you will use in the `wp_config.php` file.
 
-_In Navicat, this is done by clicking 'User' on the menu bar, then right clicking the user and selecting 'Edit'. From here, click 'Add Privilege' above the list of existing privileges. This will open a window in which you can select your newly created database and check off all permissions. Be sure to save._
+> **Note:** In Navicat, this is done by clicking 'User' on the menu bar, then right clicking the user and selecting 'Edit'. From here, click 'Add Privilege' above the list of existing privileges. This will open a window in which you can select your newly created database and check off all permissions. Be sure to save.
 
 Next, in your browser, navigate to your `[some.domain.com]/scratch/wp-admin/install.php`. Follow the steps and input your database name (the one you just created), your username (the one you just granted privileges to), and the password that corresponds to the username. Leave **Database Host** as `localhost`. Changing **Table Prefix** is optional - `wp_` is a standard Wordpress prefix. 
 
