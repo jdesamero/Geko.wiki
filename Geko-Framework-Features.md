@@ -25,6 +25,14 @@ So say you heavily use the `Geko_Wp_Post` function, and decide later to sub-clas
 
 ## Method Overloading
 
+**Examples:**
+
+| Overloaded Method | Class |
+| `get*()` | `Geko_Entity` |
+| `echo*()` | `Geko_Entity` |
+| `new*()` | `Geko_Layout` |
+| `once*()` | `Geko_Layout` |
+
 ## Placeholders
 
 Placeholders in the Geko Framework are string fragments within a larger string and are replaced with an evaluated value where appropriate. This makes for more maintainable and portable code. Geko Framework placeholders will have two hashes (`#`) on both ends (e.g. `##Id##` or `##ThingType##`).
