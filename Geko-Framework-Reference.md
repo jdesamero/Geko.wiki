@@ -18,8 +18,8 @@ The only characters allowed are:
 
 **Examples:**
 
-| Example Values | Context |
+| Context | Example Usage |
 | --- | --- |
-| `##pfx##` | Database or SQL builder related |
-| `##Id##`, `##ThingType##`, `##foo_bar_baz##`, etc. | Entity related |
-| `##geko_template_url##` | Constant evaluation |
+| Database or SQL builder database prefix | `##pfx##table_name` |
+| Entity output formatting | `##Id##: ##ThingType## (##foo_bar_baz##)` |
+| Constant evaluation | `##geko_template_url##/path/to/some/file.js` |
