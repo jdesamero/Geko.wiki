@@ -51,6 +51,8 @@ The classes will be resolved in the following order, depending on which is match
 * `Thing` → `Gloc_Thing` → `Geko_App_Thing` → `Geko_Thing`
 * `Thing_Query` → `Gloc_Thing_Query` → `Geko_App_Thing_Query` → `Geko_Thing_Query`
 
+Why go through all this trouble? Let's say, there's an implementation of `Geko_App_Thing` that already exists. If you don't want to create a `Gloc_Thing` sub-class, since you currently have no reason to do so, then you'll be instantiating a `Geko_App_Thing`. If down the road you change your mind and decide that you want to sub-class it, simply implement `Gloc_Thing` (in `.../<project-dir>/public/library/Gloc/Thing.php`) and you're good to go.
+
 <table><tr><td>
 <b>Previous Topic:</b> [[2.3. Define an Entity Class|Standalone Define an Entity Class]]
 </td><td>
