@@ -45,6 +45,38 @@ Javascript...
 } ).call( this );
 ```
 
+```php
+<?php
+
+class Tmpl_Thing extends Gloc_Layout
+{
+		
+	protected $_mScripts = 'tmpl-thing';
+	
+	
+	public function echoHeadLate() {
+		
+		$aJsonParams = array();
+		
+		?>
+		<script type="text/javascript">
+			
+			var oParams = <?php echo Geko_Json::encode( $aJsonParams ); ?>;
+			
+			jQuery( document ).ready( function( $ ) {
+				
+				Tmpl.Thing.run( oParams );
+			} );
+			
+		</script>		
+		<?php
+	}
+	...
+
+}
+
+```
+
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
