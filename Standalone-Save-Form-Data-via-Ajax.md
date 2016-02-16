@@ -113,6 +113,26 @@ In Javascript Console:
 
 ```
 
+```javascript
+...
+var scripts = Geko.Params.script;
+
+Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
+	
+	script: scripts,
+	name: 'profile',
+	
+	collection: false,
+		
+	listView: false
+		
+} ) );
+
+Tmpl.setNamespace( 'Thing', {
+...
+
+```
+
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone Display and Populate a Form]]
