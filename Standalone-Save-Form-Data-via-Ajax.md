@@ -93,7 +93,7 @@ class Tmpl_Thing extends Gloc_Layout
 ```
 In Javascript Console:
 
-This is the thing...
+> This is the thing...
 ```
 
 
