@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
-The primary function of the class Geko_App_Entity_Manage is to define the database schema on an entity (see the [Entity and Query Classes](Class-Reference Entity and Query#standalone-deployment) section).
+The primary function of the class Geko_App_Entity_Manage is to define the database schema on an entity (see the [Entity and Query Classes](Class-Reference-Entity-and-Query#standalone-deployment) section).
 
 This class is typically sub-classed under the `Gloc` to create the desired structures.
 
@@ -63,7 +63,7 @@ class Gloc_Bootstrap extends Geko_App_Bootstrap
 
 ```
 
-Another method to instantiate the manage class is via the `config()` method of the `Gloc_Bootstrap` class, which is called in the [`index.php`](Standalone index.php) file. This is the preferred method of instantiation.
+Another method to instantiate the manage class is via the `config()` method of the `Gloc_Bootstrap` class, which is called in the [`index.php`](Standalone-index.php) file. This is the preferred method of instantiation.
 
 ```php
 <?php
@@ -78,4 +78,4 @@ $oBoot->config( array(
 
 ```
 
-> **Tip:** The `foo.mng` parameter above is inflected and ultimately resolves to `Gloc_Foo_Manage`. For more information see [Bootstrap Class: Inflection of Configuration Array Members](Class Reference Bootstrap#inflection-of-configuration-array-members).
+> **Tip:** The `foo.mng` parameter above is inflected and ultimately resolves to `Gloc_Foo_Manage`. For more information see [Bootstrap Class: Inflection of Configuration Array Members](Class-Reference-Bootstrap#inflection-of-configuration-array-members).
