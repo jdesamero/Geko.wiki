@@ -60,9 +60,9 @@ public function echoContent() {
 
 ```
 
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_display_form.png" width="277" /></a> |
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_display_form.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_display_form.png" width="277" /></a> |
 | :---: |
-| __Listing Page__ |
+| __Blank Form__ |
 
 ## Populate a Form
 
@@ -97,6 +97,10 @@ public function echoContent() {
 
 ```
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_array.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_array.png" width="277" /></a> |
+| :---: |
+| __Form Populated with Associative Array__ |
+
 ### Using an Entity Object
 
 ```php
@@ -123,6 +127,10 @@ public function echoContent() {
 }
 
 ```
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_entity.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_entity.png" width="277" /></a> |
+| :---: |
+| __Form Populated with Entity__ |
 
 <table><tr><td>
 <b>Previous Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone Use new*() Method in a Layout Class]]
