@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Flexadmin Widgets](Standalone Flexadmin Widgets)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Flexadmin Widgets](Standalone-Flexadmin-Widgets)
 
-Refer to [Flexadmin Widgets Section](Standalone Flexadmin Widgets#theory-of-operation) for general usage.
+Refer to [Flexadmin Widgets Section](Standalone-Flexadmin-Widgets#theory-of-operation) for general usage.
 
 **Example:**
 
@@ -84,7 +84,7 @@ echo strval( $oTableWidget );
 
 | Attribute | Type | Allowed Values |
 | --- | --- | --- |
-| [`color`](Standalone Flexadmin Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone Flexadmin Widgets#the-color-attribute) |
+| [`color`](Standalone-Flexadmin-Widgets#the-color-attribute) | String | See: [The `color` Attribute](Standalone-Flexadmin-Widgets#the-color-attribute) |
 | `columns` | Array |  |
-| [`content`](Standalone Flexadmin Widgets#the-content-attribute) | Array | See: [The `content` Attribute](Standalone Flexadmin Widgets#the-content-attribute) |
+| [`content`](Standalone-Flexadmin-Widgets#the-content-attribute) | Array | See: [The `content` Attribute](Standalone-Flexadmin-Widgets#the-content-attribute) |
 | `format` | String | `bordered`, `condensed`, `striped`, `hover` |
