@@ -1,8 +1,8 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]] → [Define Entity/Query/Manage Classes](Standalone Define Entity Query Manage Classes)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Define Entity/Query/Manage Classes](Standalone-Define-Entity-Query-Manage-Classes)
 
 ## Define Table Schema
 
-The classes defined in the previous section don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class (which is an instance of [`Geko_App_Entity_Manage`](Class Reference Standalone Management). The table schema is constructed by using a [`Geko_Sql_Table`](Class Reference SQL Query Builder#geko_sql_table-class) object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
+The classes defined in the previous section don't do much yet, so time to add some functionality. The first step is to define a database table schema in the `start()` method of the `Gloc_Thing_Manage` class (which is an instance of [`Geko_App_Entity_Manage`](Class-Reference-Standalone-Management). The table schema is constructed by using a [`Geko_Sql_Table`](Class-Reference-SQL-Query-Builder#geko_sql_table-class) object, instead of a raw database query, which allows for greater flexibility. The information can then be used later on to query database records.
 
 ```php
 <?php
@@ -45,7 +45,7 @@ class Gloc_Thing_Manage extends Geko_App_Entity_Manage
 
 ```
 
-By adding the code above to the `Gloc_Thing_Manage` class, the table `##pfx##thing` will be created in the database if it doesn't exist. But first, the `Gloc_Thing_Manage` class has to be initialized when the web application first loads. This can be done a number of ways, but the most succinct way is by defining a parameter when calling the `$oBoot->config()` method in the [`index.php`](Standalone index.php) file.
+By adding the code above to the `Gloc_Thing_Manage` class, the table `##pfx##thing` will be created in the database if it doesn't exist. But first, the `Gloc_Thing_Manage` class has to be initialized when the web application first loads. This can be done a number of ways, but the most succinct way is by defining a parameter when calling the `$oBoot->config()` method in the [`index.php`](Standalone-index.php) file.
 
 ```php
 <?php
@@ -63,12 +63,12 @@ $oBoot->config( array(
 
 <!--- -->
 
-> **Tip:** The `##pfx##` [placeholder](Geko Framework-Features#placeholders) value is automatically replaced by the `GEKO_DB_TABLE_PREFIX` constant, defined in [`config.inc.php`](Standalone config.inc.php). So say the value of the prefix constant is `someapp_`, then the full table name above will be `someapp_thing`.
+> **Tip:** The `##pfx##` [placeholder](Geko-Framework-Features#placeholders) value is automatically replaced by the `GEKO_DB_TABLE_PREFIX` constant, defined in [`config.inc.php`](Standalone-config.inc.php). So say the value of the prefix constant is `someapp_`, then the full table name above will be `someapp_thing`.
 
 <table><tr><td>
-<b>Previous Topic:</b> [[2. Define Entity/Query/Manage Classes|Standalone Define Entity Query Manage Classes]]
+<b>Previous Topic:</b> [[2. Define Entity/Query/Manage Classes|Standalone-Define-Entity-Query-Manage-Classes]]
 </td><td>
-<b>Next Topic:</b> [[2.2. Define a Query Class|Standalone Define a Query Class]]
+<b>Next Topic:</b> [[2.2. Define a Query Class|Standalone-Define-a-Query-Class]]
 </td></tr></table>
 
 
