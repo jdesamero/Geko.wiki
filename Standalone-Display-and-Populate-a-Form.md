@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
 ## Display a Form
 
@@ -133,7 +133,7 @@ public function echoContent() {
 | __Form Populated with Entity__ |
 
 <table><tr><td>
-<b>Previous Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone Use new*() Method in a Layout Class]]
+<b>Previous Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone-Use-new*()-Method-in-a-Layout-Class]]
 </td><td>
-<b>Next Topic:</b> [[5. Save Form Data via Ajax|Standalone Save Form Data via Ajax]]
+<b>Next Topic:</b> [[5. Save Form Data via Ajax|Standalone-Save-Form-Data-via-Ajax]]
 </td></tr></table>
