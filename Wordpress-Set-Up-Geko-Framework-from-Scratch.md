@@ -50,7 +50,7 @@ You will now need to copy some files and folders from `wp-content-old` to `wp-co
 
 You can now create a `.gitignore` file for your Wordpress site. Return to your terminal, and run the following command from `wp-content`: `git commit -m '<Testing only'`
 
-This will list the files and directories that have been added to your directory. Copy this list from your terminal and create a `.gitignore` file in `wp-content`, then paste the list. Be sure to add an asterisk(`*`) after any item that ends with a forward slash(`/`). Also be sure to remove the hashes(`#`) and tabbing.
+This will list the files and directories that have been added to your directory. Copy this list from your terminal and create a `.gitignore` file in `wp-content`, then paste the list. Be sure to add an asterisk (`*`) after any item that ends with a forward slash (`/`). Also be sure to remove the hashes (`#`) and tabbing.
 
 
 **6. Set up Database and `wp-config.php`**
