@@ -110,7 +110,7 @@ In Javascript Console:
 		
 </scripts>
 ...
-</data>
+
 ```
 
 
