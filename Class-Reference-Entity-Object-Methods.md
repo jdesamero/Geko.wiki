@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Geko Class Reference]]
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
 ## Class Hierarchy
 
@@ -44,7 +44,7 @@ These methods are used to get data from the `Geko_Entity_Query` instance. Method
 
 ### `get*()` Methods
 
-The `get*()` [overloaded methods](Geko Framework Features#method-overloading) are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are handled using the `__call()` magic method, and the trailing value (camel-cased) is used to retrieve meaningful information when possible.
+The `get*()` [overloaded methods](Geko-Framework-Features#method-overloading) are used to retrieve the various data points that belong to an entity. Non-existent methods that begin with `get*()` are handled using the `__call()` magic method, and the trailing value (camel-cased) is used to retrieve meaningful information when possible.
 
 #### Matching Properties
 
@@ -134,7 +134,7 @@ $oMeat->getTimeModified( 'H:i:s' );
 
 ### `echo*()` Methods
 
-The `echo*()` [overloaded methods](Geko Framework Features#method-overloading) are the counterparts of `get*()` methods, so that instead of returning a value, the values are simply output directly or echoed.
+The `echo*()` [overloaded methods](Geko-Framework-Features#method-overloading) are the counterparts of `get*()` methods, so that instead of returning a value, the values are simply output directly or echoed.
 
 The matching of properties work in the exact same way as with the `get*()` methods. This time around, we check for the existence of a concrete `get*()` method, and the contents of that are output directly.
 
