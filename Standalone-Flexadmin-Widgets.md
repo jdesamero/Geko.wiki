@@ -1,8 +1,8 @@
-[Main](/jdesamero/Geko/wiki) → [[Standalone Development]]
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
 ## Theory of Operation
 
-Flexadmin widgets are classes that extend [Geko_Html_Widget](Class Reference HTML Element and Widget#geko_html_widget-class). This provides a programmatic, server-side way to output Flexadmin markup, rather than manually hard-coding HTML markup.
+Flexadmin widgets are classes that extend [Geko_Html_Widget](Class-Reference-HTML-Element-and-Widget#geko_html_widget-class). This provides a programmatic, server-side way to output Flexadmin markup, rather than manually hard-coding HTML markup.
 
 The `Geko_Html_Widget::create()` factory method, or the equivalent `_gw()` function takes the following arguments:
 
