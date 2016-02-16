@@ -6,6 +6,10 @@ The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`)
 
 > **Tip:** The allowed characters in an identifier are: lowercase letters (`a-z`), dashes (`-`), and underscores (`_`) only.
 
+<!--- -->
+
+> **Important:** Under no circumstances should other special characters be used as an identifier, particularly a space (` `). The space character is used as a delimiter for multiple identifiers specified in one string (e.g. `'thing-one thing-two thing-three'`.
+
 **Setup:**
 
 ```xml
