@@ -119,5 +119,5 @@ class Tmpl_Aux_Main extends Gloc_Layout
 
 ```
 
-
+The [`Geko_App_Bootstrap`](Class Reference Bootstrap#standalone-deployment) class has a 'load_ext' component that handles the loading of the `register.xml` file.
 
