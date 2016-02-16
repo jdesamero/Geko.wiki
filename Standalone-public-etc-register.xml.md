@@ -2,7 +2,7 @@
 
 ## Theory of Operation
 
-The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier.
+The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`) is used to map actual Javascript or CSS file paths into an identifier that are unique to each file. The identifiers can then be referenced in a [[Layout Class]] and the necessary `<script>` and `<link>` markups be generated automatically. This system handles dependencies between files, ensuring that files are loaded in the correct order, and also ensures that duplicates are not inadvertently loaded.
 
 > **Tip:** The allowed characters in an identifier are: lowercase letters (`a-z`), dashes (`-`), and underscores (`_`) only.
 
@@ -10,7 +10,7 @@ The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`)
 
 > **Important:** Under no circumstances should other special characters be used as an identifier, particularly a space (` `). The space character is used as a delimiter for multiple identifiers specified in one string (e.g. `'thing-one thing-two thing-three'`.
 
-**Setup:**
+An example setup is illustrated below:
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -37,6 +37,9 @@ The file `register.xml` (located in `.../<project-dir>/public/etc/register.xml`)
 	
 </data>
 ```
+
+The parent node is `<data>`. Javascript and CSS mappings then go into their respective `<javascript>` and `<styles>` nodes.
+
 
 **Example:**
 
