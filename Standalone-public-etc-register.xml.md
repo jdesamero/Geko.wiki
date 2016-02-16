@@ -87,3 +87,42 @@ class Tmpl_Thing extends Gloc_Layout
 ...
 
 ```
+
+Extra points...
+
+```php
+<?php
+
+//
+class Tmpl_Aux_Main extends Gloc_Layout
+{
+	...
+	public function echoMain() {
+		...
+
+		?><!DOCTYPE html>
+		<html lang="en">
+		
+		<head>
+			...
+			<?php $this->doHead(); ?>
+			...
+		</head>
+		
+		<body ...>
+			...
+		</body>
+		
+		</html>
+		<?php
+		
+	}
+	
+	
+	
+}
+
+```
+
+
+
