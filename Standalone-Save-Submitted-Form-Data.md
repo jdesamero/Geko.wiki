@@ -81,3 +81,20 @@ itemView: {
 
 ```
 
+
+```
+In Javascript Console:
+
+>  Object {
+>	context="service",
+>	request= Object {
+>		_action="update",
+>		description="Please enter a description!",
+> 		first_name="Please enter a name!",
+> 		label="Please enter a label!",
+>		thing_type="Please select a thing type!"
+>	},
+>	status=999,
+>	testing="abc 123"
+> }
+```
