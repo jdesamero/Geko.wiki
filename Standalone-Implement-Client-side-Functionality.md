@@ -15,7 +15,7 @@ The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https:/
 5. [Implement Input Validation](Standalone-Implement-Input-Validation)
 6. [Implement `status` Functionality](Standalone-Implement-status-Functionality)
 
-> **Note:** We're taking thing tutorial only as far as displaying client-side input validation errors on the form. The actual saving of data is discussed in the [Save Submitted Form Data Section](Standalone-Save-Submitted-Form-Data).
+> **Note:** We're taking this section of the tutorial only as far as displaying client-side input validation errors on the form. The actual saving of data is discussed in the [Save Submitted Form Data Section](Standalone-Save-Submitted-Form-Data).
 
 ## Troubleshooting
 
