@@ -44,6 +44,10 @@ itemView: {
 
 ```
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_success_notification.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_success_notification.png" width="277" /></a> |
+| :---: |
+| __"Success" Notification__ |
+
 <table><tr><td>
 <b>Previous Topic:</b> [[6.2. Define an Entity Record Class|Standalone-Define-an-Entity-Record-Class]]
 </td><td>
