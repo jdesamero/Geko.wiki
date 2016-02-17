@@ -42,3 +42,35 @@ Geko.SomeThing.Cool.doStuff( ... );
 ...
 ```
 
+The primary namespace for above is `Geko`, but how would a new namespace be implemented, such as `Gloc`? It is accomplished simply using the following code:
+
+```javascript
+...
+
+var Gloc = {
+		
+	setNamespace: function() {
+		Geko._setNamespace.apply( Gloc, arguments );
+	}
+		
+};
+
+...
+```
+
+We can now use that to name-space `Gloc.FooBar.Baz`.
+
+```javascript
+...
+
+Gloc.setNamespace( 'FooBar.Baz', {
+
+	'doSomeStuff': function( oArgs ) {
+		// add functionality here
+		...
+	}
+
+} );
+
+...
+```
