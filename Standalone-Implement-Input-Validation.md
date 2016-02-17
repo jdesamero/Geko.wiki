@@ -75,6 +75,18 @@ itemView: {
 ...
 ```
 
+
+In Javascript Console:
+
+>  Object {
+>	description="Please enter a description!",
+> 	first_name="Please enter a name!",
+> 	label="Please enter a label!",
+>	thing_type="Please select a thing type!"
+> }
+```
+
+
 <table><tr><td>
 <b>Previous Topic:</b> [[5.4. Implement Backstab Model Functionality|Standalone-Implement-Backstab-Model-Functionality]]
 </td><td>
