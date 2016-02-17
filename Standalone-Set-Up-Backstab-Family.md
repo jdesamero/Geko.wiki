@@ -33,6 +33,8 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 		
 } ) );
 
+// The above will set up Thing.Details.Model and Thing.Details.ItemView
+
 Tmpl.setNamespace( 'Thing', {
 ...
 
