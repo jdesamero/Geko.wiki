@@ -48,7 +48,7 @@ Javascript...
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <data>	
 	<scripts>
-		<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko" />
+		<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko geko-jquery-geko_util geko-backstab-family" />	
 		<file id="tmpl-thing" src="##geko_template_url##/js/Tmpl/Thing.js" dependencies="tmpl" />
 	</scripts>
 	...
@@ -97,19 +97,6 @@ In Javascript Console:
 ```
 
 ## Step Two
-
-
-```xml
-...
-<scripts>
-		
-	<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko geko-jquery-geko_util geko-backstab-family" />	
-	<file id="tmpl-thing" src="##geko_template_url##/js/Tmpl/Thing.js" dependencies="tmpl" />
-	
-</scripts>
-...
-
-```
 
 ```javascript
 ...
