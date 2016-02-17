@@ -2,6 +2,10 @@
 
 ## Directory Structure
 
+Project specific Javascript files are saved in the `.../<project-dir>/public/js/` folder. For the sake of consistency, Javascript files meant to work with a particular layout class should follow the same naming convention as the layout class instead.
+
+For instance, if the layout class is `Tmpl_Thing`, then the corresponding Javascript file should be saved in `.../js/Tmpl/Thing.js`.
+
 ```
 .../<project-dir>/
 	public/
@@ -12,6 +16,8 @@
 			Tmpl/
 				Thing.php
 ```
+
+## Create the Javascript File
 
 Javascript...
 
@@ -40,7 +46,9 @@ Javascript...
 } ).call( this );
 ```
 
+## Add the Javascript File to register.xml
 
+Create an entry for the file on [register.xml](Standalone-public-etc-register.xml):
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -56,6 +64,8 @@ Javascript...
 	...
 </data>
 ```
+
+> **Tip:** What is `../js/Tmpl/Status.js`? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
 
 ```php
 <?php
