@@ -84,7 +84,7 @@ class Srv_Thing extends Gloc_Service
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[6.1. Define a Service Class|Standalone-Define-a-Service-Class]]
+<b>Previous Topic:</b> [[5.1. Define a Service Class|Standalone-Define-a-Service-Class]]
 </td><td>
-<b>Next Topic:</b> [[6.3. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
+<b>Next Topic:</b> [[5.3. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
 </td></tr></table>
