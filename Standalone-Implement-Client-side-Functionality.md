@@ -1,6 +1,14 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
+## Goal
+
+The goal of this tutorial is to understand how Javascript client-side functionality is accomplished using the Geko Framework. The intent is to minimize the amount of inline Javascript code in a page template, and instead have this all encapsulated in it's own Javascript file.
+
+Javascript files are managed using the [register.xml](Standalone-public-etc-register.xml) system to ensure that files are organized, consistent, and easy to maintain.
+
 The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https://github.com/jdesamero/Backstab)/[Backbone](http://backbonejs.org/) to implement client-side Javascript functionality.
+
+## Set up Javascript file and Add to register.xml
 
 ## Directory Structure
 
@@ -42,7 +50,7 @@ Javascript...
 } ).call( this );
 ```
 
-[register.xml](Standalone-public-etc-register.xml)
+
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -100,7 +108,7 @@ In Javascript Console:
 > This is the thing...
 ```
 
-## Step Two
+## Set up `Backstab` Family
 
 ```javascript
 ...
@@ -141,7 +149,7 @@ run: function( oParams ) {
 ...
 ```
 
-## Step Three
+## Handle Form Submission
 
 ```javascript
 ...
@@ -242,6 +250,14 @@ In Javascript Console:
 >	description="I am a meat snack."
 > }
 ```
+
+## Implement Input Validation
+
+(Content to come...)
+
+## Implement `status` Functionality
+
+(Content to come...)
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone-Display-and-Populate-a-Form]]
