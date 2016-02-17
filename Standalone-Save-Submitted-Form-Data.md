@@ -180,7 +180,6 @@ class Srv_Thing extends Gloc_Service
 			
 		}
 		
-		
 	}
 	
 }
