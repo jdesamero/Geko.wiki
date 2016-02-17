@@ -135,5 +135,5 @@ public function echoContent() {
 <table><tr><td>
 <b>Previous Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone-Use-new*()-Method-in-a-Layout-Class]]
 </td><td>
-<b>Next Topic:</b> [[5. Save Form Data via Ajax|Standalone-Implement-Client-side-Functionality]]
+<b>Next Topic:</b> [[5. Implement Client-side Functionality|Standalone-Implement-Client-side-Functionality]]
 </td></tr></table>
