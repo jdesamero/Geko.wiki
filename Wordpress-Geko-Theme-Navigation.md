@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development) → [Theme Development](Wordpress-Theme-Development)
 
-Page navigation is achieved via the [[Geko Navigation Management Plugin|Navigation Management]].
+Page navigation is achieved via the [Geko Navigation Management Plugin](Class-Reference-Wordpress-Navigation-Management).
 
 
 ```php
