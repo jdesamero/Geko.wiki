@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development)
 
 A layout class responsible for rendering a particular page template (eg: `homepage.php`) can be used to output JSON formatted data for use in AJAX calls.
 
