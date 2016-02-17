@@ -185,3 +185,48 @@ class Srv_Thing extends Gloc_Service
 }
 
 ```
+
+## Implement "Success" Notification
+
+```javascript
+...
+
+itemView: {
+	
+	...
+	
+	extend: {
+		
+		...
+		
+		submit: function( e ) {
+			
+			....
+			
+			this.model.save( this.getModelDataFromElem(), {
+				success: function( oModel, oRes ) {
+					
+					if ( oRes.error ) {
+						
+						_this.status.errors( oRes.error_details, oRes.error_msg, oRes.error );							
+					
+					} else {
+						
+						_this.status.success( 'Thing was successfully modified!' );
+					}
+					
+					_this.status.loading( false );
+				}
+			} );
+			
+			return false;
+		},
+		
+		...
+		
+	}
+	
+},
+...
+
+```
