@@ -1,1 +1,1 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development)
