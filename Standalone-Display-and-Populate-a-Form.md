@@ -134,7 +134,7 @@ public function echoContent() {
 | __Form Populated with Entity__ |
 
 <table><tr><td>
-<b>Previous Topic:</b> [[3. Use `new*()` Method in a Layout Class|Standalone-Use-new*()-Method-in-a-Layout-Class]]
+<b>Previous Topic:</b> [[2.4. Use `new*()` Method in a Layout Class|Standalone-Use-new*()-Method-in-a-Layout-Class]]
 </td><td>
-<b>Next Topic:</b> [[5. Implement Client-side Functionality|Standalone-Implement-Client-side-Functionality]]
+<b>Next Topic:</b> [[4. Implement Client-side Functionality|Standalone-Implement-Client-side-Functionality]]
 </td></tr></table>
