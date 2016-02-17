@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development) → [Theme Development](Wordpress-Theme-Development)
 
 In the `functions.inc.php`, initialize the Gloc_Post_Meta and/or Gloc_Page_Meta classes
 
