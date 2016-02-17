@@ -4,7 +4,7 @@
 
 The goal of this tutorial is to...
 
-## Define Service Class
+## Define a Service Class
 
 ```php
 <?php
@@ -106,7 +106,7 @@ In Javascript Console:
 > }
 ```
 
-## Define Entity Record Class
+## Define an Entity Record Class
 
 ```php
 <?php
@@ -190,7 +190,7 @@ class Srv_Thing extends Gloc_Service
 
 ```
 
-## Implement "Success" Notification
+## Implement Client-side "Success" Notification
 
 ```javascript
 ...
