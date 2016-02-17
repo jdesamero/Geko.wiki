@@ -5,9 +5,40 @@ The PHP classes in the Geko Framework are structured in a sort of of hierarchy, 
 The theory around this is as follows, say you have a class `Gloc_FooBar_Baz`. If there is very specific Javascript functionality associated with it, it would be through some Javascript object `Gloc.FooBar.Baz`. So in an actual Javascript file:
 
 ```javascript
+...
 
 Gloc.FooBar.Baz.doSomeStuff( ... );
 
+...
 ```
 
+The Geko Framework provides a facility to allow for creating the name-spaced object structure above. This is accomplished using the `Geko` Javascript object (`register.xml` id: `geko`).
+
+So, to name-space something like `Geko_SomeThing_Cool`, you would do the following:
+
+```javascript
+...
+
+Geko.setNamespace( 'SomeThing.Cool', {
+
+	'doStuff': function( oArgs ) {
+		// add functionality here
+		...
+	}
+
+} );
+
+...
+
+```
+
+It would be then used like so:
+
+```javascript
+...
+
+Geko.SomeThing.Cool.doStuff( ... );
+
+...
+```
 
