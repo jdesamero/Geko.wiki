@@ -44,7 +44,7 @@ In Javascript Console:
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5.2. Set Up Backstab Family|Standalone-Set-Up-Backstab-Family]]
+<b>Previous Topic:</b> [[4.2. Set Up Backstab Family|Standalone-Set-Up-Backstab-Family]]
 </td><td>
-<b>Next Topic:</b> [[5.4. Implement Backstab Model Functionality|Standalone-Implement-Backstab-Model-Functionality]]
+<b>Next Topic:</b> [[4.4. Implement Backstab Model Functionality|Standalone-Implement-Backstab-Model-Functionality]]
 </td></tr></table>
