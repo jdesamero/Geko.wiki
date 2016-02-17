@@ -1,6 +1,6 @@
 ## Framework Stuff
 
-* [Geko.js](Geko-Client-side-Geko.js)
+* [Namespacing](Geko-Client-side-Namespacing)
 
 ## jQuery Plugins
 
