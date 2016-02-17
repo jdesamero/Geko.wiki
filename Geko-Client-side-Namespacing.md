@@ -76,3 +76,5 @@ Gloc.setNamespace( 'FooBar.Baz', {
 
 ...
 ```
+
+> **Tip:** The primary namespace object always is used to set new hierarchies, not the subs. So, in the above example ``Gloc.FooBar.setNamespace( ... )`` is not going to work.
