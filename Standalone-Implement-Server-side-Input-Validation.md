@@ -24,6 +24,10 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ```
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" width="277" /></a> |
+| :---: |
+| __Server-side Errors Triggered__ |
+
 <table><tr><td>
 <b>Previous Topic:</b> [[6.3. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
 </td></tr></table>
