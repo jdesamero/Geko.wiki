@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
+## Goal
+
+The goal of this tutorial is to...
+
 ## Define Service Class
 
 ```php
