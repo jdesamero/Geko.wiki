@@ -8,9 +8,9 @@ The [`Backstab` library](https://github.com/jdesamero/Backstab) provides enhance
 
 To understand how this works, let's cover the three main entities involved:
 
-* Model - An object with properties, which can trigger events when modified.
-* Collection - A container for a bunch of Model objects. Can also trigger events when it is mutated (e.g. Models are added or removed).
-* View - This is essentially a DOM node in your web application. A View can subscribe to a Model or Collection's events so that it can manipulate itself accordingly.
+* **Model** - An object with properties, which can trigger events when modified.
+* **Collection** - A container for a bunch of Model objects. Can also trigger events when it is mutated (e.g. Models are added or removed).
+* **View** - This is essentially a DOM node in your web application. A View can subscribe to a Model or Collection's events so that it can manipulate itself accordingly.
 
 The theory then is that you simply mutate your Model or Collection instances (and not the Views), and then the Views respond accordingly.
 
