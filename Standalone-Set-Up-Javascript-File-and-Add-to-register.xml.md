@@ -69,7 +69,9 @@ To load the Javascript file we created above into the template, first we need to
 
 > **Tip:** What is `../js/Tmpl/Status.js` used for? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
 
-In the `Tmpl_Thing` class, we need to set `$_mScripts` to `tmpl-thing`. That should take care of loading the Javascript file and all of its dependencies.
+In the `Tmpl_Thing` class, we need to set `$_mScripts` to `tmpl-thing`. That should take care of loading the Javascript file and all of its dependencies. We also need to implement `echoHeadLate()`, which has Javascript code that calls `Tmpl.Thing.run()`.
+
+> **Tip:** The `$aJsonParams` PHP array allows us to pass server-side values to the client-side, which is encoded into JSON using the `Geko_Json::encode()` method.
 
 ```php
 <?php
@@ -103,6 +105,8 @@ class Tmpl_Thing extends Gloc_Layout
 }
 
 ```
+
+To test the code above simply load `http://somedomain.com/thing/` (change URL accordingly to your deployment) and you should get the result below in your Javascript console.
 
 **Result:**
 
