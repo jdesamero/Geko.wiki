@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development)
 
 The Geko Core Plugin offers a simple and straightforward way to populate forms. This is handy for implementing content filtering systems among other things.
 
