@@ -103,11 +103,9 @@ In Javascript Console:
 ...
 <scripts>
 		
-	<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko" />
-	<file id="tmpl-status" src="##geko_template_url##/js/Tmpl/Status.js" dependencies="tmpl geko-jquery-geko_util geko-backstab-family" />
-		
-	<file id="tmpl-thing" src="##geko_template_url##/js/Tmpl/Thing.js" dependencies="tmpl-status" />
-		
+	<file id="tmpl" src="##geko_template_url##/js/Tmpl.js" dependencies="geko geko-jquery-geko_util geko-backstab-family" />	
+	<file id="tmpl-thing" src="##geko_template_url##/js/Tmpl/Thing.js" dependencies="tmpl" />
+	
 </scripts>
 ...
 
