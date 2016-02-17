@@ -65,7 +65,7 @@ Create an entry for the file on [register.xml](Standalone-public-etc-register.xm
 </data>
 ```
 
-> **Tip:** What is `../js/Tmpl/Status.js`? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
+> **Tip:** What is `../js/Tmpl/Status.js` used for? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
 
 ```php
 <?php
