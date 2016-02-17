@@ -1,5 +1,7 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)
 
+> **Tip:** The [`Backstab` Javascript library](https://github.com/jdesamero/Backstab) provides enhancements to the [`backbone.js` Framework](http://backbonejs.org/).
+
 ```javascript
 ...
 var scripts = Geko.Params.script;
