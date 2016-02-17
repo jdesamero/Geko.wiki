@@ -58,7 +58,7 @@ In Javascript Console:
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5.3. Handle Form Submission|Standalone-Handle-Form-Submission]]
+<b>Previous Topic:</b> [[4.3. Handle Form Submission|Standalone-Handle-Form-Submission]]
 </td><td>
-<b>Next Topic:</b> [[5.5. Implement Input Validation|Standalone-Implement-Input-Validation]]
+<b>Next Topic:</b> [[4.5. Implement Input Validation|Standalone-Implement-Input-Validation]]
 </td></tr></table>
