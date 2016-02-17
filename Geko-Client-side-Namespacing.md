@@ -14,7 +14,7 @@ Gloc.FooBar.Baz.doSomeStuff( ... );
 
 The Geko Framework provides a facility to allow for creating the name-spaced object structure above. This is accomplished using the `Geko` Javascript object (`register.xml` id: `geko`).
 
-So, to name-space something like `Geko_SomeThing_Cool`, you would do the following:
+So, to name-space something like `Geko_SomeThing_Cool`, you would use the `Geko.setNamespace()` method:
 
 ```javascript
 ...
