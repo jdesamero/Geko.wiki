@@ -73,8 +73,6 @@ public function echoContent() {
 
 By using the Flexadmin Form Controls Widget, we can easily populate the form by supplying an associative array, or an entity object.
 
-> **Tip:** hghg
-
 ### Using an Associative Array
 
 ```php
@@ -106,6 +104,8 @@ public function echoContent() {
 
 ```
 
+> **Tip:** The keys specified in `$aFormData` must match the keys specified in `$aControls`.
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_array.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_array.png" width="277" /></a> |
 | :---: |
 | __Form Populated with Associative Array__ |
@@ -136,6 +136,8 @@ public function echoContent() {
 }
 
 ```
+
+> **Tip:** The property names of the entity (`$oThing`) must match the keys specified in `$aControls`.
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_entity.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_populate_form_with_entity.png" width="277" /></a> |
 | :---: |
