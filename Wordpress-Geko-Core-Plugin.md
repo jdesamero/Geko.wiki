@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development)
 
 The Geko Core Plugin contains shared libraries/code for other Geek Oracle themes and plugins. This is 
 where PHP classes prefixed with `Geko*` can be found, as well as a number of correspoding jQuery plugins. 
@@ -10,9 +10,9 @@ CSS files.
 
 ## Index
 
-* [[Directory Structure|Geko Core Plugin#directory-structure]]
-* [[index.php|Geko Core Plugin#loaderincphp]]
-* [[conf/register.xml|Geko Core Plugin#confregisterxml]]
+* [Directory Structure](Geko-Core-Plugin#directory-structure)
+* [index.php](Geko-Core-Plugin#loader.inc.php)
+* [conf/register.xml](Geko-Core-Plugin#conf-register.xml)
 
 Back to [Home](/jdesamero/Geko/wiki)
 
