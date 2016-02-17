@@ -1,6 +1,6 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development) → [Theme Development](Wordpress Theme Development)
 
-For a comprehensive list of available options, see the [Bootstrap Class](Class Reference Bootstrap#wordpress-deployment).
+For a comprehensive list of available options, see the [Bootstrap Class](Class-Reference-Bootstrap#wordpress-deployment).
 
 The Bootstrap class is defined in `.../<theme-folder>/includes/library/Gloc/Bootstrap.php`.
 
