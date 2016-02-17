@@ -40,7 +40,7 @@ run: function( oParams ) {
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5.1. Set Up Javascript File and Add to register.xml|Standalone-Set-Up-Javascript-File-and-Add-to-register.xml]]
+<b>Previous Topic:</b> [[4.1. Set Up Javascript File and Add to register.xml|Standalone-Set-Up-Javascript-File-and-Add-to-register.xml]]
 </td><td>
-<b>Next Topic:</b> [[5.3. Handle Form Submission|Standalone-Handle-Form-Submission]]
+<b>Next Topic:</b> [[4.3. Handle Form Submission|Standalone-Handle-Form-Submission]]
 </td></tr></table>
