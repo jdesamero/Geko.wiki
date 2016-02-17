@@ -28,4 +28,56 @@ class Srv_Thing extends Gloc_Service
 
 ```
 
+```javascript
+...
+
+Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
+	
+	...
+	
+	model: {
+		
+		params: {
+			autoUrl: 'srv',
+			params: '_action=update'
+		},
+		
+		extend: {
+			...
+
+
+```
+
+```javascript
+...
+
+itemView: {
+	
+	...
+	
+	extend: {
+		
+		...
+		
+		submit: function( e ) {
+			
+			var _this = this;
+			
+			this.status.reset().loading( true );
+			
+			this.model.save( this.getModelDataFromElem(), {
+				success: function( oModel, oRes ) {
+					
+					console.log( oRes );
+					
+					_this.status.loading( false );
+				}
+			} );
+			
+			return false;
+		},
+		
+		...
+
+```
 
