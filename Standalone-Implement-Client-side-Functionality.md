@@ -8,7 +8,7 @@ Javascript files are managed using the [register.xml](Standalone-public-etc-regi
 
 The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https://github.com/jdesamero/Backstab)/[Backbone](http://backbonejs.org/) to implement client-side Javascript functionality.
 
-1. [Set up Javascript file and Add to register.xml](Standalone-Set-up-Javascript-file-and-Add-to-register.xml)
+1. [Set up Javascript file and Add to `register.xml`](Standalone-Set-up-Javascript-file-and-Add-to-register.xml)
 2. [Set up `Backstab` Family](Standalone-Set-up-Backstab-Family)
 3. [Handle Form Submission](Standalone-Handle-Form-Submission)
 4. [Implement `Backstab` Model Functionality](Standalone-Implement-Backstab-Model-Functionality)
