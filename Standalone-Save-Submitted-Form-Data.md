@@ -14,7 +14,7 @@ The goal of this tutorial is to...
 (Content to come...)
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5.6. Implement status Functionality|Standalone-Implement-status-Functionality]]
+<b>Previous Topic:</b> [[4.6. Implement status Functionality|Standalone-Implement-status-Functionality]]
 </td><td>
-<b>Next Topic:</b> [[6.1. Define a Service Class|Standalone-Define-a-Service-Class]]
+<b>Next Topic:</b> [[5.1. Define a Service Class|Standalone-Define-a-Service-Class]]
 </td></tr></table>
