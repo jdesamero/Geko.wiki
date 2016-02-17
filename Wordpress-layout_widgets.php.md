@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]] → [Theme Development](Wordpress Theme Development)
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development) → [Theme Development](Wordpress-Theme-Development)
 
 The `layout_widgets.php` file has the code for the `Gloc_Layout_Widgets` class. As the name suggests, 
 it's a class where you can place code for re-useable widgets such as navigation menus, pagination links, 
