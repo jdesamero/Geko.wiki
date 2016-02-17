@@ -72,7 +72,9 @@ Now that the files are created, we're going to add functionality to each class t
 
 2. As useful the default query object is, it needs to be be further customized in the [`Entity Query Class`](Standalone-Define-a-Query-Class) so that query parameters can be passed to it.
 
-3. Finally, add some minor modifications to the [`Entity Class`](Standalone-Define-an-Entity-Class), so that we can access individual entities directly (e.g. by id), without having to use the `Entity Query Class`.
+3. Add some minor modifications to the [`Entity Class`](Standalone-Define-an-Entity-Class), so that we can access individual entities directly (e.g. by id), without having to use the `Entity Query Class`.
+
+4. Finally, we'll dynamically instantiate classes using the `new*()` [overloaded methods](Geko Framework Features#method-overloading) in a Layout Class, as this offers greater flexibility, rather than using straight-up class names.
 
 ## Troubleshooting
 
