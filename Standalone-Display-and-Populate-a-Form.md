@@ -31,7 +31,8 @@ public function echoContent() {
 		'thing_type' => array(
 			'type' => 'select',
 			'icon' => 'tag',
-			'choices' => $aThingTypes
+			'choices' => $aThingTypes,
+			'empty_option' => 'Select Thing Type'
 		),
 		'description' => array(
 			'type' => 'textarea',
