@@ -193,7 +193,7 @@ In Javascript Console:
 > Form was submitted
 ```
 
-## Step Four
+## Implement `Backstab` Model Functionality
 
 ```javascript
 ...
