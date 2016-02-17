@@ -101,3 +101,88 @@ In Javascript Console:
 >	testing="abc 123"
 > }
 ```
+
+## Define Entity Record Class
+
+```php
+<?php
+
+//
+class Gloc_Thing_Record extends Geko_Entity_Record
+{
+	
+	
+	
+}
+
+```
+
+```php
+<?php
+
+class Gloc_Thing extends Geko_App_Entity
+{
+	...
+
+	public function init() {
+		
+		parent::init();
+		
+		$this->addDelegate( 'Gloc_Thing_Record' );
+		
+		return $this;
+	}
+
+	...
+
+}
+
+```
+
+```php
+<?php
+
+class Srv_Thing extends Gloc_Service
+{
+	...
+	
+	public function processUpdate() {
+	
+		$sName = trim( $_REQUEST[ 'name' ] );
+		$sLabel = trim( $_REQUEST[ 'label' ] );		
+		$sThingType = trim( $_REQUEST[ 'thing_type' ] );
+		$sDescription = trim( $_REQUEST[ 'description' ] );
+		
+		
+		$sSlug = 'beef_jerky';
+		$oThing = $this->newThing( $sSlug );
+		
+		
+		try {
+			
+			$oThing
+				
+				->setName( $sName )
+				->setLabel( $sLabel )
+				->setThingType( $sThingType )
+				->setDescription( $sDescription )
+				
+				->save()
+				
+			;
+			
+		} catch ( Exception $e ) {
+				
+			$this
+				->setResponseValue( 'error', 'exception' )
+				->setResponseValue( 'error_msg', $e->getMessage() )
+			;
+			
+		}
+		
+		
+	}
+	
+}
+
+```
