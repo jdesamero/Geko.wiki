@@ -29,5 +29,5 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 | __Server-side Errors Triggered__ |
 
 <table><tr><td>
-<b>Previous Topic:</b> [[6.3. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
+<b>Previous Topic:</b> [[5.3. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
 </td></tr></table>
