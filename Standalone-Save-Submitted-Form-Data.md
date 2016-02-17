@@ -230,3 +230,29 @@ itemView: {
 ...
 
 ```
+
+## Implement Server-side Validation
+
+```php
+<?php
+
+//
+class Gloc_Thing_Record extends Geko_Entity_Record
+{
+	
+	// input validation
+	public function validate( $aValues, $sMode ) {
+		
+		$aErrors = array();
+		
+		$aErrors[ 'name' ] = 'Force server-side "name" validation error';
+		$aErrors[ 'thing_type' ] = 'Force server-side "thing_type" validation error';
+		
+		return $aErrors;
+		
+	}
+	
+}
+
+```
+
