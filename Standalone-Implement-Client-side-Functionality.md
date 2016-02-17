@@ -15,6 +15,10 @@ The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https:/
 5. [Implement Input Validation](Standalone-Implement-Input-Validation)
 6. [Implement `status` Functionality](Standalone-Implement-status-Functionality)
 
+## Troubleshooting
+
+(Content to come...)
+
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone-Display-and-Populate-a-Form]]
 </td><td>
