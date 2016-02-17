@@ -75,10 +75,9 @@ itemView: {
 ...
 ```
 
-
+```
 In Javascript Console:
 
-```
 >  Object {
 >	description="Please enter a description!",
 > 	first_name="Please enter a name!",
