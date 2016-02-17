@@ -22,7 +22,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.4. [Implement `Backstab` Model Functionality](Standalone-Implement-Backstab-Model-Functionality)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.5. [Implement Input Validation](Standalone-Implement-Input-Validation)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.6. [Implement `status` Functionality](Standalone-Implement-status-Functionality)<br />
-&nbsp;&nbsp;&nbsp; 6. [Define Service Class](Standalone-Define-Service-Class)<br />
+&nbsp;&nbsp;&nbsp; 6. [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)<br />
 
 ## Basics
 
