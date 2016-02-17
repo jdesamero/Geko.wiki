@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Define Entity/Query/Manage Classes](Standalone-Define-Entity-Query-Manage-Classes)
 
 Layout classes employ [dynamic class resolution](Geko-Framework-Features#dynamic-class-resolution) rules via the `new*()` method.
 
@@ -56,5 +56,5 @@ Why go through all this trouble? Let's say, there's an implementation of `Geko_A
 <table><tr><td>
 <b>Previous Topic:</b> [[2.3. Define an Entity Class|Standalone-Define-an-Entity-Class]]
 </td><td>
-<b>Next Topic:</b> [[4. Display and Populate a Form|Standalone-Display-and-Populate-a-Form]]
+<b>Next Topic:</b> [[3. Display and Populate a Form|Standalone-Display-and-Populate-a-Form]]
 </td></tr></table>
