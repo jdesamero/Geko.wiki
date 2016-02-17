@@ -50,7 +50,7 @@ Let's implement the file `.../js/Tmpl/Thing.js`. All we're doing at this point i
 
 ## Add the Javascript File to register.xml
 
-Create an entry for the file on [register.xml](Standalone-public-etc-register.xml):
+To load the Javascript file we created above into the template, first we need to create an entry for the file on [register.xml](Standalone-public-etc-register.xml). Follow the set up outlined below:
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -68,6 +68,8 @@ Create an entry for the file on [register.xml](Standalone-public-etc-register.xm
 ```
 
 > **Tip:** What is `../js/Tmpl/Status.js` used for? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
+
+In the `Tmpl_Thing` class, we need to set `$_mScripts` to `tmpl-thing`. That should take care of loading the Javascript file and all of its dependencies.
 
 ```php
 <?php
