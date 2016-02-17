@@ -18,6 +18,6 @@ The Geko Framework utilizes [jQuery](https://jquery.com/) and [Backstab](https:/
 <table><tr><td>
 <b>Previous Topic:</b> [[4. Display and Populate a Form|Standalone-Display-and-Populate-a-Form]]
 </td><td>
-<b>Next Topic:</b> [[6. Define Service Class|Standalone-Define-Service-Class]]
+<b>Next Topic:</b> [[5.1 Set up Javascript file and Add to register.xml|Standalone-Set-up-Javascript-file-and-Add-to-register.xml]]
 </td></tr></table>
 
