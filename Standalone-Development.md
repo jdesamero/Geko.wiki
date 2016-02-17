@@ -23,6 +23,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.5. [Implement Input Validation](Standalone-Implement-Input-Validation)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.6. [Implement `status` Functionality](Standalone-Implement-status-Functionality)<br />
 &nbsp;&nbsp;&nbsp; 6. [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.1. [Define a Service Class](Standalone-Define-a-Service-Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.2. [Define an Entity Record Class](Standalone-Define-an-Entity-Record-Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.3. [Implement Client-side "Success" Notification](Standalone-Implement-Client-side-Success-Notification)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.4. [Implement Server-side Input Validation](Standalone-Implement-Server-side-Input-Validation)<br />
 
 ## Basics
 
