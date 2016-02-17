@@ -100,7 +100,7 @@ In Javascript Console:
 
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5. Implement Client-side Functionality|Standalone-Implement-Client-side-Functionality]]
+<b>Previous Topic:</b> [[4. Implement Client-side Functionality|Standalone-Implement-Client-side-Functionality]]
 </td><td>
-<b>Next Topic:</b> [[5.2. Set Up Backstab Family|Standalone-Set-up-Backstab-Family]]
+<b>Next Topic:</b> [[4.2. Set Up Backstab Family|Standalone-Set-up-Backstab-Family]]
 </td></tr></table>
