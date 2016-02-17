@@ -102,7 +102,7 @@ In Javascript Console:
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[6. Save Submitted Form Data|Standalone-Save-Submitted-Form-Data]]
+<b>Previous Topic:</b> [[5. Save Submitted Form Data|Standalone-Save-Submitted-Form-Data]]
 </td><td>
-<b>Next Topic:</b> [[6.2. Define an Entity Record Class|Standalone-Define-an-Entity-Record-Class]]
+<b>Next Topic:</b> [[5.2. Define an Entity Record Class|Standalone-Define-an-Entity-Record-Class]]
 </td></tr></table>
