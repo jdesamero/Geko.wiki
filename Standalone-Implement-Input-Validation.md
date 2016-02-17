@@ -11,17 +11,15 @@ model: {
 		validate: function( oAttrs ) {
 			
 			var oErr = {};
-			
-			
-			//// acount details
-			
+
+
 			var sName = oAttrs.name;
 			
 			if ( !sName ) {
-				oErr.first_name = 'Please enter a name!';
+				oErr.name = 'Please enter a name!';
 			} else {
 				if ( !sName.match( /^[a-z0-9_-]+$/i ) ) {
-					oErr.first_name = 'Invalid name format was provided!';
+					oErr.name = 'Invalid name format was provided!';
 				}
 			}
 			
