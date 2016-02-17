@@ -42,6 +42,8 @@ Geko.SomeThing.Cool.doStuff( ... );
 ...
 ```
 
+## Specify Another Primary Namespace
+
 The primary namespace for above is `Geko`, but how would a new namespace be implemented, such as `Gloc`? It is accomplished simply using the following code:
 
 ```javascript
