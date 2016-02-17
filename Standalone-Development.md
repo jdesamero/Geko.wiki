@@ -15,7 +15,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.3. [Define an Entity Class](Standalone-Define-an-Entity-Class)<br />
 &nbsp;&nbsp;&nbsp; 3. [Use `new*()` Method in a Layout Class](Standalone-Use-new*()-Method-in-a-Layout-Class)<br />
 &nbsp;&nbsp;&nbsp; 4. [Display and Populate a Form](Standalone-Display-and-Populate-a-Form)<br />
-&nbsp;&nbsp;&nbsp; 5. [Save Form Data via Ajax](Standalone-Save-Form-Data-via-Ajax)<br />
+&nbsp;&nbsp;&nbsp; 5. [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)<br />
 &nbsp;&nbsp;&nbsp; 6. [Define Service Class](Standalone-Define-Service-Class)<br />
 
 ## Basics
