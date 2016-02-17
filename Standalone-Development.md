@@ -13,20 +13,20 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1. [Define a Manage Class](Standalone-Define-a-Manage-Class)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2. [Define a Query Class](Standalone-Define-a-Query-Class)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.3. [Define an Entity Class](Standalone-Define-an-Entity-Class)<br />
-&nbsp;&nbsp;&nbsp; 3. [Use `new*()` Method in a Layout Class](Standalone-Use-new*()-Method-in-a-Layout-Class)<br />
-&nbsp;&nbsp;&nbsp; 4. [Display and Populate a Form](Standalone-Display-and-Populate-a-Form)<br />
-&nbsp;&nbsp;&nbsp; 5. [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.1. [Set Up Javascript File and Add to `register.xml`](Standalone-Set-up-Javascript-File-and-Add-to-register.xml)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.2. [Set Up `Backstab` Family](Standalone-Set-up-Backstab-Family)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.3. [Handle Form Submission](Standalone-Handle-Form-Submission)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.4. [Implement `Backstab` Model Functionality](Standalone-Implement-Backstab-Model-Functionality)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.5. [Implement Input Validation](Standalone-Implement-Input-Validation)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.6. [Implement `status` Functionality](Standalone-Implement-status-Functionality)<br />
-&nbsp;&nbsp;&nbsp; 6. [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.1. [Define a Service Class](Standalone-Define-a-Service-Class)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.2. [Define an Entity Record Class](Standalone-Define-an-Entity-Record-Class)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.3. [Implement Client-side "Success" Notification](Standalone-Implement-Client-side-Success-Notification)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.4. [Implement Server-side Input Validation](Standalone-Implement-Server-side-Input-Validation)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.4. [Use `new*()` Method in a Layout Class](Standalone-Use-new*()-Method-in-a-Layout-Class)<br />
+&nbsp;&nbsp;&nbsp; 3. [Display and Populate a Form](Standalone-Display-and-Populate-a-Form)<br />
+&nbsp;&nbsp;&nbsp; 4. [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4.1. [Set Up Javascript File and Add to `register.xml`](Standalone-Set-up-Javascript-File-and-Add-to-register.xml)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4.2. [Set Up `Backstab` Family](Standalone-Set-up-Backstab-Family)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4.3. [Handle Form Submission](Standalone-Handle-Form-Submission)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4.4. [Implement `Backstab` Model Functionality](Standalone-Implement-Backstab-Model-Functionality)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4.5. [Implement Input Validation](Standalone-Implement-Input-Validation)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4.6. [Implement `status` Functionality](Standalone-Implement-status-Functionality)<br />
+&nbsp;&nbsp;&nbsp; 5. [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.1. [Define a Service Class](Standalone-Define-a-Service-Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.2. [Define an Entity Record Class](Standalone-Define-an-Entity-Record-Class)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.3. [Implement Client-side "Success" Notification](Standalone-Implement-Client-side-Success-Notification)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.4. [Implement Server-side Input Validation](Standalone-Implement-Server-side-Input-Validation)<br />
 
 ## Basics
 
