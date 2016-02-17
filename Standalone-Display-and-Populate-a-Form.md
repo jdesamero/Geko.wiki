@@ -2,7 +2,11 @@
 
 ## Display a Form
 
-Display a form using widgets.
+We're going to generate a form using the [Flexadmin Form Controls Widget](Standalone-Flexadmin-Form-Controls-Widget). Rather that worrying about generating the raw Flexadmin markup ourselves, we simply provide the necessary values and parameters to generate the form.
+
+We use the `_gw( 'form/controls', ... )` function shorthand to create an instance of the form controls widget.
+
+> **Tip:** The output from the form controls widget needs to be wrapped by `<form>` tags.
 
 ```php
 <?php
@@ -66,6 +70,10 @@ public function echoContent() {
 | __Blank Form__ |
 
 ## Populate a Form
+
+By using the Flexadmin Form Controls Widget, we can easily populate the form by supplying an associative array, or an entity object.
+
+> **Tip:** hghg
 
 ### Using an Associative Array
 
