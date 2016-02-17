@@ -44,12 +44,12 @@ To review, see the [previous section](Standalone-Display-and-Populate-a-Form#dis
 ...
 run: function( oParams ) {
 
-	var eThingForm = $( '#thing_form_container' );
+	var eThingFormContainer = $( '#thing_form_container' );
 	
 	var oDetailsModel = new Tmpl.Thing.Details.Model();
 	
 	var oDetailsView = new Tmpl.Thing.Details.ItemView( {
-		el: eThingForm,
+		el: eThingFormContainer,
 		model: oDetailsModel
 	} );
 
