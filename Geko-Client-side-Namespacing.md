@@ -58,7 +58,7 @@ var Gloc = {
 ...
 ```
 
-We can now use that to name-space `Gloc.FooBar.Baz`.
+We can now use that to name-space `Gloc.FooBar.Baz`, like so:
 
 ```javascript
 ...
