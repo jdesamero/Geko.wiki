@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp; 3. [Use `new*()` Method in a Layout Class](Standalone-Use-new*()-Method-in-a-Layout-Class)<br />
 &nbsp;&nbsp;&nbsp; 4. [Display and Populate a Form](Standalone-Display-and-Populate-a-Form)<br />
 &nbsp;&nbsp;&nbsp; 5. [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.1. [Set up Javascript file and Add to register.xml](Standalone-Set-up-Javascript-file-and-Add-to-register.xml)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.1. [Set up Javascript file and Add to `register.xml`](Standalone-Set-up-Javascript-file-and-Add-to-register.xml)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.2. [Set up `Backstab` Family](Standalone-Set-up-Backstab-Family)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.3. [Handle Form Submission](Standalone-Handle-Form-Submission)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.4. [Implement `Backstab` Model Functionality](Standalone-Implement-Backstab-Model-Functionality)<br />
