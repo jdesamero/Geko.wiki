@@ -1,24 +1,24 @@
-[Main](/jdesamero/Geko/wiki) → [[Wordpress-based Development]]
+[Main](/jdesamero/Geko/wiki) → [Wordpress-based Development](Wordpress-based-Development)
 
 Geek Oracle enhances Wordpress theme development by implementing a class-based layout rendering strategy that allows complex code to be structured in a more easy to maintain manner.
 
 ## Index
 
-* [[The Problem with Wordpress Template Files|Wordpress Theme Development#the-problem-with-wordpress-template-files]]
-* [[Layout Classes Explained|Wordpress Theme Development#layout-classes-explained]]
-* [[Directory Structure|Wordpress Theme Development#directory-structure]]
-* [[Bootstrap|Wordpress Theme Development#bootstrap]]
-* [[Main Layout|Wordpress Theme Development#main-layout]]
-	* [layout_main.php](Wordpress layout_main.php)
-* [[Widgets|Wordpress Theme Development#widgets]]
-	* [layout_widgets.php](Wordpress layout_widgets.php)
-* [[Page Templates|Wordpress Theme Development#page-templates]]
+* [The Problem with Wordpress Template Files](Wordpress-Theme-Development#the-problem-with-wordpress-template-files)
+* [Layout Classes Explained](Wordpress-Theme-Development#layout-classes-explained)
+* [Directory Structure](Wordpress-Theme-Development#directory-structure)
+* [Bootstrap](Wordpress-Theme-Development#bootstrap)
+* [Main Layout](Wordpress-Theme-Development#main-layout)
+	* [layout_main.php](Wordpress-layout_main.php)
+* [Widgets](Wordpress-Theme-Development#widgets)
+	* [layout_widgets.php](Wordpress-layout_widgets.php)
+* [Page Templates](Wordpress-Theme-Development#page-templates)
 
 Back to [Home](/jdesamero/Geko/wiki)
 
 ## The Problem with Wordpress Template Files
 
-_For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates)._
+> **Tip:** For background, see [Wordpress: Stepping Into Templates](http://codex.wordpress.org/Stepping_Into_Templates).
 
 A basic Wordpress page template usually has the following structure:
 
@@ -172,7 +172,7 @@ Theme directory structure
 
 The `includes/functions.inc.php` should extend the `Geko_Wp_Bootstrap` class (which is a *Singleton*). This singleton is responsible for loading a number of optional components (via `config()` method) and rendering of the template (via `run()` method).
 
-For more details see [includes/functions.inc.php](Wordpress includes functions.inc.php) and [Bootstrap Class](Class Reference Bootstrap#wordpress-deployment).
+For more details see [includes/functions.inc.php](Wordpress-includes-functions.inc.php) and [Bootstrap Class](Class-Reference-Bootstrap#wordpress-deployment).
 
 ```php
 <?php
@@ -263,7 +263,7 @@ class Gloc_Layout_Main extends Gloc_Layout
 }
 ```
 
-More details [here](Wordpress layout_main.php).
+More details [here](Wordpress-layout_main.php).
 
 ## Widgets
 
@@ -299,7 +299,7 @@ class Gloc_Layout_Widgets extends Gloc_Layout
 
 ```
 
-More details [here](layout_widgets.php).
+More details [here](Wordpress-layout_widgets.php).
 
 ## Page Templates
 
@@ -312,7 +312,7 @@ Instead of implementing calls to `get_header()`, `get_footer()`, etc., a page te
 
 The naming of the class is directly related to the name of the Wordpress template file (very important in ensuring the class is loaded correctly). The class name should be prefixed with `Gloc_Layout_` followed by the camel-cased inflection of the file name, not including the `.php` extension. So, for example, the class name for file name `foo_bar_baz.php` will be `Gloc_Layout_FooBarBaz`. Dashes in the file name will be treated like an underscore, so for file name `one-two-three.php` the class name would be `Gloc_Layout_OneTwoThree`.
 
-For more details see [[Wordpress Layout Class Naming Conventions]].
+For more details see [Wordpress Layout Class Naming Conventions](Wordpress-Layout-Class-Naming-Conventions).
 
 ### Examples
 
