@@ -45,5 +45,5 @@ itemView: {
 <table><tr><td>
 <b>Previous Topic:</b> [[5.5. Implement Input Validation|Standalone-Implement-Input-Validation]]
 </td><td>
-<b>Next Topic:</b> [[6. Define Service Class|Standalone-Define-Service-Class]]
+<b>Next Topic:</b> [[6. Save Submitted Form Data|Standalone-Save-Submitted-Form-Data]]
 </td></tr></table>
