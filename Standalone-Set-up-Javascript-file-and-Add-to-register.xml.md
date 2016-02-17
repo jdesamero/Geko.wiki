@@ -98,3 +98,9 @@ In Javascript Console:
 > This is the thing...
 ```
 
+
+<table><tr><td>
+<b>Previous Topic:</b> [[5. Implement Client side Functionality|Standalone-Implement-Client-side-Functionality]]
+</td><td>
+<b>Next Topic:</b> [[5.2. Set up `Backstab` Family|Standalone-Set-up-Backstab-Family]]
+</td></tr></table>
