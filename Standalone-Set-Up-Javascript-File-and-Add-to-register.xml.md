@@ -19,7 +19,9 @@ For instance, if the layout class is `Tmpl_Thing`, then the corresponding Javasc
 
 ## Create the Javascript File
 
-Javascript...
+Let's implement the file `.../js/Tmpl/Thing.js`. 
+
+> **Tip:** To-do, explain `Geko.Params`
 
 ```javascript
 ( function() {
