@@ -11,8 +11,8 @@ CSS files.
 ## Index
 
 * [Directory Structure](Geko-Core-Plugin#directory-structure)
-* [index.php](Geko-Core-Plugin#loader.inc.php)
-* [conf/register.xml](Geko-Core-Plugin#conf-register.xml)
+* [index.php](Geko-Core-Plugin#loaderincphp)
+* [conf/register.xml](Geko-Core-Plugin#confregisterxml)
 
 Back to [Home](/jdesamero/Geko/wiki)
 
