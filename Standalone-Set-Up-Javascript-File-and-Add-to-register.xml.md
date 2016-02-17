@@ -19,7 +19,7 @@ For instance, if the layout class is `Tmpl_Thing`, then the corresponding Javasc
 
 ## Create the Javascript File
 
-Let's implement the file `.../js/Tmpl/Thing.js`. All we're doing at this point is setting up the `Tmpl.Thing` Javascript namespace (which matches the `Tmpl_Thing` layout class).
+Let's implement the file `.../js/Tmpl/Thing.js`. All we're doing at this point is setting up the `Tmpl.Thing` Javascript [namespace](Geko-Client-side-Namespacing) (which matches the `Tmpl_Thing` layout class).
 
 > **Tip:** To-do, explain `Geko.Params`
 
