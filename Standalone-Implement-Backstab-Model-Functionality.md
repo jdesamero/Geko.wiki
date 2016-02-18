@@ -1,5 +1,8 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)
 
+We now implement the `Model`. We define `model.extend.defaults` which defines the default property values of the model.
+
+> **Tip:** The keys above exactly match what's defined in the `<form>` (see the [Display a Form Section](https://github.com/jdesamero/Geko/wiki/Standalone-Display-and-Populate-a-Form)). 
 
 ```javascript
 ...
