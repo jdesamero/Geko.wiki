@@ -2,6 +2,8 @@
 
 We now implement the `Model`. We define `model.extend.defaults` which defines the default property values of the model.
 
+We also tweak the `submit()` method a little and do a `console.log` on `this.getModelDataFromElem()`. What does this do? The `getModelDataFromElem()` method of the `ItemView` gets the values from the `<form>` and populates the `Model` with it.
+
 ```javascript
 ...
 
