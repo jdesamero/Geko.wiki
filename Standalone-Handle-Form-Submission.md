@@ -36,7 +36,9 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 ```
 
-Click the `Save` button and you should see the result below in the Javascript console.
+> **Tip:** The equivalent of the code above in plain vanilla jQuery is `$( #thing_form_container ).on( 'submit', function() { ... } )`. Why go through all the trouble? Things can get pretty messy quickly when things become more complicated, and the above will ultimately result in much more readable and easy to maintain code.
+
+Click the `Save` button on the form (in `http://somedomain.com/thing/`) and you should see the result below in the Javascript console.
 
 **Result:**
 
