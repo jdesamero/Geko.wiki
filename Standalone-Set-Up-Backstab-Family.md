@@ -38,7 +38,7 @@ Tmpl.setNamespace( 'Thing', {
 
 ```
 
-> **Tip:** The `Backstab.family()` method creates five related `Backstab` objects: `Model`, `Collection`, `ItemView`, `ListView`, and `FormView` classes. (For a working example, see the [Backstab Family demo](https://github.com/jdesamero/Backstab/blob/master/demo/crud4.html) in the [Backstab repository](https://github.com/jdesamero/Backstab/). For the purposes of this tutorial, we're only utilizing the `Model` and `Collection` classes.
+> **Tip:** The `Backstab.family()` method creates five related `Backstab` object constructors: `Model`, `Collection`, `ItemView`, `ListView`, and `FormView`. (For a working example, see the [Backstab Family demo](https://github.com/jdesamero/Backstab/blob/master/demo/crud4.html) in the [Backstab repository](https://github.com/jdesamero/Backstab/). For the purposes of this tutorial, we're only utilizing the `Model` and `Collection` classes.
 
 The code above will set up `Tmpl.Thing.Details.Model` and `Tmpl.Thing.Details.ItemView` classes, which we will use in the `Tmpl.Thing.run()` method. We now do the following:
 
