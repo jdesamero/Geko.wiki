@@ -55,7 +55,7 @@ itemView: {
 },
 ...
 
-
+To test, go to the form (in http://somedomain.com/thing/) and ensure all the fields are blank. Click the Save button and various error notification messages should now be displayed in the form.
 
 ```
 
