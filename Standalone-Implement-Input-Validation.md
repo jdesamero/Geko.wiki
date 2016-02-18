@@ -83,7 +83,7 @@ itemView: {
 ...
 ```
 
-Click the `Save` button on the form (in `http://somedomain.com/thing/`) and you should see the result below in the Javascript console.
+To test, go to the form (in `http://somedomain.com/thing/`) and ensure all the fields are blank. Click the `Save` button and you should see the result below in the Javascript console.
 
 **Result:**
 
