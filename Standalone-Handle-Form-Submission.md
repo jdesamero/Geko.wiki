@@ -1,5 +1,8 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)
 
+We now define some functionality for the `ItemView`. We'll keep it simple and define a `submit` event for the form. In the code below, we define `itemView.extend.events`, with the key `submit form` and value `submit`. We also define `itemView.extend.submit` as a function that gets called when the event above is triggered.
+
+> **Tip:** The `submit form` key above follows the format `<event> <css selector>`. For more information see the [`Backstab.View` Documentation](https://github.com/jdesamero/Backstab/blob/master/docs/Backstab.View.md).
 
 ```javascript
 ...
