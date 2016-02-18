@@ -49,6 +49,10 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 > **Tip:** The keys above exactly match what's defined in the `<form>` (see the [Display a Form Section](https://github.com/jdesamero/Geko/wiki/Standalone-Display-and-Populate-a-Form)). 
 
+Click the `Save` button on the form (in `http://somedomain.com/thing/`) and you should see the result below in the Javascript console.
+
+**Result:**
+
 ```
 In Javascript Console:
 
