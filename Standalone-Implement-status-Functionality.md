@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)
 
+So, remember `tmpl-status` mentioned in the [Set Up Javascript File... Section](Standalone-Set-Up-Javascript-File-and-Add-to-register.xml#add-the-javascript-file-to-registerxml)? This comes into play now.
+
+
+
 ```javascript
 ...
 itemView: {
