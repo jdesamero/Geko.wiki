@@ -57,7 +57,7 @@ itemView: {
 
 ```
 
-To test, go to the form (in http://somedomain.com/thing/) and ensure all the fields are blank. Click the Save button and various error notification messages should now be displayed in the form.
+To test, go to the form (in `http://somedomain.com/thing/`) and ensure all the fields are blank. Click the `Save` button and various error notification messages should now be displayed in the form.
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_input_validation_error_display.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_input_validation_error_display.png" width="277" /></a> |
 | :---: |
