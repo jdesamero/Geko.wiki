@@ -2,7 +2,7 @@
 
 So, remember `tmpl-status` mentioned in the [Set Up Javascript File... Section](Standalone-Set-Up-Javascript-File-and-Add-to-register.xml#add-the-javascript-file-to-registerxml)? This comes into play now.
 
-
+`Tmpl.Status` is an object constructor that...
 
 ```javascript
 ...
