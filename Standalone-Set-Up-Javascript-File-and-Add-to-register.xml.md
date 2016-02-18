@@ -67,7 +67,7 @@ To load the Javascript file we created above into the template, first we need to
 </data>
 ```
 
-> **Tip:** What is `../js/Tmpl/Status.js` used for? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
+> **Tip:** What is `tmpl-status` (which maps to file `../js/Tmpl/Status.js`) used for? We'll cover that later in the [Implement `status` Functionality Section](Standalone-Implement-status-Functionality).
 
 In the `Tmpl_Thing` class, we need to set `$_mScripts` to `tmpl-thing`. That should take care of loading the Javascript file and all of its dependencies. We also need to implement `echoHeadLate()`, which has Javascript code that calls `Tmpl.Thing.run()`.
 
