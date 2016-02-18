@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Implement Client-side Functionality](Standalone-Implement-Client-side-Functionality)
 
+Client-side input validation is accomplished by implementing `model.extend.validate` as a [callback function](http://backbonejs.org/#Model-validate). The callback function takes an `oAttrs` argument that is used to check the values to be validated.
+
+The return value of the callback should be `false` if there are no errors. If there are errors, an object should be returned. The properties of the object correspond to the model properties, and the values in turn are the validation error messages.
+
 ```javascript
 ...
 model: {
