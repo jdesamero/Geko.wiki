@@ -2,7 +2,22 @@
 
 So, remember `tmpl-status` mentioned in the [Set Up Javascript File... Section](Standalone-Set-Up-Javascript-File-and-Add-to-register.xml#add-the-javascript-file-to-registerxml)? This comes into play now.
 
-`Tmpl.Status` is an object constructor that...
+`Tmpl.Status` is a constructor for an object that encapsulates the changes in status of a view. Usually involves the showing/hiding of:
+
+* Notification messages (success, failure, etc.)
+* Loading indicator (during AJAX request)
+* Field specific error messages (in forms)
+* Etc.
+
+Instead of manipulating elements in the view directly, we simply call the appropriate methods on the status object, which gives us consistent status handling on all views.
+
+itemView.params.status → Tmpl.Status
+itemView.params.postInit → Tmpl.Status
+
+itemView.extend.submit →
+itemView.extend.error →
+
+
 
 ```javascript
 ...
