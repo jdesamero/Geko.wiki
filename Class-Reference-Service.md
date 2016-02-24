@@ -12,6 +12,10 @@
 
 This method is automatically executed based on a particular URL...
 
+### `setResponseValue()` Method
+
+(Content to come...)
+
 ## Wordpress Deployment
 
 The Geko Service class allows you to save, update, and remove data from the database using AJAX, jQuery, and PHP.
