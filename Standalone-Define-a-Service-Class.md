@@ -42,6 +42,8 @@ class Srv_Thing extends Gloc_Service
 
 Now, after setting up the Service class above, we need to set up our Backstab family, so that when the form is submitted, it will send the request to the appropriate URL.
 
+In `model.params`, we need to specify values for `autoUrl` and `params`.
+
 ```javascript
 ...
 
@@ -61,6 +63,8 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 
 ```
+
+Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`.
 
 ```javascript
 ...
