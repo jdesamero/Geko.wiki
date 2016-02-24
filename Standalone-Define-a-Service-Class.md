@@ -47,9 +47,12 @@ In `model.params`, we need to specify values for `autoUrl` and `params`.
 ```javascript
 ...
 
+var scripts = Geko.Params.script;
+
 Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 	
-	...
+	script: scripts,
+	name: 'thing',
 	
 	model: {
 		
