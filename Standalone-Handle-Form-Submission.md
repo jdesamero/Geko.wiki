@@ -38,7 +38,7 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 > **Tip:** The equivalent of the code above in plain vanilla jQuery is:
 > ```javascript
-> `$( #thing_form_container ).on( 'submit', function() { ... } )`.
+> $( #thing_form_container ).on( 'submit', function() { ... } )`
 > ```
 > Why go through all the trouble? Things can get pretty messy quickly when things become more complicated, and the above will ultimately result in much more readable and easy to maintain code.
 
