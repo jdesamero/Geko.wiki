@@ -97,7 +97,11 @@ Certain Geko Framework classes naturally work and interact with each other. A pr
 
 ## Inflection
 
+Discuss: What is inflection? Inflection takes a number of different forms...
+
 TO DO: Something like `<some-url>/srv/some/cool_service/?_action=foo_bar` will trigger `Srv_Some_CoolService::processFooBar()`.
+
+TO DO: Something line `foo.bar_baz.quux` resolves to `Foo_BarBaz_Quux`.
 
 ## Placeholders
 
