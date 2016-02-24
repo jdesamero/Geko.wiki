@@ -23,7 +23,7 @@ The key here is the order of precedence, which essentially starts with the most 
 | `Geko_Wp_` or `Geko_App_` | Class hierarchy specific to Wordpress or Standalone deployment |
 | `Geko_` or `Geko_` | Main Geko Framework class hierarchy |
 
-So say you heavily use the `Geko_Wp_Post` function, and decide later to sub-class it to `Gloc_Post` because you want to add more functionality, then it won't be a problem. In a another scenario, say you're using a base class `Geko_Foo`. Down the future, if `Geko_Wp_Foo` or `Geko_App_Foo` were to be implemented, again there would be no further problems.
+So say you heavily use the `Geko_Wp_Post` function, and decide later to sub-class it to `Gloc_Post` because you want to add more functionality, then it won't be a problem. In a another scenario, say you're using a base class `Geko_Foo`. In the future, if `Geko_Wp_Foo` or `Geko_App_Foo` were to be implemented, no further changes to existing code will be necessary to instantiate the correct `*_Foo` class. You may choose to implement `Gloc_Foo` as well and this will resolve correctly.
 
 ## Method Overloading
 
