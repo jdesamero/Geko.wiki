@@ -20,13 +20,9 @@ The `Backstab.family( ... )` method instantiates related Models, Collections, an
 
 ```javascript
 ...
-var scripts = Geko.Params.script;
 
 Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
-	
-	script: scripts,
-	name: 'thing',
-	
+		
 	collection: false,
 		
 	listView: false
