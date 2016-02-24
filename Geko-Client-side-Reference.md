@@ -2,6 +2,14 @@
 
 * [Namespacing](Geko-Client-side-Namespacing)
 
+## Wordpress Development
+
+(Content to come...)
+
+## Standalone Development
+
+* [`Geko.Params` Global](Geko-Client-side-Geko-Params-Global)
+
 ## jQuery Plugins
 
 * [gekoGooglemaps3](Geko-Client-side-gekoGooglemaps3)
