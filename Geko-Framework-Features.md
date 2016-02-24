@@ -91,6 +91,10 @@ The boilerplate code above is avoided since `Geko_Entity` implements the `__call
 | `new*()` | `Geko_Layout` |
 | `once*()` | `Geko_Layout` |
 
+## Related Classes
+
+(Content to come...)
+
 ## Placeholders
 
 Placeholders in the Geko Framework are string fragments within a larger string and are replaced with an evaluated value where appropriate. This makes for more maintainable and portable code. Geko Framework placeholders will have two hashes (`#`) on both ends (e.g. `##Id##` or `##ThingType##`).
