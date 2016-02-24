@@ -44,3 +44,19 @@ class Tmpl_Aux_Main extends Gloc_Layout
 }
 
 ```
+
+```javascript
+var Geko = {
+	Params: {
+		...
+		script: {
+			url: 'http://somedomain.com/somedir',
+			curpage: 'http://somedomain.com/somedir/the/current/page/?foo=bar',
+			curpath: 'http://somedomain.com/somedir/the/current/page/',
+			ajax_content: 'http://somedomain.com/somedir/the/current/page/?foo=bar&ajax_content=1',
+			srv: 'http://somedomain.com/somedir/srv'
+		}
+		...
+	}
+};
+```
