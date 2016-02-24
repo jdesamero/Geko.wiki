@@ -42,6 +42,8 @@ class Srv_Thing extends Gloc_Service
 
 Now, after setting up the Service class above, we need to set up our Backstab family attributes, so that when the form is submitted, it will send the request to the appropriate URL.
 
+### Backstab Family Attributes
+
 | Attribute | Description | Example Value |
 | --- | --- | --- |
 | `script` |  | `Geko.Params.script` |
@@ -72,6 +74,8 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 
 ```
+
+### Implement `save()` `success` Handler
 
 Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`.
 
