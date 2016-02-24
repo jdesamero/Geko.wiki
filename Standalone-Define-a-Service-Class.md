@@ -94,10 +94,10 @@ In Javascript Console:
 >	context="service",
 >	request= Object {
 >		_action="update",
->		description="Please enter a description!",
-> 		first_name="Please enter a name!",
-> 		label="Please enter a label!",
->		thing_type="Please select a thing type!"
+>		description="I am a meat snack. I am yummy!",
+> 		name="beef_jerk",
+> 		label="Beef Jerky",
+>		thing_type="meat"
 >	},
 >	status=999,
 >	testing="abc 123"
