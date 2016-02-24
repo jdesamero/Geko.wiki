@@ -2,7 +2,24 @@
 
 ## Class Auto-loading
 
-(Content to come...)
+The class auto-loading functionality of the Geko Framework is based on the [Zend Framework Auto-loader](http://framework.zend.com/manual/1.12/en/zend.loader.autoloader.html). The concept involves having a single class definition per file. The naming conventions of the class file names and folders is directly related to the actual name of the class itself, allowing for classes to be [loaded on the fly](http://framework.zend.com/manual/1.12/en/zend.loader.autoloader.html), rather than using `require_once()/include_once()` functions.
+
+The convention used is that class file names and the directories housing them must be camel-cased. The name of the class corresponds to the directories and file name of the class (minus the `.php`), joined by an underscore (` `). See the table below for some examples:
+
+| File | Class |
+| --- | --- |
+| `.../library/Geko.php` | `Geko` |
+| `.../library/Geko/Foo.php` | `Geko_Foo` |
+| `.../library/Geko/Bar/Baz.php` | `Geko_Bar_Baz` |
+| `.../library/Geko/Bar/SomeThing.php` | `Geko_Bar_SomeThing` |
+
+The resolution of a class depends on the currently loaded include paths. In the example above, the `.../library/` directory is a registered include path.
+
+> **Tip:** You can uses the `Geko_Loader::addIncludePaths()` to register your own include paths.
+
+<!--- -->
+
+> **Tip:** A prefix or namespace such as `Geko_` and `Gloc_` must be registered in order to resolve properly. This is handled automatically by the Geko Framework, so no further action is required on your end. To register your own prefix, you must use the `Geko_Loader::registerNamespaces()`. Other namespaces that already registered by the framework are: `GekoTest_`, `GekoX_`, `Tmpl_`, `Srv_`, `phpQuery_`, `PEAR_`, `Console_`, `OLE_`, `Spreadsheet_`, and `WideImage_`.
 
 ## Dynamic Class Resolution
 
