@@ -82,7 +82,7 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 ### Implement `save()` `success` Handler
 
-Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`.
+Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`, which has two arguments: `oModel` and `oRes`. Make note of `oRes`, which is the JSON response returned by the Service class (`Srv_Thing`).
 
 ```javascript
 ...
