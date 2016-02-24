@@ -11,6 +11,7 @@
 * [Service Class](Class-Reference-Service)
 * [HTML Element and Widget Classes](Class-Reference-HTML-Element-and-Widget)
 * [SQL Query Builder Classes](Class-Reference-SQL-Query-Builder)
+* [Uri Class](Class-Reference-Uri)
 
 ## Wordpress Only
 
