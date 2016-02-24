@@ -78,6 +78,10 @@ printf(
 
 > **Tip:** The code above is being run in the [`echoContent()`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities) method of `Tmpl_Thing`.
 
+<!--- -->
+
+> **Tip:** The `get*()` methods above are not concrete method implementation, but are instead resolved dynamically. For more information, see the [Entity Object Methods Section](Class-Reference-Entity-Object-Methods#get-methods).
+
 **Result:**
 
 ```html
@@ -158,6 +162,10 @@ public function echoContent() {
 ```
 
 > **Tip:** The code above is a method of [`Tmpl_Thing`](Standalone-Define-Query-Class#get-the-number-of-retrieved-entities).
+
+<!--- -->
+
+> **Tip:** The `echo*()` methods above are not concrete method implementation, but are instead resolved dynamically. For more information, see the [Entity Object Methods Section](Class-Reference-Entity-Object-Methods#echo-methods).
 
 **Result:**
 
