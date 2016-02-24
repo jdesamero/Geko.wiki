@@ -1,6 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [Client-side Reference](Geko-Client-side-Reference)
 
-`Geko.Params.script` is populated by the [getScriptUrls() method](Class-Reference-Layout#getscripturls-method).
+`Geko.Params.script` is populated by the [`getScriptUrls()` method](Class-Reference-Layout#getscripturls-method).
 
 `.../<project-dir>/public/library/Tmpl/Aux/Main.php`
 
