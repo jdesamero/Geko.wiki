@@ -2,6 +2,10 @@
 
 ## Set Up Service Class
 
+So, what is a Service class? A Service class is used to process submitted input data (typically `$_POST` or `$_REQUEST`) and return an output, typically JSON formatted data.
+
+> **Tip:** A Service class can be set up or configured to output other forms of data, such as XML or even file output data (`Content-Disposition: attachment; filename="..."`).
+
 ```php
 <?php
 
