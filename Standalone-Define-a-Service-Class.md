@@ -48,7 +48,7 @@ Below is a summary of the attributes that we need to set up so that the Ajax req
 
 | Attribute | Description | Example Value |
 | --- | --- | --- |
-| `script` |  | `Geko.Params.script` |
+| `script` | [Key-value pairs](Geko-Client-side-Geko-Params-Global) of useful URLs. | `Geko.Params.script` |
 | `name` |  | `thing` |
 | `model.params.autoUrl` |  | `srv` |
 | `model.params.params` |  | `_action=update` |
