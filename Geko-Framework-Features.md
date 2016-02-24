@@ -93,7 +93,7 @@ The boilerplate code above is avoided since `Geko_Entity` implements the `__call
 
 ## Related Classes
 
-(Content to come...)
+Certain Geko Framework classes naturally work and interact with each other. A prime example of this are the Entity/Query/Manage classes. These classes are typically defined as a group, such as `Gloc_Foo`, `Gloc_Foo_Query`, and `Gloc_Foo_Manage`. When the `Gloc_Foo_Manage` singleton is initialized, it is understood that it's defined table schema is directly related to the queries in `Gloc_Foo_Query`. In turn, it is also understood that iterating an instance of `Gloc_Foo_Query` will yield `Gloc_Foo` instances.
 
 ## Placeholders
 
