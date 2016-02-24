@@ -1,5 +1,17 @@
 [Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
+## Theory of Operation
+
+(Content to come...)
+
+## Methods
+
+(Content to come...)
+
+### `process*()` Methods
+
+This method is automatically executed based on a particular URL...
+
 ## Wordpress Deployment
 
 The Geko Service class allows you to save, update, and remove data from the database using AJAX, jQuery, and PHP.
