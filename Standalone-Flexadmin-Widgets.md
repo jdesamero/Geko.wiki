@@ -4,6 +4,8 @@
 
 Flexadmin widgets are classes that extend [Geko_Html_Widget](Class-Reference-HTML-Element-and-Widget#geko_html_widget-class). This provides a programmatic, server-side way to output Flexadmin markup, rather than manually hard-coding HTML markup.
 
+> **Tip:** [Flexadmin](https://wrapbootstrap.com/theme/flex-admin-responsive-admin-template-WB032SCB1) is responsive admin template based on the [Bootstrap Frontend Framework](http://getbootstrap.com/css/).
+
 The `Geko_Html_Widget::create()` factory method, or the equivalent `_gw()` function takes the following arguments:
 
 | Argument | Type | Description | Example Values |
