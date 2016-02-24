@@ -12,13 +12,10 @@
 
 Some of the URLs here are registered via [`Geko_Uri::setUrl()`](Class-Reference-Uri#seturl-and-geturl-methods).
 
+## Wordpress Deployment
+
 | Class Scope | Key | Value |
 | --- | --- | --- |
-| `Geko_App_` | `url` | `GEKO_STANDALONE_URL` |
-| `Geko_App_` | `curpage` | `$sCurPage` |
-| `Geko_App_` | `curpath` | `$sCurPath` |
-| `Geko_App_` | `ajax_content` | `$sAjaxContent` |
-| `Geko_App_` | `srv` | `Geko_Uri::getUrl( 'geko_app_srv' )` |
 | `Geko_Wp_` | `export` | `Geko_Uri::getUrl( 'geko_export' )` |
 | `Geko_Wp_` | `gmap_overlay` | `Geko_Uri::getUrl( 'geko_gmap_overlay' )` |
 | `Geko_Wp_` | `pdf` | `Geko_Uri::getUrl( 'geko_pdf' )` |
@@ -38,3 +35,12 @@ Some of the URLs here are registered via [`Geko_Uri::setUrl()`](Class-Reference-
 | `Geko_Wp_` | `wp_logout` | `wp_logout_url( self::getUrl() )` |
 
 
+## Standalone Deployment
+
+| Class Scope | Key | Value |
+| --- | --- | --- |
+| `Geko_App_` | `url` | `GEKO_STANDALONE_URL` |
+| `Geko_App_` | `curpage` | `$sCurPage` |
+| `Geko_App_` | `curpath` | `$sCurPath` |
+| `Geko_App_` | `ajax_content` | `$sAjaxContent` |
+| `Geko_App_` | `srv` | `Geko_Uri::getUrl( 'geko_app_srv' )` |
