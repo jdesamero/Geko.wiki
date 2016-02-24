@@ -82,7 +82,9 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 ### Implement `save()` `success` Handler
 
-Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`, which has two arguments: `oModel` and `oRes`. Make note of `oRes`, which is the JSON response returned by the Service class (`Srv_Thing`).
+Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`, which has two arguments: `oModel` and `oRes`.
+
+Make note of `oRes`, which is the JSON response returned by the Service class (`Srv_Thing`). We would then use the values in `oRes` to set the states of various elements in our form, or display success/error notification messages. For the time being, we'll simply `console.log()` `oRes` and confirm that we are getting the expected values from the Service class.
 
 ```javascript
 ...
@@ -119,9 +121,13 @@ itemView: {
 
 ## Test the Ajax Request
 
+To test all of our hard work above, we submit the form and check the Javascript console.
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_test_service_class.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_test_service_class.png" width="277" /></a> |
 | :---: |
 | __Submitted Form Data to Test Service Class Response__ |
+
+We should get the result below:
 
 ```
 In Javascript Console:
