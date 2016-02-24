@@ -40,9 +40,11 @@ class Srv_Thing extends Gloc_Service
 
 ## Set Up `Backstab` Family
 
-Now, after setting up the Service class above, we need to set up our Backstab family attributes, so that when the form is submitted, it will send the request to the appropriate URL.
+We need to set up our Backstab family attributes, so that when the form is submitted, it will send the request to the appropriate URL, which in turn resolves to the Service class we set up above. We can then also set up the `success` handler for the Ajax request.
 
 ### Backstab Family Attributes
+
+Below is a summary of the attributes that we need to set up so that the Ajax request URL of the submitted form is `http://somedomain.com/somedir/srv/thing/?_action=update`.
 
 | Attribute | Description | Example Value |
 | --- | --- | --- |
@@ -50,7 +52,6 @@ Now, after setting up the Service class above, we need to set up our Backstab fa
 | `name` |  | `thing` |
 | `model.params.autoUrl` |  | `srv` |
 | `model.params.params` |  | `_action=update` |
-
 
 ```javascript
 ...
