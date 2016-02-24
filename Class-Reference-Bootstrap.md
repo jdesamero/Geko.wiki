@@ -21,7 +21,7 @@ $oBoot->config( array(
 
 ```
 
-Inflection takes place if a configuration array member has a boolean `TRUE` value.
+[Inflection](Geko-Framework-Features#inflection) takes place if a configuration array member has a boolean `TRUE` value.
 
 In the example above, the key `foo.mng` is broken up into 2 individual components, `foo` and `mng`. The components are looked up in an [abbreviation map](Class-Reference-Bootstrap#abbreviation-maps) to see if it can be expanded. In the case of `mng` it is expanded to `Manage`, and `foo`, which doesn't have a match is capitalized to `Foo`.
 
