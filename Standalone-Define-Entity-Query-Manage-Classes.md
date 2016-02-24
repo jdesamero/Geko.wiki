@@ -2,7 +2,7 @@
 
 ## Goal
 
-The goal of this tutorial is to understand the relationship between Entity, Entity Query, and Entity Manage classes, which all work in concert with each other. These classes provide a consistent, object-oriented way to work with data, resulting in code that is cleaner and easy to maintain.
+The goal of this tutorial is to understand the relationship between Entity, Entity Query, and Entity Manage classes, which [related classes](Geko-Framework-Features#placeholders) that work in concert with each other. These classes provide a consistent, object-oriented way to work with data, resulting in code that is cleaner and easy to maintain.
 
 Let's create a hypothetical entity called "Thing". We would define the following classes:
 
