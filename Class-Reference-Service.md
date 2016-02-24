@@ -1,5 +1,7 @@
 [Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
+## Wordpress Deployment
+
 The Geko Service class allows you to save, update, and remove data from the database using AJAX, jQuery, and PHP.
 
 The Service Class files are usually defined in `includes/library/Gloc/Service` and should be named according to the Geko Framework's [coding conventions](Coding-Conventions#classmethod-names). Below is a sample Service class:
@@ -87,3 +89,9 @@ $this->setResponseValue( 'debug', $_REQUEST );
 
 Other methods that are available to the service class can be found in `plugins/geko_core/library/Geko/Wp/Service.php`
 At this time the only method available for posts is the `updatePostMeta()` method. There are, however, various methods available to handle user data which is the much more likely scenario in which you would use this class.
+
+## Standalone Deployment
+
+(Content to come...)
+
+TO DO: Discuss URL/class resolution (e.g. `http://somedomain.com/somedir/srv/foo_bar/` resolves to class `Srv_FooBar`).
