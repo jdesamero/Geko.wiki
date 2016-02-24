@@ -95,6 +95,10 @@ The boilerplate code above is avoided since `Geko_Entity` implements the `__call
 
 Certain Geko Framework classes naturally work and interact with each other. A prime example of this are the Entity/Query/Manage classes. These classes are typically defined as a group, such as `Gloc_Foo`, `Gloc_Foo_Query`, and `Gloc_Foo_Manage`. When the `Gloc_Foo_Manage` singleton is initialized, it is understood that it's defined table schema is directly related to the queries in `Gloc_Foo_Query`. In turn, it is also understood that iterating an instance of `Gloc_Foo_Query` will yield `Gloc_Foo` instances.
 
+## Inflection
+
+TO DO: Something like `<some-url>/srv/some/cool_service/?_action=foo_bar` will trigger `Srv_Some_CoolService::processFooBar()`.
+
 ## Placeholders
 
 Placeholders in the Geko Framework are string fragments within a larger string and are replaced with an evaluated value where appropriate. This makes for more maintainable and portable code. Geko Framework placeholders will have two hashes (`#`) on both ends (e.g. `##Id##` or `##ThingType##`).
