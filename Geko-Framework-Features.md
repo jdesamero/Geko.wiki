@@ -2,6 +2,8 @@
 
 ## Class Auto-loading
 
+(Content to come...)
+
 ## Dynamic Class Resolution
 
 Dynamic class resolution allows for great flexibility in utilizing existing classes in the Geko Framework, while also allowing for them to be sub-classed if desired. Using hard-coded class names will paint you into a corner, and can be problematic if you decide to change your mind later on. So, in some ways, this lets you future-proof your code.
