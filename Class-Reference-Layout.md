@@ -10,6 +10,8 @@
 
 ### `getScriptUrls()` Method
 
+Some of the URLs here are registered via [`Geko_Uri::setUrl()`](Class-Reference-Uri#seturl-and-geturl-methods).
+
 | Class Scope | Key | Value |
 | --- | --- | --- |
 | `Geko_App_` | `url` | `GEKO_STANDALONE_URL` |
