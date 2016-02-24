@@ -2,9 +2,7 @@
 
 ## Set Up Service Class
 
-So, what is a Service class? A Service class is used to process submitted input data (typically `$_POST` or `$_REQUEST`) and return an output, typically JSON formatted data.
-
-> **Tip:** A Service class can be set up or configured to output other forms of data, such as XML or even file output data (`Content-Disposition: attachment; filename="..."`).
+So, what is a Service class? A Service class is used to process submitted input data (typically `$_POST` or `$_REQUEST`) and return an output, typically JSON formatted data. This in turn is returned as a Javascript object in your Ajax success handler method in the Backstab family setup.
 
 ```php
 <?php
@@ -31,6 +29,8 @@ class Srv_Thing extends Gloc_Service
 }
 
 ```
+
+> **Tip:** A Service class can be set up or configured to output other forms of data, such as XML or even file output data (`Content-Disposition: attachment; filename="..."`).
 
 ## Set Up `Backstab` Family
 
