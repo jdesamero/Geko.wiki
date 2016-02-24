@@ -8,7 +8,7 @@ In this tutorial, when we submit our form, the URL of the Ajax request is `http:
 
 In the `process*()` method we implement, we can then do whatever processing we need to do on the `$_POST` or `$_REQUEST` data, such as save values to the database. For now, we'll keep things simple and call the `setResponseValue()` method, which takes two arguments: key and value. This basically populates an associative array in the Service object, which ultimately gets encoded and output as JSON data.
 
-In the example below, we're passing back `$_REQUEST` as `request`, and arbitrary data ("abc 123") as `testing` in our JSON output.
+In the example below, we're passing back `$_REQUEST` as `request`, and arbitrary data ("abc 123") as `testing` in our [JSON output](Standalone-Define-a-Service-Class#test-the-ajax-request).
 
 ```php
 <?php
