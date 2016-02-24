@@ -6,6 +6,8 @@ So, what is a Service class? A [Service Class](Class-Reference-Service) is used 
 
 In this tutorial, when we submit our form, the URL of the Ajax request is `http://somedomain.com/somedir/srv/thing/?_action=update`. The `srv/thing` portion of the URL is [inflected](Geko-Framework-Features#inflection) and resolves to the Service class `Srv_Thing`, which we will implement below. The value of the `_action` `GET` parameter, is also inflected and resolves to a Service class method `processUpdate()`. So, in a nutshell, going to the URL `http://somedomain.com/somedir/srv/thing/?_action=update` triggers the `Srv_Thing::processUpdate()` method.
 
+In the `process*()` method we implement, we can then do whatever processing we need to do on the `$_POST` or `$_REQUEST` data, such as save values to the database.
+
 ```php
 <?php
 
