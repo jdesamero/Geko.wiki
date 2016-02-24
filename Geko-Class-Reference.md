@@ -4,13 +4,16 @@
 
 * [Bootstrap Class](Class-Reference-Bootstrap)
 * [Entity and Query Classes](Class-Reference-Entity-and-Query)
-* [Entity Object Methods](Class-Reference-Entity-Object-Methods)
-* [Query Object Methods](Class-Reference-Query-Object-Methods)
+	* [Entity Object Methods](Class-Reference-Entity-Object-Methods)
+	* [Query Object Methods](Class-Reference-Query-Object-Methods)
 * [Entity Record Class](Class-Reference-Entity-Record)
 * [Layout Class](Class-Reference-Layout)
 * [Service Class](Class-Reference-Service)
 * [HTML Element and Widget Classes](Class-Reference-HTML-Element-and-Widget)
 * [SQL Query Builder Classes](Class-Reference-SQL-Query-Builder)
+	* [SQL Select Class](Class-Reference-SQL-Select)
+	* [SQL Table Class](Class-Reference-SQL-Table)
+	* [SQL Delete Class](Class-Reference-SQL-Delete)
 * [Uri Class](Class-Reference-Uri)
 
 ## Wordpress Only
