@@ -40,6 +40,8 @@ class Srv_Thing extends Gloc_Service
 
 ## Set Up `Backstab` Family
 
+Now, after setting up the Service class above, we need to set up our Backstab family, so that when the form is submitted, it will send the request to the appropriate URL.
+
 ```javascript
 ...
 
