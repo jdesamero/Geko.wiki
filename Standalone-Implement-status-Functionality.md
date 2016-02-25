@@ -11,12 +11,10 @@ So, remember `tmpl-status` mentioned in the [Set Up Javascript File... Section](
 
 Instead of manipulating elements in the view directly, we simply call the appropriate methods on the status object, which gives us consistent status handling on all views.
 
-itemView.params.status → Tmpl.Status
-itemView.params.postInit → Tmpl.Status
-
-itemView.extend.submit →
-itemView.extend.error →
-
+* itemView.params.status → Tmpl.Status
+* itemView.params.postInit → Tmpl.Status
+* itemView.extend.submit →
+* itemView.extend.error →
 
 
 ```javascript
