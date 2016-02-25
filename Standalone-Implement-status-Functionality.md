@@ -39,7 +39,7 @@ itemView: {
 			
 			this.status.reset().loading( true );
 			
-			this.model.save( this.getModelDataFromElem() );
+			console.log( this.getModelDataFromElem() );
 			
 			return false;
 		},
