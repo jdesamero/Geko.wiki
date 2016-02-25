@@ -69,7 +69,7 @@ class Srv_Thing extends Gloc_Service
 ```
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5.2. Define a Service Class|Standalone-Define-a-Service-Class]]
+<b>Previous Topic:</b> [[5.2. Define Backstab Ajax Parameters|Standalone-Define-Backstab-Ajax-Parameters]]
 </td><td>
-<b>Next Topic:</b> [[5.4. Define Backstab Ajax Parameters|Standalone-Define-Backstab-Ajax-Parameters]]
+<b>Next Topic:</b> [[5.4. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
 </td></tr></table>
