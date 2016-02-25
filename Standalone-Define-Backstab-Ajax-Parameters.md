@@ -2,7 +2,7 @@
 
 ## Set Up `Backstab` Family
 
-We need to set up our Backstab family attributes, so that when the form is submitted, it will send the request to the appropriate URL, which in turn resolves to the Service class we set up above. We can then also set up the `success` handler for the Ajax request.
+We need to set up our Backstab family attributes, so that when the form is submitted, it will send the request to the appropriate URL, which in turn resolves to the Service class we set up in the [previous page](Standalone-Define-a-Service-Class). We can then also set up the `success` handler for the Ajax request.
 
 ### Backstab Family Attributes
 
