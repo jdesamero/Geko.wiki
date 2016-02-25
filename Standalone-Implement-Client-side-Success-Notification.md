@@ -1,5 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)
 
+Again, we go to `itemView.extend.submit` and modify the `success` handler of the Ajax request.
 
 ```javascript
 ...
