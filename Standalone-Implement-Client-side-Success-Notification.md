@@ -49,7 +49,7 @@ itemView: {
 | __"Success" Notification__ |
 
 <table><tr><td>
-<b>Previous Topic:</b> [[5.2. Define an Entity Record Class|Standalone-Define-an-Entity-Record-Class]]
+<b>Previous Topic:</b> [[5.3. Define an Entity Record Class|Standalone-Define-an-Entity-Record-Class]]
 </td><td>
-<b>Next Topic:</b> [[5.4. Implement Server-side Input Validation|Standalone-Implement-Server-side-Input-Validation]]
+<b>Next Topic:</b> [[5.5. Implement Server-side Input Validation|Standalone-Implement-Server-side-Input-Validation]]
 </td></tr></table>
