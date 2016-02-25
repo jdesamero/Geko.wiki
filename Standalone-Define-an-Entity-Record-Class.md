@@ -1,5 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)
 
+## Define Entity Record Class
 
 ```php
 <?php
@@ -14,27 +15,9 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ```
 
-```php
-<?php
+## Mutate Entity Instance in Service Class
 
-class Gloc_Thing extends Geko_App_Entity
-{
-	...
-
-	public function init() {
-		
-		parent::init();
-		
-		$this->addDelegate( 'Gloc_Thing_Record' );
-		
-		return $this;
-	}
-
-	...
-
-}
-
-```
+By defining the Record class above, the entity now has methods `set*()` and `save()` available.
 
 ```php
 <?php
