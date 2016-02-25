@@ -2,6 +2,8 @@
 
 ## Define Entity Record Class
 
+By simply defining an empty Entity Record class, which is a related class to an entity, we enable `set*()` and `save()` methods via delegation.
+
 ```php
 <?php
 
@@ -17,7 +19,7 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ## Mutate Entity Instance in Service Class
 
-By defining the Record class above, the entity now has methods `set*()` and `save()` available.
+We can now use the `set*()` and `save()` methods on the entity instance in the Service class.
 
 ```php
 <?php
