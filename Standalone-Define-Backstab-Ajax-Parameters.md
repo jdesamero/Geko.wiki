@@ -42,7 +42,9 @@ Tmpl.setNamespace( 'Thing.Details', Backstab.family( {
 
 > **Tip:** [`Geko.Params`](Geko-Client-side-Geko-Params-Global) is set up in the `Tmpl_Aux_Main` Layout class.
 
-### Implement `save()` `success` Handler
+### Call `save()` on Backstab Model
+
+Calling `save()` on the model triggers an ajax request to the URL above.
 
 Next, in `itemView.extend.submit`, we implement a `success` callback function to `this.model.save()`, which has two arguments: `oModel` and `oRes`.
 
