@@ -85,6 +85,8 @@ class Srv_Thing extends Gloc_Service
 
 ## Call Backstab `status.errors()` Method
 
+The `status.errors()` method takes three arguments.
+
 ```javascript
 ...
 
@@ -105,7 +107,7 @@ submit: function( e ) {
 
 ```
 
-
+To test, we simply submit our form.
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" width="277" /></a> |
 | :---: |
