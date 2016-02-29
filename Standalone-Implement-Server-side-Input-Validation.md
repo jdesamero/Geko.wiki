@@ -32,7 +32,13 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ```
 
+We also need to do a slight modification of the "try/catch" block in our `processUpdate()` method. We will now specifically catch the `Geko_Entity_Record_Exception` which implements specific methods. The `getErrorTypeLabel()` returns a number of possible values, depending on the nature of the error.
 
+| Key | Error Type Label |
+| --- | --- |
+| `db` | Database Error |
+| `validation` | Validation Error |
+| `default` | Unknown Error |
 
 ```php
 <?php
