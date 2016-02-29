@@ -1,6 +1,8 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)
 
-Again, we go to `itemView.extend.submit` and modify the `success` handler of the Ajax request.
+Again, we go to `itemView.extend.submit` and modify the `success` handler of the Ajax request. Let's now consider the `oRes` parameter. In the previous section, we used the `setResponseValue()` method in the Service class to set `error` values if an exception is triggered. We can now test `oRes` if it has an `error` value, which would indicate an error state, otherwise, we would have a success state.
+
+To implement the success notification, we simply call the `success()` method of the `status` object. It takes one string argument, which is the displayed success message.
 
 ```javascript
 ...
