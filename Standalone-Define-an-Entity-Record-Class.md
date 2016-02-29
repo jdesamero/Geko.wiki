@@ -2,7 +2,7 @@
 
 ## Define Entity Record Class
 
-By simply defining an empty Entity Record class, which is a related class to an entity, we enable `set*()` and `save()` methods via delegation.
+By simply defining an empty Entity Record class, which is a [related class](Geko-Framework-Features#related-classes) to an entity, we enable `set*()` and `save()` methods via delegation.
 
 ```php
 <?php
