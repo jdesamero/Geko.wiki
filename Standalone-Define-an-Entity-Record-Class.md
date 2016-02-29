@@ -38,7 +38,7 @@ class Srv_Thing extends Gloc_Service
 		$sDescription = trim( $_REQUEST[ 'description' ] );		
 		
 		try {
-
+			
 			$sSlug = 'beef_jerky';
 			$oThing = $this->newThing( $sSlug );
 			
