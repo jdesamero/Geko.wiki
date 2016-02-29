@@ -4,8 +4,8 @@ To implement server-side validation, what we do is define a `validate()` method 
 
 | Argument | Description | Example Values |
 | --- | --- | --- |
-| `$aValues` | | |
-| `$sMode` | | |
+| `$aValues` | An associative array that holds the current entity field values. | |
+| `$sMode` | Current "save" mode. | Either `insert` or `update` |
 
 ```php
 <?php
