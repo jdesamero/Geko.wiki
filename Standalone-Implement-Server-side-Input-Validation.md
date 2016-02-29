@@ -1,6 +1,27 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)
 
 
+```javascript
+...
+
+submit: function( e ) {
+			
+	...
+			
+	this.model.save( this.getModelDataFromElem(), {
+		success: function( oModel, oRes ) {
+					
+			if ( oRes.error ) {
+				
+				_this.status.errors( oRes.error_details, oRes.error_msg, oRes.error );			
+					
+			} else {
+
+				...
+
+```
+
+
 ```php
 <?php
 
