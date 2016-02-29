@@ -47,6 +47,8 @@ itemView: {
 
 ```
 
+To test, we simply submit our form.
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_success_notification.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_success_notification.png" width="277" /></a> |
 | :---: |
 | __"Success" Notification__ |
