@@ -7,6 +7,8 @@ To implement server-side validation, what we do is define a `validate()` method 
 | `$aValues` | An associative array that holds the current entity field values. | |
 | `$sMode` | Current "save" mode. | Either `insert` or `update` |
 
+The method should return an associative array, with keys that correspond to the names of the fields in our [front-end form](Standalone-Display-and-Populate-a-Form).
+
 ```php
 <?php
 
