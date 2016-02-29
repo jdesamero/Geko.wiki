@@ -24,6 +24,43 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ```
 
+
+
+```php
+<?php
+
+class Srv_Thing extends Gloc_Service
+{
+	...
+	
+	public function processUpdate() {
+	
+		...
+		
+		try {
+			
+			$oThing
+				...
+			;
+			
+		} catch ( Geko_Entity_Record_Exception $e ) {
+				
+			$this
+				->setResponseValue( 'error', $e->getErrorTypeLabel() )
+				->setResponseValue( 'error_msg', $e->getMessage() )
+				->setResponseValue( 'error_details', $e->getErrorDetails() )
+			;
+
+		} catch ( Exception $e ) {
+			...
+		}
+		
+	}
+	
+}
+
+```
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" width="277" /></a> |
 | :---: |
 | __Server-side Errors Triggered__ |
