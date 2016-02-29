@@ -19,9 +19,11 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ```
 
-## Mutate Entity Instance in Service Class
+## Process Submitted Data in Service Class
 
-We can now use the `set*()` and `save()` methods on the entity instance in the [Service class](Standalone-Define-a-Service-Class).
+We'll now implement the `processUpdate()` method in our [Service class](Standalone-Define-a-Service-Class). First, we'll perform very basic sanitization of the submitted `$_REQUEST` data. We instantiate an instance of our `Thing` entity. We'll call a number of `set*()` methods, then call the `save()` method to commit the submitted values to the database.
+
+> **Tip:** Just like Layout classes, the Service class implements the `new*()` overloaded methods.
 
 ```php
 <?php
