@@ -21,7 +21,7 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 
 ## Mutate Entity Instance in Service Class
 
-We can now use the `set*()` and `save()` methods on the entity instance in the Service class.
+We can now use the `set*()` and `save()` methods on the entity instance in the [Service class](Standalone-Define-a-Service-Class).
 
 ```php
 <?php
