@@ -25,7 +25,7 @@ We'll now implement the `processUpdate()` method in our [Service class](Standalo
 
 > **Tip:** Just like Layout classes, the Service class implements the `new*()` overloaded methods.
 
-As a general pattern, we want to execute all pertinent code in a "try/catch" block. A raised exception is then used to populate a number of error response values. We will in fact use this pattern to implement [server-side input validation](Standalone-Implement-Server-side-Input-Validation) that will let us generate field level error messages.
+As a general pattern, we want to execute all pertinent code in a "try/catch" block. A raised exception is then used to populate a number of error response values. We will in fact use this pattern to implement [server-side input validation](Standalone-Implement-Server-side-Input-Validation) that will let us generate field level error messages, covered in the next section.
 
 ```php
 <?php
