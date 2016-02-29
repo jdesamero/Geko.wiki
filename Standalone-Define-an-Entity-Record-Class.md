@@ -35,14 +35,12 @@ class Srv_Thing extends Gloc_Service
 		$sName = trim( $_REQUEST[ 'name' ] );
 		$sLabel = trim( $_REQUEST[ 'label' ] );		
 		$sThingType = trim( $_REQUEST[ 'thing_type' ] );
-		$sDescription = trim( $_REQUEST[ 'description' ] );
-		
-		
-		$sSlug = 'beef_jerky';
-		$oThing = $this->newThing( $sSlug );
-		
+		$sDescription = trim( $_REQUEST[ 'description' ] );		
 		
 		try {
+
+			$sSlug = 'beef_jerky';
+			$oThing = $this->newThing( $sSlug );
 			
 			$oThing
 				
