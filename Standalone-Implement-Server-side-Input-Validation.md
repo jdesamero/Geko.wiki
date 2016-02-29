@@ -1,25 +1,6 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)
 
 
-```javascript
-...
-
-submit: function( e ) {
-			
-	...
-			
-	this.model.save( this.getModelDataFromElem(), {
-		success: function( oModel, oRes ) {
-					
-			if ( oRes.error ) {
-				
-				_this.status.errors( oRes.error_details, oRes.error_msg, oRes.error );			
-					
-			} else {
-
-				...
-
-```
 
 
 ```php
@@ -81,6 +62,29 @@ class Srv_Thing extends Gloc_Service
 }
 
 ```
+
+
+```javascript
+...
+
+submit: function( e ) {
+			
+	...
+			
+	this.model.save( this.getModelDataFromElem(), {
+		success: function( oModel, oRes ) {
+					
+			if ( oRes.error ) {
+				
+				_this.status.errors( oRes.error_details, oRes.error_msg, oRes.error );			
+					
+			} else {
+
+				...
+
+```
+
+
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/flexadmin_form_server-side-errors.png" width="277" /></a> |
 | :---: |
