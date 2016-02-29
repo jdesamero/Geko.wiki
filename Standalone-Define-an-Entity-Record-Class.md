@@ -4,6 +4,8 @@
 
 By simply defining an empty Entity Record class, which is a [related class](Geko-Framework-Features#related-classes) to an entity, we enable `set*()` and `save()` methods via delegation. In a [later section](Standalone-Implement-Server-side-Input-Validation), we'll define functionality that will allow us to implement server-side validation, among many other things.
 
+Create the following file: `.../<project-dir>/library/Gloc/Thing/Record.php`
+
 ```php
 <?php
 
