@@ -26,7 +26,7 @@ itemView: {
 					
 					if ( oRes.error ) {
 						
-						_this.status.errors( oRes.error_details, oRes.error_msg, oRes.error );							
+						// implement server side error handling here							
 					
 					} else {
 						
