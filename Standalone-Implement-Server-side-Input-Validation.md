@@ -1,7 +1,11 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Save Submitted Form Data](Standalone-Save-Submitted-Form-Data)
 
+To implement server-side validation, what we do is define a `validate()` method in our [Record class](Standalone-Define-an-Entity-Record-Class), which has two methods: `$aValues` and `$sMode`.
 
-
+| Argument | Description | Example Values |
+| --- | --- | --- |
+| `$aValues` | | |
+| `$sMode` | | |
 
 ```php
 <?php
