@@ -135,7 +135,7 @@ The Meta Entity (`Gloc_Thing_Meta`) is bound to the the Main Entity (`Gloc_Thing
 	* `handleOtherValues( ... )`
 	* `beforeDelete( ... )`
 
-**TO DO:** What is a plugin class. What is `Gloc_Egg_Meta_Plugin_Entity`, `Gloc_Egg_Meta_Plugin_Query`, and `Gloc_Egg_Meta_Plugin_Record`
+**TO DO:** What is a [plugin class](Geko-Framework-Features#plugin-classes)? What is `Gloc_Egg_Meta_Plugin_Entity`, `Gloc_Egg_Meta_Plugin_Query`, and `Gloc_Egg_Meta_Plugin_Record`
 
 ```php
 <?php
