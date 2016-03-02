@@ -195,6 +195,8 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 }
 ```
 
+This is a new class file that needs to be defined (`.../library/Gloc/Thing/Record/Meta.php`)
+
 ```php
 <?php
 
@@ -202,7 +204,6 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 class Gloc_Thing_Record_Meta extends Gloc_Egg_Meta_Plugin_Record
 {
 
-	...
 
 }
 ```
