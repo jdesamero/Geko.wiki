@@ -1,5 +1,31 @@
 [Main](/jdesamero/Geko/wiki)
 
+## Placeholders
+
+Placeholders in the Geko Framework are string fragments within a larger string and are replaced with an evaluated value where appropriate. This makes for more maintainable and portable code. Geko Framework placeholders will have two hashes (`#`) on both ends (e.g. `##Id##` or `##ThingType##`).
+
+The only characters allowed are:
+
+* lowercase and uppercase letters (`a-z A-Z`)
+* dashes (`-`), and
+* underscores (`_`)
+
+**Examples:**
+
+| Context | Example Usage |
+| --- | --- |
+| Database or SQL builder database prefix | `##pfx##table_name` |
+| Entity output formatting | `##Id##: ##ThingType## (##foo_bar_baz##)` |
+| Constant evaluation | `##geko_template_url##/path/to/some/file.js` |
+
+## Inflection
+
+Discuss: What is inflection? Inflection takes a number of different forms...
+
+TO DO: Something like `<some-url>/srv/some/cool_service/?_action=foo_bar` will trigger `Srv_Some_CoolService::processFooBar()`.
+
+TO DO: Something line `foo.bar_baz.quux` resolves to `Foo_BarBaz_Quux`.
+
 ## Class Auto-loading
 
 The class auto-loading functionality of the Geko Framework is based on the [Zend Framework Auto-loader](http://framework.zend.com/manual/1.12/en/zend.loader.autoloader.html). The concept involves having a single class definition per file. The naming conventions of the class file names and folders is directly related to the actual name of the class itself, allowing for classes to be [loaded on the fly](http://framework.zend.com/manual/1.12/en/zend.loader.autoloader.html), rather than using `require_once()/include_once()` functions.
@@ -95,28 +121,4 @@ The boilerplate code above is avoided since `Geko_Entity` implements the `__call
 
 Certain Geko Framework classes naturally work and interact with each other. A prime example of this are the Entity/Query/Manage classes. These classes are typically defined as a group, such as `Gloc_Foo`, `Gloc_Foo_Query`, and `Gloc_Foo_Manage`. When the `Gloc_Foo_Manage` singleton is initialized, it is understood that it's defined table schema is directly related to the queries in `Gloc_Foo_Query`. In turn, it is also understood that iterating an instance of `Gloc_Foo_Query` will yield `Gloc_Foo` instances.
 
-## Inflection
 
-Discuss: What is inflection? Inflection takes a number of different forms...
-
-TO DO: Something like `<some-url>/srv/some/cool_service/?_action=foo_bar` will trigger `Srv_Some_CoolService::processFooBar()`.
-
-TO DO: Something line `foo.bar_baz.quux` resolves to `Foo_BarBaz_Quux`.
-
-## Placeholders
-
-Placeholders in the Geko Framework are string fragments within a larger string and are replaced with an evaluated value where appropriate. This makes for more maintainable and portable code. Geko Framework placeholders will have two hashes (`#`) on both ends (e.g. `##Id##` or `##ThingType##`).
-
-The only characters allowed are:
-
-* lowercase and uppercase letters (`a-z A-Z`)
-* dashes (`-`), and
-* underscores (`_`)
-
-**Examples:**
-
-| Context | Example Usage |
-| --- | --- |
-| Database or SQL builder database prefix | `##pfx##table_name` |
-| Entity output formatting | `##Id##: ##ThingType## (##foo_bar_baz##)` |
-| Constant evaluation | `##geko_template_url##/path/to/some/file.js` |
