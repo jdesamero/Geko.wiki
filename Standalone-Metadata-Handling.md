@@ -125,17 +125,17 @@ class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 
 The Meta Entity (`Gloc_Thing_Meta`) is bound to the the Main Entity (`Gloc_Thing`) via a number of plugins.
 
-* `Gloc_Egg_Meta_Plugin_Entity`
+* `Gloc_Egg_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
 	* `constructEnd( ... )`
 	* `getRawMeta( ... )`
-* `Gloc_Egg_Meta_Plugin_Query`
-	* setupEntityQuery( ... )
-	* setRawEntities( ... )
-* `Gloc_Egg_Meta_Plugin_Record`
+* `Gloc_Egg_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
+	* `setupEntityQuery( ... )`
+	* `setRawEntities( ... )`
+* `Gloc_Egg_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
 	* `handleOtherValues( ... )`
 	* `beforeDelete( ... )`
 
-**TO DO:** What is `Gloc_Egg_Meta_Plugin_Entity`, `Gloc_Egg_Meta_Plugin_Query`, and `Gloc_Egg_Meta_Plugin_Record`
+**TO DO:** What is a plugin class. What is `Gloc_Egg_Meta_Plugin_Entity`, `Gloc_Egg_Meta_Plugin_Query`, and `Gloc_Egg_Meta_Plugin_Record`
 
 ```php
 <?php
