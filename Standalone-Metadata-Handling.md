@@ -123,6 +123,18 @@ class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 
 ## Create Linkages to the Main Entity
 
+The Meta Entity (`Gloc_Thing_Meta`) is bound to the the Main Entity (`Gloc_Thing`) via a number of plugins.
+
+* `Gloc_Egg_Meta_Plugin_Entity`
+	* `constructEnd( ... )`
+	* `getRawMeta( ... )`
+* `Gloc_Egg_Meta_Plugin_Query`
+	* setupEntityQuery( ... )
+	* setRawEntities( ... )
+* `Gloc_Egg_Meta_Plugin_Record`
+	* `handleOtherValues( ... )`
+	* `beforeDelete( ... )`
+
 **TO DO:** What is `Gloc_Egg_Meta_Plugin_Entity`, `Gloc_Egg_Meta_Plugin_Query`, and `Gloc_Egg_Meta_Plugin_Record`
 
 ```php
