@@ -2,17 +2,19 @@
 
 ## Define Entity Meta Related Classes
 
-* `Gloc_Egg_Thing_Meta`
-* `Gloc_Egg_Thing_Meta_Query`
-* `Gloc_Egg_Thing_Meta_Manage`
-* `Gloc_Egg_Thing_Meta_Record`
+Continuing from the previous section, these relate to the `Gloc_Thing` entity
+
+* `Gloc_Thing_Meta`
+* `Gloc_Thing_Meta_Query`
+* `Gloc_Thing_Meta_Manage`
+* `Gloc_Thing_Meta_Record`
 
 
 ```php
 <?php
 
 //
-class Gloc_Egg_Thing_Meta_Manage extends Geko_App_Entity_Manage
+class Gloc_Thing_Meta_Manage extends Geko_App_Entity_Manage
 {
 	
 	
@@ -56,7 +58,7 @@ class Gloc_Egg_Thing_Meta_Manage extends Geko_App_Entity_Manage
 ```php
 <?php
 
-class Gloc_Egg_Thing_Meta_Query extends Geko_App_Entity_Query
+class Gloc_Thing_Meta_Query extends Geko_App_Entity_Query
 {
 	
 	protected $_bUseManageQuery = TRUE;
@@ -97,7 +99,7 @@ class Gloc_Egg_Thing_Meta_Query extends Geko_App_Entity_Query
 <?php
 
 //
-class Gloc_Egg_Thing_Meta extends Geko_App_Entity
+class Gloc_Thing_Meta extends Geko_App_Entity
 {
 	
 	protected $_sEntityIdVarName = 'id';
@@ -111,7 +113,7 @@ class Gloc_Egg_Thing_Meta extends Geko_App_Entity
 <?php
 
 // this is a Geko_Delegate
-class Gloc_Egg_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
+class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 {
 
 
