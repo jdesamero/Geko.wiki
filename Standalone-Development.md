@@ -28,6 +28,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.3. [Define an Entity Record Class](Standalone-Define-an-Entity-Record-Class)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.4. [Implement Client-side "Success" Notification](Standalone-Implement-Client-side-Success-Notification)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.5. [Implement Server-side Input Validation](Standalone-Implement-Server-side-Input-Validation)<br />
+&nbsp;&nbsp;&nbsp; 6. [Metadata Handling](Standalone-Metadata-Handling)<br />
 
 ## Basics
 
