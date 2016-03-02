@@ -175,7 +175,7 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 ```php
 <?php
 
-class Gloc_Egg_Contact_Record extends Geko_Entity_Record
+class Gloc_Thing_Record extends Geko_Entity_Record
 {
 	...
 	
@@ -190,5 +190,7 @@ class Gloc_Egg_Contact_Record extends Geko_Entity_Record
 		return $this;
 	}
 
+
+	...
 }
 ```
