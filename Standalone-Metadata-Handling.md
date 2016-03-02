@@ -123,7 +123,7 @@ class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 
 ## Create Linkages to the Main Entity
 
-**TO DO:** What is `Gloc_Egg_Meta_Plugin_Entity` and `Gloc_Egg_Meta_Plugin_Query`
+**TO DO:** What is `Gloc_Egg_Meta_Plugin_Entity`, `Gloc_Egg_Meta_Plugin_Query`, and `Gloc_Egg_Meta_Plugin_Record`
 
 ```php
 <?php
@@ -194,3 +194,16 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 	...
 }
 ```
+
+```php
+<?php
+
+//
+class Gloc_Thing_Record_Meta extends Gloc_Egg_Meta_Plugin_Record
+{
+
+	...
+
+}
+```
+
