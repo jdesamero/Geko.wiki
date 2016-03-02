@@ -130,7 +130,8 @@ class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 
 class Gloc_Thing extends Geko_App_Entity
 {
-
+	...
+	
 	//
 	public function init() {
 		
@@ -142,9 +143,34 @@ class Gloc_Thing extends Geko_App_Entity
 		
 		return $this;
 	}
-
+	
+	...
 }
 
 ```
 
+```php
+<?php
+
+class Gloc_Thing_Query extends Geko_App_Entity_Query
+{
+	...
+	
+	public function init() {
+		...
+		
+		$this->addPlugin( 'Gloc_Egg_Meta_Plugin_Query', array(
+			'entity_key' => 'thing_id'
+		) );
+		
+		parent::init();
+		...		
+		
+		return $this;
+	}
+
+	...
+
+}
+```
 
