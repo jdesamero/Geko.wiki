@@ -1,5 +1,7 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
+## Define Entity Meta Related Classes
+
 * `Gloc_Egg_Contact_Meta`
 * `Gloc_Egg_Contact_Meta_Query`
 * `Gloc_Egg_Contact_Meta_Manage`
@@ -105,7 +107,7 @@ class Gloc_Egg_Contact_Meta extends Geko_App_Entity
 }
 ```
 
-```
+```php
 <?php
 
 // this is a Geko_Delegate
