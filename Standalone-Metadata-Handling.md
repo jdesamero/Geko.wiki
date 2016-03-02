@@ -2,17 +2,17 @@
 
 ## Define Entity Meta Related Classes
 
-* `Gloc_Egg_Contact_Meta`
-* `Gloc_Egg_Contact_Meta_Query`
-* `Gloc_Egg_Contact_Meta_Manage`
-* `Gloc_Egg_Contact_Meta_Record`
+* `Gloc_Egg_Thing_Meta`
+* `Gloc_Egg_Thing_Meta_Query`
+* `Gloc_Egg_Thing_Meta_Manage`
+* `Gloc_Egg_Thing_Meta_Record`
 
 
 ```php
 <?php
 
 //
-class Gloc_Egg_Contact_Meta_Manage extends Geko_App_Entity_Manage
+class Gloc_Egg_Thing_Meta_Manage extends Geko_App_Entity_Manage
 {
 	
 	
@@ -28,9 +28,9 @@ class Gloc_Egg_Contact_Meta_Manage extends Geko_App_Entity_Manage
 		
 		$oSqlTable = new Geko_Sql_Table( $oDb );
 		$oSqlTable
-			->create( '##pfx##contact_meta', 'ctm' )
+			->create( '##pfx##thing_meta', 'tm' )
 			->fieldBigInt( 'id', array( 'unsgnd', 'notnull', 'autoinc', 'prky' ) )
-			->fieldBigInt( 'contact_id', array( 'unsgnd', 'notnull' ) )
+			->fieldBigInt( 'thing_id', array( 'unsgnd', 'notnull' ) )
 			->fieldInt( 'meta_key_id', array( 'unsgnd', 'notnull' ) )
 			->fieldLongText( 'value' )
 			->fieldLongText( 'sub_key' )
@@ -56,7 +56,7 @@ class Gloc_Egg_Contact_Meta_Manage extends Geko_App_Entity_Manage
 ```php
 <?php
 
-class Gloc_Egg_Contact_Meta_Query extends Geko_App_Entity_Query
+class Gloc_Egg_Thing_Meta_Query extends Geko_App_Entity_Query
 {
 	
 	protected $_bUseManageQuery = TRUE;
@@ -82,8 +82,8 @@ class Gloc_Egg_Contact_Meta_Query extends Geko_App_Entity_Query
 		//// filters
 		
 		//
-		if ( $mContactId = $aParams[ 'contact_id' ] ) {
-			$oQuery->where( 'ctm.contact_id * ($)', $mContactId );
+		if ( $mThingId = $aParams[ 'thing_id' ] ) {
+			$oQuery->where( 'tm.thing_id * ($)', $mThingId );
 		}
 		
 		
@@ -97,7 +97,7 @@ class Gloc_Egg_Contact_Meta_Query extends Geko_App_Entity_Query
 <?php
 
 //
-class Gloc_Egg_Contact_Meta extends Geko_App_Entity
+class Gloc_Egg_Thing_Meta extends Geko_App_Entity
 {
 	
 	protected $_sEntityIdVarName = 'id';
@@ -111,7 +111,7 @@ class Gloc_Egg_Contact_Meta extends Geko_App_Entity
 <?php
 
 // this is a Geko_Delegate
-class Gloc_Egg_Contact_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
+class Gloc_Egg_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 {
 
 
