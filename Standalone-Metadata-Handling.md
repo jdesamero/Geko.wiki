@@ -74,7 +74,7 @@ class Gloc_Egg_Thing_Meta_Query extends Geko_App_Entity_Query
 			->field( 'mk.slug', 'meta_key' )
 			
 			->joinLeft( '##pfx##meta_key', 'mk' )
-				->on( 'mk.id = ctm.meta_key_id' )
+				->on( 'mk.id = tm.meta_key_id' )
 			
 		;
 		
