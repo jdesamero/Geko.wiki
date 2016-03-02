@@ -123,7 +123,7 @@ class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
 
 ## Create Linkages to the Main Entity
 
-**TO DO:** What is `Gloc_Egg_Meta_Plugin_Entity`
+**TO DO:** What is `Gloc_Egg_Meta_Plugin_Entity` and `Gloc_Egg_Meta_Plugin_Query`
 
 ```php
 <?php
@@ -132,7 +132,6 @@ class Gloc_Thing extends Geko_App_Entity
 {
 	...
 	
-	//
 	public function init() {
 		
 		parent::init();
@@ -170,7 +169,26 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 	}
 
 	...
-
 }
 ```
 
+```php
+<?php
+
+class Gloc_Egg_Contact_Record extends Geko_Entity_Record
+{
+	...
+	
+	public function init() {
+		...
+		
+		$this->addPlugin( 'Gloc_Thing_Record_Meta' );
+		
+		parent::init();
+		...
+		
+		return $this;
+	}
+
+}
+```
