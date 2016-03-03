@@ -4,6 +4,14 @@
 
 > **Note:** This process may be automated in the future.
 
+In order for the metadata system to work, you'll have to ensure that there is an entry for the entity you just created in the entity type table (`##pfx##entity_type`). So, use your favorite MySQL admin tool and create a new record. The important value here is the `slug` field. It has to correspond the underscored and lower-cased inflected value of the entity.
+
+| Example Entity Name | Inflected Value |
+| --- | --- |
+| `*_Thing` | `thing` |
+| `*_SomeCool` | `some_cool` |
+| `*_FooBar_Baz_QuuxDelta` | `foo_bar.baz.quux_delta` |
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/db_entity_table.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/db_entity_table.png" width="277" /></a> |
 | :---: |
 | __Listing Page__ |
