@@ -113,7 +113,7 @@ class Gloc_Thing_Meta extends Geko_App_Entity
 <?php
 
 // this is a Geko_Delegate
-class Gloc_Thing_Meta_Record extends Gloc_Egg_Meta_Delegate_Record
+class Gloc_Thing_Meta_Record extends Geko_App_Meta_Delegate_Record
 {
 
 
@@ -149,7 +149,7 @@ class Gloc_Thing extends Geko_App_Entity
 		parent::init();
 		...
 
-		$this->addPlugin( 'Gloc_Egg_Meta_Plugin_Entity' );
+		$this->addPlugin( 'Geko_App_Meta_Plugin_Entity' );
 		...
 		
 		return $this;
@@ -170,7 +170,7 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 	public function init() {
 		...
 		
-		$this->addPlugin( 'Gloc_Egg_Meta_Plugin_Query', array(
+		$this->addPlugin( 'Geko_App_Meta_Plugin_Query', array(
 			'entity_key' => 'thing_id'
 		) );
 		
@@ -213,7 +213,7 @@ This is a new class file that needs to be defined (`.../library/Gloc/Thing/Recor
 <?php
 
 //
-class Gloc_Thing_Record_Meta extends Gloc_Egg_Meta_Plugin_Record
+class Gloc_Thing_Record_Meta extends Geko_App_Meta_Plugin_Record
 {
 
 
