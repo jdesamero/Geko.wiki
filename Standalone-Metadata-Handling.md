@@ -1,5 +1,11 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
+## Add Entry to Entity Type Table
+
+> **Note:** This process may be automated in the future.
+
+
+
 ## Define Entity Meta Related Classes
 
 Continuing from the previous section, these relate to the `Gloc_Thing` entity
