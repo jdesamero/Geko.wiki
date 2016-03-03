@@ -112,7 +112,7 @@ class Gloc_Thing_Meta extends Geko_App_Entity
 ```php
 <?php
 
-// this is a Geko_Delegate
+// this is a Geko_Entity_Record → Geko_Delegate
 class Gloc_Thing_Meta_Record extends Geko_App_Meta_Delegate_Record
 {
 
