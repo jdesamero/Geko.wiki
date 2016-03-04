@@ -23,6 +23,8 @@ class Tmpl_Thing extends Gloc_Layout
 }
 ```
 
+**Result:**
+
 ```
 Array
 (
@@ -66,6 +68,8 @@ class Srv_Thing extends Gloc_Service
 	
 }
 ```
+
+**Result:**
 
 ```
 {
