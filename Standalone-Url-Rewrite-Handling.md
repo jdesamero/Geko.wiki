@@ -21,6 +21,23 @@ class Tmpl_Thing extends Gloc_Layout
 }
 ```
 
+```
+Array
+(
+    [0] => foo
+    [1] => bar
+    [2] => baz
+)
+
+Array (
+    [0] => thing
+    [1] => foo
+    [2] => bar
+    [3] => baz
+)
+
+```
+
 ## Service Class
 
 ```php
