@@ -56,8 +56,8 @@ class Srv_Thing extends Gloc_Service
 		$oRouter = Geko_App::get( 'router' );
 		
 		$this
-			->setResponseValue( 'path_items', $oRouter->getPathItems() )
 			->setResponseValue( 'leftovers', $this->getLeftovers() )
+			->setResponseValue( 'path_items', $oRouter->getPathItems() )
 		;
 		
 	}
@@ -65,3 +65,11 @@ class Srv_Thing extends Gloc_Service
 }
 ```
 
+```
+{
+	"context": "service",
+	"leftovers": ["foo", "bar", "baz" ],
+	"path_items": [ "srv", "thing", "foo", "bar", "baz" ],
+	"status": 999
+}
+```
