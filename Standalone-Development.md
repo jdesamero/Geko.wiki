@@ -40,6 +40,7 @@
 	* [config.inc.php](Standalone-config.inc.php)
 	* [index.php](Standalone-index.php)
 	* [public/etc/register.xml](Standalone-public-etc-register.xml)
+* [URL Rewrite Handling](Standalone-Url-Rewrite-Handling)
 * [Flexadmin Widgets](Standalone-Flexadmin-Widgets)
 	* [Circle Tile Widget](Standalone-Flexadmin-Circle-Tile-Widget)
 	* [Dropdown Widget](Standalone-Flexadmin-Dropdown-Widget)
