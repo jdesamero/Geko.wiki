@@ -120,3 +120,9 @@ class Gloc_Thing_Meta_Record extends Geko_App_Meta_Delegate_Record
 
 }
 ```
+
+<table><tr><td>
+<b>Previous Topic:</b> [[6. Metadata Handling|Standalone-Metadata-Handling]]
+</td><td>
+<b>Next Topic:</b> [[6.2. Create Linkages to the Main Entity|Standalone-Create-Linkages-to-the-Main-Entity]]
+</td></tr></table>
