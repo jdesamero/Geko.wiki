@@ -9,7 +9,7 @@ Continuing from the previous sections, we'll create a set of metadata handling c
 * `Gloc_Thing_Meta_Manage`
 * `Gloc_Thing_Meta_Record`
 
-So, go ahead and create the necessary files.
+So, go ahead and create the necessary files. We'll go in the same order as we did in defining the classes for our [main entity](Standalone-Define-Entity-Query-Manage-Classes), which should make things super clear conceptually.
 
 ## Define the Meta Manage Class
 
