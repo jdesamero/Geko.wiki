@@ -90,8 +90,8 @@ The `status.errors()` method takes three arguments.
 | Argument | Description | Example Value |
 | --- | --- | --- |
 | `oErrors` | Key-value pairs that correspond to field specific errors. | `{ 'name': ..., 'thing_type': ... }`
-| `sMsg` | The nature of the error. | |
-| `sTitle` | The type of error. | |
+| `sMsg` | The nature of the error. |  |
+| `sTitle` | The type of error. | "Validation Error", "Database Error", etc. |
 
 ```javascript
 ...
