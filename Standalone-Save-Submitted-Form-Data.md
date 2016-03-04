@@ -31,11 +31,8 @@ $oBoot->config( array(
 	'router.auth' => array(
 		'rules' => array(
 			
-			// Makes class "Tmpl_Some_CoolThing" public
-			'allow: /some/cool-thing/',
-			
-			// Makes class "Tmpl_Foo" and nested classes ("Tmpl_Foo_Bar", "Tmpl_Foo_Bar_Baz", etc.) public
-			'allow: /some/foo/*'
+			// Makes class "Srv_Thing" public
+			'allow: /srv/thing/'
 			
 		)
 	),
