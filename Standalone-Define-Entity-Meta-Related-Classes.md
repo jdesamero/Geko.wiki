@@ -1,1 +1,122 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Metadata Handling](Standalone-Metadata-Handling)
+
+## Define Entity Meta Related Classes
+
+Continuing from the previous section, these relate to the `Gloc_Thing` entity
+
+* `Gloc_Thing_Meta`
+* `Gloc_Thing_Meta_Query`
+* `Gloc_Thing_Meta_Manage`
+* `Gloc_Thing_Meta_Record`
+
+
+```php
+<?php
+
+//
+class Gloc_Thing_Meta_Manage extends Geko_App_Entity_Manage
+{
+	
+	
+	protected $_sEntityIdVarName = 'id';
+	
+	
+	//
+	public function start() {
+		
+		parent::start();
+		
+		$oDb = Geko_App::get( 'db' );
+		
+		$oSqlTable = new Geko_Sql_Table( $oDb );
+		$oSqlTable
+			->create( '##pfx##thing_meta', 'tm' )
+			->fieldBigInt( 'id', array( 'unsgnd', 'notnull', 'autoinc', 'prky' ) )
+			->fieldBigInt( 'thing_id', array( 'unsgnd', 'notnull' ) )
+			->fieldInt( 'meta_key_id', array( 'unsgnd', 'notnull' ) )
+			->fieldLongText( 'value' )
+			->fieldLongText( 'sub_key' )
+			->fieldInt( 'sub_key_order', array( 'unsgnd', 'notnull' ) )
+		;
+		
+		Geko_Once::run(
+			$oSqlTable->getTableName(),
+			array( $this, 'addTable' ),
+			array( $oSqlTable, TRUE, TRUE )
+		);
+		
+		return $this;
+		
+	}
+	
+	
+	
+	
+}
+```
+
+```php
+<?php
+
+class Gloc_Thing_Meta_Query extends Geko_App_Entity_Query
+{
+	
+	protected $_bUseManageQuery = TRUE;
+	
+	
+	//
+	public function modifyQuery( $oQuery, $aParams ) {
+		
+		// apply super-class manipulations
+		$oQuery = parent::modifyQuery( $oQuery, $aParams );
+		
+		
+		$oQuery
+			
+			->field( 'mk.slug', 'meta_key' )
+			
+			->joinLeft( '##pfx##meta_key', 'mk' )
+				->on( 'mk.id = tm.meta_key_id' )
+			
+		;
+		
+		
+		//// filters
+		
+		//
+		if ( $mThingId = $aParams[ 'thing_id' ] ) {
+			$oQuery->where( 'tm.thing_id * ($)', $mThingId );
+		}
+		
+		
+		return $oQuery;
+	}
+
+}
+```
+
+```php
+<?php
+
+//
+class Gloc_Thing_Meta extends Geko_App_Entity
+{
+	
+	protected $_sEntityIdVarName = 'id';
+	
+	
+	
+}
+```
+
+```php
+<?php
+
+// this is a Geko_Entity_Record → Geko_Delegate
+class Gloc_Thing_Meta_Record extends Geko_App_Meta_Delegate_Record
+{
+
+
+
+}
+```
