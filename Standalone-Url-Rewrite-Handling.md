@@ -2,6 +2,8 @@ We learned in previous tutorials how the Geko Framework [inflects](Geko-Framewor
 
 ## Layout Class
 
+* `http://somedomain.com/somedir/thing/foo/bar/baz/`
+
 ```php
 <?php
 
