@@ -53,7 +53,7 @@ model: {
 
 Next, we implement ItemView parameters. We need to implement another event (in `itemView.extend.events`). As we recall from the [Handle Form Submission Section](Standalone-Handle-Form-Submission), the event key follows the format `<event> <selector>`. The `model:invalid` event is a nice shorthand that is triggered when the Model attached to the ItemView is validated and returns an error. As for a selector, since it's not coming from a DOM element, we simply specify `this`.
 
-We now implement the `itemView.extend.error` callback, which has three arguments: `e`, `oModel`, and `oError`. The key argument here is `oError` as it's the actual object returned from `model.extend.validate` if there is indeed a validation error encountered.
+We now implement the `itemView.extend.error` callback, which has three arguments: `e`, `oModel`, and `oError`. The critical argument here is `oError` as it's the actual object returned from `model.extend.validate` if there is indeed a validation error encountered.
 
 ```javascript
 ...
