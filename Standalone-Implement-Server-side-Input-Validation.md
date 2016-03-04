@@ -87,11 +87,13 @@ class Srv_Thing extends Gloc_Service
 
 The `status.errors()` method takes three arguments.
 
-| Argument | | Description | Example Value |
+| Argument | `oRes` Context | Description | Example Value |
 | --- | --- | --- | --- |
 | `oErrors` | `oRes.error_details` | Key-value pairs that correspond to field specific errors. | `{ 'name': ..., 'thing_type': ... }`
 | `sMsg` | `oRes.error_msg` | The nature of the error. | "Validation failed!" |
 | `sTitle` | `oRes.error` | The type of error. | "Validation Error", "Database Error", etc. |
+
+In the code below, we see how this is implemented in our form submit handler:
 
 ```javascript
 ...
