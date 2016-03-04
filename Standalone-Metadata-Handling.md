@@ -1,16 +1,5 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
-## Add Entry to Entity Type Table
-
-> **Note:** This process may be automated in the future.
-
-In order for the metadata system to work, you'll have to ensure that there is an entry for the entity you just created in the entity type table (`##pfx##entity_type`). So, use your favorite MySQL admin tool and create a new record.
-
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/db_entity_table.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/db_entity_table.png" width="277" /></a> |
-| :---: |
-| __Listing Page__ |
-
-
 ## Define Entity Meta Related Classes
 
 Continuing from the previous section, these relate to the `Gloc_Thing` entity
