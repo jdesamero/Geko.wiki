@@ -42,6 +42,35 @@ Array (
 
 ```
 
+What is our Layout class is something like `Tmpl_Foo_BarBaz_Quux`?
+
+* `http://somedomain.com/somedir/foo/bar-baz/quux/one/two/three`
+
+The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Layout class is found.
+
+```
+Array
+(
+    [0] => one
+    [1] => two
+    [2] => three
+)
+```
+
+The result from `$oRouter->getPathItems()` will be all the path fragments right after the application URL (which is basically the value of constant `GEKO_STANDALONE_URL`.
+
+```
+Array (
+    [0] => foo
+    [1] => bar-baz
+    [2] => quux
+    [3] => one
+    [4] => two
+    [5] => three
+)
+```
+
+
 ## Service Class
 
 * `http://somedomain.com/somedir/srv/thing/some_stuff/foo/bar/baz/`
