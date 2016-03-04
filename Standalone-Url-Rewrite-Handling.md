@@ -1,1 +1,1 @@
-We learned in previous tutorials how the Geko Framework inflects a given URL and checks to for a matching [Layout](Standalone-Create-a-Page#inflection) or Service class.
+We learned in previous tutorials how the Geko Framework [inflects](Geko-Framework-Features#inflection) a given URL and checks to for a matching [Layout](Standalone-Create-a-Page#inflection) or [Service](Standalone-Define-a-Service-Class#inflection) class.
