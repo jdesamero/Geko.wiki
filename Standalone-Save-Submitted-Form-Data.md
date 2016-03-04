@@ -7,9 +7,10 @@ The goal of this tutorial is to two-fold. First, we're going to look into Servic
 We'll be following these steps:
 
 1. [Define a Service Class](Standalone-Define-a-Service-Class)
-2. [Define an Entity Record Class](Standalone-Define-an-Entity-Record-Class)
-3. [Implement Client-side "Success" Notification](Standalone-Implement-Client-side-Success-Notification)
-4. [Implement Server-side Input Validation](Standalone-Implement-Server-side-Input-Validation)
+2. [Define `Backstab` Ajax Parameters](Standalone-Define-Backstab-Ajax-Parameters)
+3. [Define an Entity Record Class](Standalone-Define-an-Entity-Record-Class)
+4. [Implement Client-side "Success" Notification](Standalone-Implement-Client-side-Success-Notification)
+5. [Implement Server-side Input Validation](Standalone-Implement-Server-side-Input-Validation)
 
 ## Troubleshooting
 
