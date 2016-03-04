@@ -70,7 +70,7 @@ class Srv_Thing extends Gloc_Service
 ```
 {
 	"context": "service",
-	"leftovers": ["foo", "bar", "baz" ],
+	"leftovers": [ "foo", "bar", "baz" ],
 	"path_items": [ "srv", "thing", "foo", "bar", "baz" ],
 	"status": 999
 }
