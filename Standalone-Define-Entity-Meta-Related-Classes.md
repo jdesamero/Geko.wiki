@@ -9,6 +9,9 @@ Continuing from the previous sections, we'll create a set of metadata handling c
 * `Gloc_Thing_Meta_Manage`
 * `Gloc_Thing_Meta_Record`
 
+So, go ahead and create the necessary files.
+
+## Define the Meta Manage Class
 
 ```php
 <?php
@@ -55,6 +58,8 @@ class Gloc_Thing_Meta_Manage extends Geko_App_Entity_Manage
 }
 ```
 
+## Define the Meta Query Class
+
 ```php
 <?php
 
@@ -95,6 +100,9 @@ class Gloc_Thing_Meta_Query extends Geko_App_Entity_Query
 }
 ```
 
+## Define the Meta Entity Class
+
+
 ```php
 <?php
 
@@ -108,6 +116,9 @@ class Gloc_Thing_Meta extends Geko_App_Entity
 	
 }
 ```
+
+## Define the Meta Record Class
+
 
 ```php
 <?php
