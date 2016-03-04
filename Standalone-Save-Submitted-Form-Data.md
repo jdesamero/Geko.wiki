@@ -14,7 +14,7 @@ We'll be following these steps:
 
 ## Troubleshooting
 
-Test...
+When submitting a form and you're getting a success message, but the data is actually not being saved to the database, chances are that the project is set up in a way where all pages are password protected, unless specified as public. To resolve the issue, simply log in to the site; if the page is meant to be public, a rule should be added to `.../<project-dir>/index.php` file.
 
 For more information see the [Bootstrap Class Section](Class-Reference-Bootstrap#standalone-deployment).
 
