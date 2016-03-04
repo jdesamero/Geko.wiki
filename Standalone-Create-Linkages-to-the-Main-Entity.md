@@ -99,3 +99,9 @@ class Gloc_Thing_Record_Meta extends Geko_App_Meta_Plugin_Record
 }
 ```
 
+
+<table><tr><td>
+<b>Previous Topic:</b> [[6.1. Define Entity Meta Related Classes|Standalone-Define-Entity-Meta-Related-Classes]]
+</td><td>
+<b>Next Topic:</b> [[6.3. Confirm Metadata is Being Saved|Standalone-Confirm-Metadata-is-Being-Saved]]
+</td></tr></table>
