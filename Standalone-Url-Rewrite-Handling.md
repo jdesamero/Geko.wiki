@@ -40,6 +40,9 @@ Array (
 
 ## Service Class
 
+* `http://somedomain.com/somedir/srv/thing/some_stuff/foo/bar/baz/`
+* `http://somedomain.com/somedir/srv/thing/foo/bar/baz/?_action=some_stuff`
+
 ```php
 <?php
 
