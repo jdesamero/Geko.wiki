@@ -5,6 +5,7 @@ We learned in previous tutorials how the Geko Framework [inflects](Geko-Framewor
 
 class Tmpl_Thing extends Gloc_Layout
 {
+	...
 	
 	public function echoContent() {
 		
@@ -13,6 +14,28 @@ class Tmpl_Thing extends Gloc_Layout
 		$oRouter = $this->regGet( 'router' );
 		print_r( $oRouter->getPathItems() );
 
+	}
+	
+}
+```
+
+```php
+<?php
+
+//
+class Srv_Thing extends Gloc_Service
+{
+	...
+	
+	public function processSomeStuff() {
+		
+		$oRouter = Geko_App::get( 'router' );
+		
+		$this
+			->setResponseValue( 'path_items', $oRouter->getPathItems() )
+			->setResponseValue( 'leftovers', $this->getLeftovers() )
+		;
+		
 	}
 	
 }
