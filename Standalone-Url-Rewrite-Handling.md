@@ -57,7 +57,7 @@ Array
 )
 ```
 
-The result from `$oRouter->getPathItems()` will be all the path fragments right after the application URL (which is basically the value of constant `GEKO_STANDALONE_URL`).
+The result from `$oRouter->getPathItems()` will be all the path fragments right after the application URL (which is basically the value of the constant `GEKO_STANDALONE_URL`).
 
 ```
 Array (
