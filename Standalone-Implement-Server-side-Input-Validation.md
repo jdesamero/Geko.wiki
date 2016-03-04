@@ -123,4 +123,6 @@ To test, we simply submit our form.
 
 <table><tr><td>
 <b>Previous Topic:</b> [[5.4. Implement Client-side "Success" Notification|Standalone-Implement-Client-side-Success-Notification]]
+</td></td>
+<b>Next Topic:</b> [[6. Define Entity Meta Related Classes|Standalone-Define-Entity-Meta-Related-Classes]]
 </td></tr></table>
