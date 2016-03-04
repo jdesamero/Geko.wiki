@@ -21,7 +21,7 @@ For instance, if the layout class is `Tmpl_Thing`, then the corresponding Javasc
 
 Let's implement the file `.../js/Tmpl/Thing.js`. All we're doing at this point is setting up the `Tmpl.Thing` Javascript [namespace](Geko-Client-side-Namespacing) (which matches the `Tmpl_Thing` layout class).
 
-> **Tip:** To-do, explain `Geko.Params`
+> **Tip:** The [`Geko.Params`](Geko-Client-side-Geko-Params-Global) variable is a global Javascript object which contains a number of useful values, such as URL references.
 
 ```javascript
 ( function() {
