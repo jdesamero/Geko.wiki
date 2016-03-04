@@ -2,7 +2,7 @@
 
 ## Define Entity Meta Related Classes
 
-Continuing from the previous section, these relate to the `Gloc_Thing` entity
+Continuing from the previous sections, we'll create a set of metadata handling classes for the `Gloc_Thing` entity. What we're basically doing is creating a `Meta` sub-hierarchy under `Gloc_Thing`, which also has a full contingent of [related classes](Geko-Framework-Features#related-classes).
 
 * `Gloc_Thing_Meta`
 * `Gloc_Thing_Meta_Query`
