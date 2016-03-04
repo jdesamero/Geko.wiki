@@ -42,7 +42,7 @@ The page can then be accessed from the following URL: `http://<some-domain>/thin
 
 ## Inflection
 
-The class naming convention follows a mixed-case/camel-case format, and sub-directories are denoted by underscores (_). Directories can be nested to however many levels. If a directory or file name is camel-cased (`FooBar`), it will be inflected as lower-case with words being separated by dashes (`-`).
+The class naming convention follows a mixed-case/camel-case format, and sub-directories are denoted by underscores (_). Directories can be nested to however many levels. If a directory or file name is camel-cased (`FooBar`), it will be [inflected](Geko-Framework-Features#inflection) as lower-case with words being separated by dashes (`-`).
 
 **Examples:**
 
