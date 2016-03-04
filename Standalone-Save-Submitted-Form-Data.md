@@ -13,7 +13,37 @@ We'll be following these steps:
 
 ## Troubleshooting
 
-(Content to come...)
+Test...
+
+For more information see the [Bootstrap Class Section](Class-Reference-Bootstrap#standalone-deployment).
+
+```php
+<?php
+
+...
+
+$oBoot->config( array(
+
+	...
+	
+	// add "allow" rules here to make certain pages public
+	'router.auth' => array(
+		'rules' => array(
+			
+			// Makes class "Tmpl_Some_CoolThing" public
+			'allow: /some/cool-thing/',
+			
+			// Makes class "Tmpl_Foo" and nested classes ("Tmpl_Foo_Bar", "Tmpl_Foo_Bar_Baz", etc.) public
+			'allow: /some/foo/*'
+			
+		)
+	),
+
+	...
+
+) )->init()->run();
+
+```
 
 <table><tr><td>
 <b>Previous Topic:</b> [[4.6. Implement status Functionality|Standalone-Implement-status-Functionality]]
