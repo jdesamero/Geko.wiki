@@ -42,9 +42,9 @@ Array (
 
 ```
 
-What is our Layout class is something like `Tmpl_Foo_BarBaz_Quux`?
+What if our Layout class is something like `Tmpl_Foo_BarBaz_Quux`?
 
-* `http://somedomain.com/somedir/foo/bar-baz/quux/one/two/three`
+* `http://somedomain.com/somedir/foo/bar-baz/quux/one/two/three/`
 
 The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Layout class is found.
 
@@ -107,4 +107,48 @@ class Srv_Thing extends Gloc_Service
 	"path_items": [ "srv", "thing", "foo", "bar", "baz" ],
 	"status": 999
 }
+```
+
+
+What if our Service class is something like `Srv_FooBar_Baz`?
+
+* `http://somedomain.com/somedir/srv/foo-bar/baz/three/four/five/?_action=some_stuff`
+* `http://somedomain.com/somedir/srv/foo-bar/baz/some_stuff/three/four/five/`
+
+The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Service class is found. If the process is incorporated in the path, it is not included in the left over parameters.
+
+```
+Array
+(
+    [0] => three
+    [1] => four
+    [2] => five
+)
+```
+
+The result from `$oRouter->getPathItems()` will be all the path fragments right after the application URL (which is basically the value of the constant `GEKO_STANDALONE_URL`). Note that results may vary, depending on whether the process is made part of the URL.
+
+* `http://somedomain.com/somedir/srv/foo-bar/baz/three/four/five/?_action=some_stuff`
+
+```
+Array (
+    [0] => foo-bar
+    [1] => baz
+    [2] => three
+    [3] => four
+    [4] => five
+)
+```
+
+* `http://somedomain.com/somedir/srv/foo-bar/baz/some_stuff/three/four/five/`
+
+```
+Array (
+    [0] => foo-bar
+    [1] => baz
+    [2] => some_stuff
+    [3] => three
+    [4] => four
+    [5] => five
+)
 ```
