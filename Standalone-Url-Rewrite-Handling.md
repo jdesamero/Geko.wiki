@@ -23,8 +23,7 @@ class Tmpl_Thing extends Gloc_Layout
 **Result:**
 
 ```
-Array
-(
+Array (
     [0] => foo
     [1] => bar
     [2] => baz
@@ -38,8 +37,7 @@ What if our Layout class is something like `Tmpl_Foo_BarBaz_Quux`?
 The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Layout class is found.
 
 ```
-Array
-(
+Array (
     [0] => one
     [1] => two
     [2] => three
