@@ -15,11 +15,6 @@ class Tmpl_Thing extends Gloc_Layout
 		
 		print_r( $this->getLeftovers() );
 		
-		$oPath = $this->regGet( 'router.path' );
-		// or: $oPath = Geko_App::get( 'router.path' );
-		
-		print_r( $oPath->getLeftovers() );
-
 	}
 	
 }
@@ -28,13 +23,6 @@ class Tmpl_Thing extends Gloc_Layout
 **Result:**
 
 ```
-Array
-(
-    [0] => foo
-    [1] => bar
-    [2] => baz
-)
-
 Array
 (
     [0] => foo
@@ -73,13 +61,7 @@ class Srv_Thing extends Gloc_Service
 	
 	public function processSomeStuff() {
 		
-		$oPath = $this->regGet( 'router.path' );
-		// or: $oPath = Geko_App::get( 'router.path' );
-		
-		$this
-			->setResponseValue( 'leftovers', $this->getLeftovers() )
-			->setResponseValue( 'leftovers2', $oPath->getLeftovers() )
-		;
+		$this->setResponseValue( 'leftovers', $this->getLeftovers() );
 		
 	}
 	
@@ -92,7 +74,6 @@ class Srv_Thing extends Gloc_Service
 {
 	"context": "service",
 	"leftovers": [ "foo", "bar", "baz" ],
-	"leftovers2": [ "foo", "bar", "baz" ],
 	"status": 999
 }
 ```
@@ -106,5 +87,7 @@ What if our Service class is something like `Srv_FooBar_Baz`?
 The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Service class is found. If the process is incorporated in the path, it is not included in the left over parameters.
 
 ```
-[ "three", "four", "five" ]
+...
+	"leftovers": [ "three", "four", "five" ]
+...
 ```
