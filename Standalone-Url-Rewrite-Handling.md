@@ -94,6 +94,8 @@ The result from `getLeftovers()` will yield the "leftover" path fragments after 
 
 ## The `Geko_Router_Path` Object
 
+In the Geko Framework, the current URL is parsed and routed to a matching handler, whether it be a Layout, Service, or some other class.
+
 ```php
 $oPath = Geko_App::get( 'router.path' );
 
@@ -102,6 +104,6 @@ $oPath = $this->regGet( 'router.path' );
 
 $oPath->getLeftovers();
 
-``
+```
 
 The use of `$this->getLeftovers()` within a Layout or Service class is simply a convenience method to `$oPath->getLeftovers()`.
