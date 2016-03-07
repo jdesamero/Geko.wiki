@@ -98,7 +98,7 @@ Let's do a slightly more complex example: `http://somedomain.com/somedir/srv/foo
 
 ## The `Geko_Router_Path` Object
 
-In the Geko Framework, the current URL is parsed and routed to a matching handler, whether it be a Layout, Service, or some other class.
+In the Geko Framework, the current URL is parsed and routed to a matching handler, whether it be a Layout, Service, or some other class. An instance of [`Geko_Router_Path`](Class-Reference-Standalone-Router-Path) is actually responsible for parsing the URL path and actually holds the path leftovers.
 
 ```php
 $oPath = Geko_App::get( 'router.path' );
