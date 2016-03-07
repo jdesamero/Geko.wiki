@@ -2,9 +2,11 @@ We learned in previous tutorials how the Geko Framework [inflects](Geko-Framewor
 
 This is actually accomplished via the [Router class](Class-Reference-Standalone-Router). Layout and Service classes have corresponding Routes ([`Geko_App_Router_Route_Layout`](Class-Reference-Standalone-Router-Route#geko_router_route_layout-class) and [`Geko_App_Router_Route_Service`](Class-Reference-Standalone-Router-Route#geko_router_route_service-class) respectively) that are executed based on the properties of the current URL.
 
+A portion of the URL path will correspond to Layout or Service class, but what happens to the rest of the path items? The Geko Framework provides access to the remainder or "leftovers" of the path, which we can use as query parameters.
+
 ## Layout Class
 
-* `http://somedomain.com/somedir/thing/foo/bar/baz/`
+Take the following example URL: `http://somedomain.com/somedir/thing/foo/bar/baz/`. This resolves to the `Tmpl_Thing` layout class. The portion of the URL `foo/bar/baz` is treated as leftovers, and is accessible in the Layout class via the `getLeftovers()` method.
 
 ```php
 <?php
@@ -32,9 +34,7 @@ Array (
 )
 ```
 
-What if our Layout class is something like `Tmpl_Foo_BarBaz_Quux`?
-
-* `http://somedomain.com/somedir/foo/bar-baz/quux/one/two/three/`
+For a slightly more complex example, let's look at the URL: `http://somedomain.com/somedir/foo/bar-baz/quux/one/two/three/`. It will resolve to the Layout class `Tmpl_Foo_BarBaz_Quux`, if it exists. The leftover portion of the URL is then `one/two/three`.
 
 The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Layout class is found.
 
