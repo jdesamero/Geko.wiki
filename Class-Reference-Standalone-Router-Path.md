@@ -8,6 +8,10 @@
 
 (Content to come...)
 
+### `getLeftovers()` Method
+
+(Content to come...)
+
 ### `getPathItems()` Method
 
 **WORK IN PROGRESS**
@@ -38,7 +42,3 @@ Array (
     [5] => five
 )
 ```
-
-### `getLeftovers()` Method
-
-(Content to come...)
