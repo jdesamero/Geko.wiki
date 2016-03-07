@@ -227,7 +227,7 @@ Geko_Bootstrap
 		Gloc_Bootstrap
 ```
 
-The bootstrap class file is defined in `.../<project-folder>/public/library/Gloc/Bootstrap.php`, which extends the `Geko_App_Bootstrap` base class. It is then invoked in the `.../<project-folder>/index.php` file.
+The Bootstrap class file is defined in `.../<project-folder>/public/library/Gloc/Bootstrap.php`, which extends the `Geko_App_Bootstrap` base class. It is then invoked in the `.../<project-folder>/index.php` file.
 
 
 **Hard-coded Components:**
