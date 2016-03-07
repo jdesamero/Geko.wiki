@@ -31,3 +31,6 @@
 
 * [Management Classes](Class-Reference-Standalone-Management)
 * [Entity Metadata System](Class-Reference-Standalone-Entity-Metadata-System)
+* [Router Class](Class-Reference-Standalone-Router)
+	* [Router Path Class](Class-Reference-Standalone-Router-Path)
+	* [Router Route Class](Class-Reference-Standalone-Router-Route)
