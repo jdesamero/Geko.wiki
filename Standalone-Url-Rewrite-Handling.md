@@ -106,12 +106,5 @@ What if our Service class is something like `Srv_FooBar_Baz`?
 The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Service class is found. If the process is incorporated in the path, it is not included in the left over parameters.
 
 ```
-Array
-(
-    [0] => three
-    [1] => four
-    [2] => five
-)
+[ "three", "four", "five" ]
 ```
-
-
