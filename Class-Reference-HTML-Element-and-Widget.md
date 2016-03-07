@@ -13,8 +13,8 @@ It takes the following arguments:
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
 | `$sTag` | String (required) | Valid HTML tags | `a`, `div`, `span`, etc. |
-| `$aAtts` | Array (optional) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag) |
-| `$mContent` | Mixed (optional) | Tag content | Can be string, an instance of `Geko_Html_Element`, or an array of strings or `Geko_Html_Element` instances |
+| `$aAtts` | Array (optional, default value: `array()`) | Associative array of corresponding tag attributes | `array( 'title' => ..., 'href' => ... )` (for `<a>` tag) |
+| `$mContent` | Mixed (optional, default value: `NULL`) | Tag content | Can be string, an instance of `Geko_Html_Element`, or an array of strings or `Geko_Html_Element` instances |
 
 **Example 1, Basic Usage:**
 
