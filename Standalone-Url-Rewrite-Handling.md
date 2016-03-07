@@ -112,4 +112,4 @@ $oPath->getLeftovers();
 
 ```
 
-The use of `$this->getLeftovers()` within a Layout or Service class is simply a convenience method to `$oPath->getLeftovers()`.
+The `getLeftovers()` method of a Layout or Service class is simply a convenience method to `$oPath->getLeftovers()`.
