@@ -55,8 +55,9 @@ Array (
 
 ## Service Class
 
-* `http://somedomain.com/somedir/srv/thing/some_stuff/foo/bar/baz/`
-* `http://somedomain.com/somedir/srv/thing/foo/bar/baz/?_action=some_stuff`
+Let's take an example URL that resolves to a Service class: `http://somedomain.com/somedir/srv/thing/foo/bar/baz/?_action=some_stuff`. The immediate path item after the base URL is `srv`. A service class `Srv_Thing` has been implemented, so this URL resolve to it. It additionally has an `_action` query string value of `some_stuff`, which is inflected to `processSomeStuff()`, which is the action method that is executed.
+
+As with the Layout class, the Service class also implements a `getLeftovers()` method, and the leftover portion of the URL in this example is `foo/bar/baz`.
 
 ```php
 <?php
@@ -85,13 +86,9 @@ class Srv_Thing extends Gloc_Service
 }
 ```
 
+A URL that resolves to a Service class may take another form, in which the `_action` is not provided. In this case, it is assumed that the action method is the path item immediately after the part of the path that corresponds to the matching Service class, and the rest become the leftovers. So, the URL `http://somedomain.com/somedir/srv/thing/some_stuff/foo/bar/baz/` is basically the equivalent of the example above. Makes for prettier URLs, if you prefer.
 
-What if our Service class is something like `Srv_FooBar_Baz`?
-
-* `http://somedomain.com/somedir/srv/foo-bar/baz/three/four/five/?_action=some_stuff`
-* `http://somedomain.com/somedir/srv/foo-bar/baz/some_stuff/three/four/five/`
-
-The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Service class is found. If the process is incorporated in the path, it is not included in the left over parameters.
+Let's do a slightly more complex example: `http://somedomain.com/somedir/srv/foo-bar/baz/three/four/five/?_action=some_stuff`. This will resolve to the Service class `Srv_FooBar_Baz` if it exists. The leftover portion of the path is `three/four/five`, and it's equivalent to `http://somedomain.com/somedir/srv/foo-bar/baz/some_stuff/three/four/five/`.
 
 ```
 ...
