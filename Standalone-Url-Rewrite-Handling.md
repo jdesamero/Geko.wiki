@@ -6,7 +6,7 @@ A portion of the URL path will correspond to Layout or Service class, but what h
 
 ## Layout Class
 
-Take the following example URL: `http://somedomain.com/somedir/thing/foo/bar/baz/`. This resolves to the `Tmpl_Thing` layout class. The portion of the URL `foo/bar/baz` is treated as leftovers, and is accessible in the Layout class via the `getLeftovers()` method.
+Take the following example URL: `http://somedomain.com/somedir/thing/foo/bar/baz/`. This resolves to the `Tmpl_Thing` layout class. The portion of the URL `foo/bar/baz` is treated as leftovers, and is accessible in the Layout class via the `getLeftovers()` method. The method splits the leftover path using the path separator (`/`) and returns an array.
 
 ```php
 <?php
@@ -36,13 +36,20 @@ Array (
 
 For a slightly more complex example, let's look at the URL: `http://somedomain.com/somedir/foo/bar-baz/quux/one/two/three/`. It will resolve to the Layout class `Tmpl_Foo_BarBaz_Quux`, if it exists. The leftover portion of the URL is then `one/two/three`.
 
-The result from `getLeftovers()` will yield the "leftover" path fragments after the best matched Layout class is found.
-
 ```
 Array (
     [0] => one
     [1] => two
     [2] => three
+)
+```
+
+If we had a hypothetical class `Tmpl_Foo_BarBaz_Quux_One`, it will take precedence on `Tmpl_Foo_BarBaz_Quux` and the leftover path will be `/two/three`.
+
+```
+Array (
+    [0] => two
+    [1] => three
 )
 ```
 
