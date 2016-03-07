@@ -245,6 +245,7 @@ The bootstrap class file is defined in `.../<project-folder>/public/library/Gloc
 | `sess` | `Geko_App_Session` |
 | `match` | `*Match` |
 | `router` | `*Router` |
+| `router.path` | `Geko_Router_Path` |
 | `router.file` | `*Router_Route_File` |
 | `router.service` | `*Router_Route_Service` |
 | `router.layout` | `*Router_Route_Layout` |
