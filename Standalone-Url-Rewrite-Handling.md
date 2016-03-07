@@ -91,3 +91,17 @@ The result from `getLeftovers()` will yield the "leftover" path fragments after 
 	"leftovers": [ "three", "four", "five" ]
 ...
 ```
+
+## The `Geko_Router_Path` Object
+
+```php
+$oPath = Geko_App::get( 'router.path' );
+
+// or within a Layout or Service class
+$oPath = $this->regGet( 'router.path' );
+
+$oPath->getLeftovers();
+
+``
+
+The use of `$this->getLeftovers()` within a Layout or Service class is simply a convenience method to `$oPath->getLeftovers()`.
