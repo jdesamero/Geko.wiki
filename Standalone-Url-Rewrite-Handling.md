@@ -15,8 +15,10 @@ class Tmpl_Thing extends Gloc_Layout
 		
 		print_r( $this->getLeftovers() );
 		
-		$oRouter = $this->regGet( 'router' );
-		print_r( $oRouter->getPathItems() );
+		$oPath = $this->regGet( 'router.path' );
+		// or: $oPath = Geko_App::get( 'router.path' );
+		
+		print_r( $oPath->getLeftovers() );
 
 	}
 	
@@ -33,13 +35,12 @@ Array
     [2] => baz
 )
 
-Array (
-    [0] => thing
-    [1] => foo
-    [2] => bar
-    [3] => baz
+Array
+(
+    [0] => foo
+    [1] => bar
+    [2] => baz
 )
-
 ```
 
 What if our Layout class is something like `Tmpl_Foo_BarBaz_Quux`?
@@ -56,20 +57,6 @@ Array
     [2] => three
 )
 ```
-
-The result from `$oRouter->getPathItems()` will be all the path fragments right after the application URL (which is basically the value of the constant `GEKO_STANDALONE_URL`).
-
-```
-Array (
-    [0] => foo
-    [1] => bar-baz
-    [2] => quux
-    [3] => one
-    [4] => two
-    [5] => three
-)
-```
-
 
 ## Service Class
 
