@@ -35,7 +35,7 @@ Another field, `is_multiple` indicates if a meta-data field can have multiple it
 
 > **Tip:** The combination of `slug`, `rel_type_id`, and `lang_id` should be unique for each meta key entry.
 
-## `{pfx}meta_key` Table
+**`{pfx}meta_key` Fields:**
 
 | Field Name | Type | Description |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ For an illustration of how this works, see the diagram below:
 
 The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively. This allows for enumerations, categories, tags, and other various taxonomic structures to be assigned to an entity.
 
-## `{pfx}taxonomy` Table
+**`{pfx}taxonomy` Fields:**
 
 | Field Name | Type | Description |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_
 | `lang_id` | Smallint | |
 | `is_system` | Tinyint | |
 
-## `{pfx}taxonomy_item` Table
+**`{pfx}taxonomy_item` Fields:**
 
 | Field Name | Type | Description |
 | --- | --- | --- |
