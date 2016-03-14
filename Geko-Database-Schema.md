@@ -36,7 +36,7 @@ The `{pfx}meta_key` table instantiated in the class `Geko_App_Meta_Key_Manage`.
 | `slug` | Varchar (255) | Unique text identifier for meta key. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
 | `lang_id` | Smallint | Corresponds to a `{pfx}language` id |
-| `is_multiple` | Tintint | Boolean flag that indicates if the meta-data can have multiple instances |
+| `is_multiple` | Tinyint | Boolean flag that indicates if the meta-data can have multiple instances |
 
 
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
