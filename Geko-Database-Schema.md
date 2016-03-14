@@ -2,6 +2,10 @@
 
 The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_Manage`.
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/point_event_listing.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" width="277" /></a> |
+| :---: |
+| __Listing Page__ |
+
 ## `{pfx}entity_rel` Table
 
 The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`.
