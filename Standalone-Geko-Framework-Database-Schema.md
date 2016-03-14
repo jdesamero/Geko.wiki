@@ -56,6 +56,10 @@ For an illustration of how this works, see the diagram below:
 
 The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively. This allows for enumerations, categories, tags, and other various taxonomic structures to be assigned to an entity.
 
+The `{pfx}taxonomy` table defines a taxonomy. As with the `{pfx}meta_key` table, you can assign it to an entity type, via the `rel_type_id`, and a language, via the `lang_id` field.
+
+> **Tip:** The combination of `slug`, `rel_type_id`, and `lang_id` should be unique for each taxonomy.
+
 **`{pfx}taxonomy` Fields:**
 
 | Field Name | Type | Description |
@@ -66,6 +70,8 @@ The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_
 | `rel_type_id` | Smallint | |
 | `lang_id` | Smallint | |
 | `is_system` | Tinyint | |
+
+The `{pfx}taxonomy_item` table defines the items belonging to a taxonomy. The `slug` should be unique for a particular taxonomic grouping (items that have the same `taxonomy_id`), as should the `value`. Items can be organized in a hierarchical structure via the `parent_id` field.
 
 **`{pfx}taxonomy_item` Fields:**
 
