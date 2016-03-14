@@ -7,3 +7,7 @@ Welcome to the **Geko Framework** wiki!
 * [Client-side Reference (Javascript/CSS)](Geko Client-side Reference)
 * [Framework Features](Geko-Framework-Features)
 
+Database Schema
+
+* [Geko Framework](Geko-Database-Schema)
+* [Delpha PM](Delpha-Database-Schema)
