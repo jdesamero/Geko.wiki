@@ -1,3 +1,5 @@
+[Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
+
 ## `{pfx}entity_type` Table
 
 The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_Manage`. The records in the table correspond to other database tables used by `Geko_Entity` classes.
