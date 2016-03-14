@@ -1,0 +1,1 @@
+## `{pfx}entity_type` Table
