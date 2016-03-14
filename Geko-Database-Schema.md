@@ -48,6 +48,13 @@ For an illustration of how this works, see the diagram below:
 
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
 
-The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively.
+The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively. This allows for enumerations, categories, tags, and other various taxonomic structures to be assigned to an entity.
+
+
+For an illustration of how this works, see the diagram below:
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_taxonomy_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_taxonomy_diagram.png" width="277" /></a> |
+| :---: |
+| __`{pfx}taxonomy` and `{pfx}taxonomy_item` Table Example__ |
 
 ## `{pfx}language` Table
