@@ -8,6 +8,13 @@ The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_
 
 The entity type ids are then referenced by a number of other tables.
 
+| Field Name | Type | Description |
+| --- | --- | --- |
+| `id` | Smallint | Primary key |
+| `name` | Longtext | Human-readable name for entity |
+| `slug` | Varchar (255) | Unique text identifier for entity. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
+| `description` | Longtext | Description of entity |
+
 ## `{pfx}entity_rel` Table
 
 The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`.
