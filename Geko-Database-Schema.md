@@ -4,7 +4,7 @@ The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" width="277" /></a> |
 | :---: |
-| __Listing Page__ |
+| __`{pfx}entity_type` Table Example__ |
 
 ## `{pfx}entity_rel` Table
 
