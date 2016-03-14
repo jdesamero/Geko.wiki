@@ -92,6 +92,17 @@ For an illustration of how this works, see the diagram below:
 
 ## `{pfx}language` Table
 
+The `{pfx}language` table instantiated in the class `Geko_App_Langauge_Manage`. The records in this table correspond to languages used in a deployment, allowing for multi-lingual support to an application.
+
+**`{pfx}language` Fields:**
+
+| Field Name | Type | Description |
+| --- | --- | --- |
+| `id` | Smallint | Primary key |
+| `name` | Longtext | |
+| `slug` | Varchar (256) | |
+| `is_default` | Tinyint | |
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" width="277" /></a> |
 | :---: |
 | __`{pfx}language` Table Example__ |
