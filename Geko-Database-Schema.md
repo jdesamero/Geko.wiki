@@ -29,6 +29,18 @@ The `{pfx}meta_key` table instantiated in the class `Geko_App_Meta_Key_Manage`.
 | :---: |
 | __`{pfx}meta_key` Table Example__ |
 
+| Field Name | Type | Description |
+| --- | --- | --- |
+| `id` | Int | Primary key |
+| `label` | Longtext | Human-readable name for meta key |
+| `slug` | Varchar (255) | Unique text identifier for meta key. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
+| `rel_type_id` | Smallint | |
+| `lang_id` | Smallint | |
+| `is_multiple` | Tintint | |
+
+
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
 
 The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively.
+
+## `{pfx}language` Table
