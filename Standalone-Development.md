@@ -55,5 +55,5 @@
 
 ## Database Schema
 
-* [Geko Framework](Geko-Database-Schema)
+* [Geko Framework](Standalone-Geko-Framework-Database-Schema)
 * [Delpha PM](Delpha-Database-Schema)
