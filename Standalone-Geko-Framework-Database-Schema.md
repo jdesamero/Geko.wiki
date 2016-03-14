@@ -91,3 +91,7 @@ For an illustration of how this works, see the diagram below:
 | __`{pfx}taxonomy` and `{pfx}taxonomy_item` Table Example__ |
 
 ## `{pfx}language` Table
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" width="277" /></a> |
+| :---: |
+| __`{pfx}language` Table Example__ |
