@@ -1,12 +1,6 @@
 ## `{pfx}entity_type` Table
 
-The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_Manage`. The records in the table correspond to other database tables used by `Geko_Entity` classes. See the diagram below for an illustration of this.
-
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" width="277" /></a> |
-| :---: |
-| __`{pfx}entity_type` Table Example__ |
-
-The entity type ids are then referenced by a number of other tables.
+The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_Manage`. The records in the table correspond to other database tables used by `Geko_Entity` classes.
 
 | Field Name | Type | Description |
 | --- | --- | --- |
@@ -14,6 +8,14 @@ The entity type ids are then referenced by a number of other tables.
 | `name` | Longtext | Human-readable name for entity |
 | `slug` | Varchar (255) | Unique text identifier for entity. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `description` | Longtext | Description of entity |
+
+For an illustration of how this works, see the diagram below:
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" width="277" /></a> |
+| :---: |
+| __`{pfx}entity_type` Table Example__ |
+
+The entity type ids are then referenced by a number of other tables.
 
 ## `{pfx}entity_rel` Table
 
@@ -23,21 +25,26 @@ The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Ma
 
 ## `{pfx}meta_key` Table
 
-The `{pfx}meta_key` table instantiated in the class `Geko_App_Meta_Key_Manage`.
+The `{pfx}meta_key` table instantiated in the class `Geko_App_Meta_Key_Manage`. This table is used to store metadata keys so that metadata tables can reference the numeric ids, instead of string keys which can be inefficient. The `rel_type_id` field indicates to which table the meta key belongs to. The `lang_id` field specifies the language of the meta key, which can allow for the Geko Framework to implement database level language translations.
 
-| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_meta_key_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_meta_key_diagram.png" width="277" /></a> |
-| :---: |
-| __`{pfx}meta_key` Table Example__ |
+Another field, `is_multiple` indicates if a meta-data field can have multiple items, or otherwise would be a singular value.
+
+> **Tip:** The combination of `slug`, `rel_type_id`, and `lang_id` should be unique for each meta key entry.
 
 | Field Name | Type | Description |
 | --- | --- | --- |
 | `id` | Int | Primary key |
 | `label` | Longtext | Human-readable name for meta key |
-| `slug` | Varchar (255) | Unique text identifier for meta key. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
+| `slug` | Varchar (255) | Text identifier for meta key. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
 | `lang_id` | Smallint | Corresponds to a `{pfx}language` id |
 | `is_multiple` | Tinyint | Boolean flag that indicates if the meta-data can have multiple instances |
 
+For an illustration of how this works, see the diagram below:
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_meta_key_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_meta_key_diagram.png" width="277" /></a> |
+| :---: |
+| __`{pfx}meta_key` Table Example__ |
 
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
 
