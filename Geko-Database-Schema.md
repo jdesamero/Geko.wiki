@@ -1,14 +1,18 @@
 ## `{pfx}entity_type` Table
 
-The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_Manage`.
+The `{pfx}entity_type` table is instantiated in the class `Geko_App_Entity_Type_Manage`. The records in the table correspond to other database tables used by `Geko_Entity` classes. See the diagram below for an illustration of this.
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_type_diagram.png" width="277" /></a> |
 | :---: |
 | __`{pfx}entity_type` Table Example__ |
 
+The entity type ids are then referenced by a number of other tables.
+
 ## `{pfx}entity_rel` Table
 
 The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`.
+
+(Content to come...)
 
 ## `{pfx}meta_key` Table
 
