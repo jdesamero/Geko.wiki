@@ -21,12 +21,6 @@ For an illustration of how this works, see the diagram below:
 
 The entity type ids are then referenced by a number of other tables.
 
-## `{pfx}entity_rel` Table
-
-The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`.
-
-(Content to come...)
-
 ## `{pfx}meta_key` Table
 
 The `{pfx}meta_key` table instantiated in the class `Geko_App_Meta_Key_Manage`. This table is used to store metadata keys so that metadata tables can reference the numeric ids, instead of string keys which can be inefficient. The `rel_type_id` field indicates to which table the meta key belongs to. The `lang_id` field specifies the language of the meta key, which can allow for the Geko Framework to implement database level language translations.
@@ -110,3 +104,26 @@ The records in the `{pfx}language` correspond to the `lang_id` fields of the `{p
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" width="277" /></a> |
 | :---: |
 | __`{pfx}language` Table Example__ |
+
+## `{pfx}role` Table
+
+The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`.
+
+**Fields:**
+
+| Field Name | Type | Description |
+| --- | --- | --- |
+| `id` | Smallint | Primary key |
+| `name` | Longtext | Human-readable name for the role |
+| `slug` | Varchar (255) | Unique text identifier for role. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
+| `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
+
+## `{pfx}entity_rel` Table
+
+The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`.
+
+**Fields:**
+
+| Field Name | Type | Description |
+| --- | --- | --- |
+| `id` | Smallint | Primary key |
