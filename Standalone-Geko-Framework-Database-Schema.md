@@ -101,13 +101,15 @@ The records in the `{pfx}language` correspond to the `lang_id` fields of the `{p
 
 > **Tip:** If the `lang_id` is left as empty, it would typically mean that the record would use the default language (indicated by the `is_default` field).
 
+For an illustration of how this works, see the diagram below:
+
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_languages_diagram.png" width="277" /></a> |
 | :---: |
 | __`{pfx}language` Table Example__ |
 
 ## `{pfx}role` Table
 
-The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`. This table allows you to define roles for certain entity types (such as contacts, companies, etc.) which can then serve as a basis for custom views, permissions, and other functionality.
+The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`. This table allows you to define roles for certain entity types (such as contacts, companies, etc.) which can then serve as a basis for custom views, permissions, and other functionality. Only certain entities, we can call them "roled entities" would have the appropriate roles defined in this table.
 
 **Fields:**
 
@@ -118,7 +120,7 @@ The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`. This tab
 | `slug` | Varchar (255) | Unique text identifier for role. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
 
-Only certain entities, we can call them "roled entities" would have the appropriate roles defined in this table.
+For an illustration of how this works, see the diagram below:
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" width="277" /></a> |
 | :---: |
@@ -136,6 +138,8 @@ The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Ma
 | `entity_rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
 | `subject_rel_id` | Bigint | Corresponds to a unique id to any of the records that are "roled entities" |
 | `subject_role_id` | Smallint | Corresponds to a `{pfx}role` id |
+
+For an illustration of how this works, see the diagram below:
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_rel_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_rel_diagram.png" width="277" /></a> |
 | :---: |
