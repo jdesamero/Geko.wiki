@@ -107,7 +107,7 @@ The records in the `{pfx}language` correspond to the `lang_id` fields of the `{p
 
 ## `{pfx}role` Table
 
-The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`.
+The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`. This table allows you to define roles for certain entity types (such as contacts, companies, etc.) which can then serve as a basis for custom views, permissions, and other functionality.
 
 **Fields:**
 
@@ -117,6 +117,8 @@ The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`.
 | `name` | Longtext | Human-readable name for the role |
 | `slug` | Varchar (255) | Unique text identifier for role. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
+
+Only certain entities, we can call them "roled entities" would have the appropriate roles defined in this table.
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" width="277" /></a> |
 | :---: |
