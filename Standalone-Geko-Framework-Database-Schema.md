@@ -118,6 +118,10 @@ The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`.
 | `slug` | Varchar (255) | Unique text identifier for role. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" width="277" /></a> |
+| :---: |
+| __`{pfx}role` Table Example__ |
+
 ## `{pfx}entity_rel` Table
 
 The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`. The purpose of this table is to create relationships between entities (such as: units, properties, etc.) and "roled entities" (such as: contacts, companies, etc.), and indicate the roled entity's role. As such, since this is a purely relational table, it does not have a primary key.
