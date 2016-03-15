@@ -137,3 +137,6 @@ The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Ma
 | `subject_rel_id` | Bigint | Corresponds to a unique id to any of the records that are "roled entities" |
 | `subject_role_id` | Smallint | Corresponds to a `{pfx}role` id |
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_rel_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_rel_diagram.png" width="277" /></a> |
+| :---: |
+| __`{pfx}role` Table Example__ |
