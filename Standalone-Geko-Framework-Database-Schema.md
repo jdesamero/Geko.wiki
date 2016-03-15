@@ -120,10 +120,14 @@ The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`.
 
 ## `{pfx}entity_rel` Table
 
-The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`.
+The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Manage`. The purpose of this table is to create relationships between entities (such as: units, properties, etc.) and "roled entities" (such as: contacts, companies, etc.), and indicate the roled entity's role. As such, since this is a purely relational table, it does not have a primary key.
 
 **Fields:**
 
 | Field Name | Type | Description |
 | --- | --- | --- |
-| `id` | Smallint | Primary key |
+| `entity_rel_id` | Bigint | Corresponds to a unique id to any of the records in the tables registered in `{pfx}entity_type` |
+| `entity_rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
+| `subject_rel_id` | Bigint | Corresponds to a unique id to any of the records that are "roled entities" |
+| `subject_role_id` | Smallint | Corresponds to a `{pfx}role` id |
+
