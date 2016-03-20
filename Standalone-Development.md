@@ -32,7 +32,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.1. [Define Entity Meta Related Classes](Standalone-Define-Entity-Meta-Related-Classes)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.2. [Create Linkages to the Main Entity](Standalone-Create-Linkages-to-the-Main-Entity)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6.3. [Confirm Metadata is Being Saved](Standalone-Confirm-Metadata-is-Being-Saved)<br />
-&nbsp;&nbsp;&nbsp; 7. [Working with Taxonomies](Standalone-Working-with-Taxonomies) **(WORK IN PROGRESS)**<br />
+&nbsp;&nbsp;&nbsp; 7. [Working with Taxonomies](Standalone-Working-with-Taxonomies)<br />
 
 
 ## Basics
