@@ -1,6 +1,25 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
-(Content to come...)
+## Sample Taxonomy and Taxonomy Item Data
+
+Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions.
+
+| `id` | `label` | `slug` | `rel_type_id` | `lang_id` | `is_system` |
+| --- |  --- |  --- |  --- |  --- |  --- |
+| `1` |  `Fruits` | `fruit` | `13` | `NULL` | `NULL` |
+| `2` |  `Vegetables` | `vegetable` | `13` | `NULL` | `NULL` |
+
+| `id` | `taxonomy_id` | `label` | `slug` | `value` | `parent_id` |
+| --- |  --- |  --- |  --- |  --- |  --- |
+| `1` | `1` |  `Apple` | `apple` | `101` | `NULL` |
+| `2` | `1` |  `Blood Orange` | `blood_orange` | `102` | `NULL` |
+| `3` | `1` |  `Cherry` | `cherry` | `103` | `NULL` |
+| `4` | `2` |  `Cabbage` | `cabbage` | `101` | `NULL` |
+| `5` | `2` |  `Spinach` | `spinach` | `102` | `NULL` |
+| `6` | `2` |  `Asparagus` | `asparagus` | `103` | `NULL` |
+| `4` | `2` |  `Broccoli` | `broccoli` | `104` | `NULL` |
+
+
 
 
 <table><tr><td>
