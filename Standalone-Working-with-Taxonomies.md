@@ -97,6 +97,22 @@ $aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
 </select>
 ```
 
+## Using `get*From*()` Overloaded Methods
+
+We can also make use of the [ `get*From*()` methods](Class-Reference-Query-Object-Methods#getfrom-methods) to convert certain values. For instance, we may have the `slug` of a taxonomy item, and we may want to get it's equivalent `value` or `id`, we can do the following:
+
+```php
+<?php
+
+$aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
+
+echo $aVegs->getValueFromSlug( 'spinach' );		// 102
+echo $aVegs->getIdFromSlug( 'spinach' );			// 5
+
+echo $aVegs->getSlugFromValue( 102 );		// "spinach"
+echo $aVegs->getSlugFromId( 5 );			// "spinach"
+
+```
 
 <table><tr><td>
 <b>Previous Topic:</b> [[6.3. Confirm Metadata is Being Saved|Standalone-Confirm-Metadata-is-Being-Saved]]
