@@ -51,7 +51,7 @@ class Tmpl_Thing extends Gloc_Layout
 		
 		$aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );		// use taxonomy slug
 
-		// $aVegs is an instance of Geko_App_Taxonomy_Item, which has
+		// $aVegs is an instance of Geko_App_Taxonomy_Item_Query, which has
 		// taxonomy items with id 4 to 6
 
 		$aVegs2 = Geko_App_Taxonomy::getItems( 2 );					// use taxonomy id
@@ -61,6 +61,27 @@ class Tmpl_Thing extends Gloc_Layout
 
 }
 
+```
+
+## Iterate Taxonomy Items
+
+The `Geko_App_Taxonomy_Item_Query` class is a sub-class of [`Geko_Entity_Query`](Standalone-Define-a-Query-Class). As such, we can iterate it just like a regular array to generate the necessary markup.
+
+```php
+<?php
+...
+
+$aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
+
+?>
+<select>
+<?php foreach( $aVegs as $oVeg ): ?>
+
+<?php endforeach; ?>
+</select>
+<?php
+
+...
 ```
 
 <table><tr><td>
