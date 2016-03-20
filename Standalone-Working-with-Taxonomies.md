@@ -74,15 +74,29 @@ The `Geko_App_Taxonomy_Item_Query` class is a sub-class of [`Geko_Entity_Query`]
 $aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
 
 ?>
-<select>
-<?php foreach( $aVegs as $oVeg ): ?>
-
-<?php endforeach; ?>
+<select id="vegetables">
+	<option value="">- Select a Vegetable -</option>
+	<?php foreach( $aVegs as $oVeg ): ?>
+		<option value="<?php $oVeg->echoValue(); ?>"><?php $oVeg->echoLabel(); ?></option>
+	<?php endforeach; ?>
 </select>
 <?php
 
 ...
 ```
+
+**Result:**
+
+```html
+<select id="vegetables">
+	<option value="">- Select a Vegetable -</option>
+	<option value="101">Cabbage</option>
+	<option value="102">Spinach</option>
+	<option value="103">Asparagus</option>
+	<option value="104">Broccoli</option>
+</select>
+```
+
 
 <table><tr><td>
 <b>Previous Topic:</b> [[6.3. Confirm Metadata is Being Saved|Standalone-Confirm-Metadata-is-Being-Saved]]
