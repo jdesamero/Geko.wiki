@@ -106,11 +106,11 @@ We can also make use of the [ `get*From*()` methods](Class-Reference-Query-Objec
 
 $aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
 
-echo $aVegs->getValueFromSlug( 'spinach' );		// 102
+echo $aVegs->getValueFromSlug( 'spinach' );			// 102
 echo $aVegs->getIdFromSlug( 'spinach' );			// 5
 
-echo $aVegs->getSlugFromValue( 102 );		// "spinach"
-echo $aVegs->getSlugFromId( 5 );			// "spinach"
+echo $aVegs->getSlugFromValue( 102 );				// "spinach"
+echo $aVegs->getSlugFromId( 5 );					// "spinach"
 
 ```
 
