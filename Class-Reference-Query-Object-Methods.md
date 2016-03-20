@@ -171,7 +171,31 @@ $sComplexImploded = $aThings->implode( array( '<span class="##ThingType##">##Lab
 
 ### `get*From*()` Methods
 
-(Content to come...)
+The `get*From*()` [overloaded methods](Geko-Framework-Features#method-overloading) allow us to convert a field value from a result set to some other equivalent value. This typically involves working with result sets that have both unique numerical ids and unique string keys such as slugs. The `get*From*()` method takes the form of `get[FieldResult]From[FieldToConvert]` and the argument provided is the argument that needs to be converted.
+
+**Example:**
+
+```php
+<?php
+
+$aThings = new Gloc_Thing_Query();
+
+$iId = intval( $aThings->getIdFromName( 'beef_jerky' ) );
+$sName = $aThings->getNameFromId( 2 )
+
+```
+
+**Result:**
+
+```
+// value of $iId
+2
+
+// value of $sName
+beef_jerky
+
+```
+
 
 ## Hook Methods
 
