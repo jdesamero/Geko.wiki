@@ -169,6 +169,10 @@ $sComplexImploded = $aThings->implode( array( '<span class="##ThingType##">##Lab
 
 ```
 
+### `get*From*()` Methods
+
+(Content to come...)
+
 ## Hook Methods
 
 There are a number of hook methods we can implement in the concrete class to allow us to add our own custom functionality.
