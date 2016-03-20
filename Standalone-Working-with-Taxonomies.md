@@ -28,7 +28,7 @@ Before we begin, let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_
 | `4` | `2` |  `Cabbage` | `cabbage` | `101` | `NULL` |
 | `5` | `2` |  `Spinach` | `spinach` | `102` | `NULL` |
 | `6` | `2` |  `Asparagus` | `asparagus` | `103` | `NULL` |
-| `4` | `2` |  `Broccoli` | `broccoli` | `104` | `NULL` |
+| `7` | `2` |  `Broccoli` | `broccoli` | `104` | `NULL` |
 
 **Sample `{pfx}entity_type` Table Data:**
 
@@ -52,7 +52,7 @@ class Tmpl_Thing extends Gloc_Layout
 		$aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );		// use taxonomy slug
 
 		// $aVegs is an instance of Geko_App_Taxonomy_Item_Query, which has
-		// taxonomy items with id 4 to 6
+		// taxonomy items with id 4 to 7
 
 		$aVegs2 = Geko_App_Taxonomy::getItems( 2 );					// use taxonomy id
 		
@@ -95,6 +95,41 @@ $aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
 	<option value="103">Asparagus</option>
 	<option value="104">Broccoli</option>
 </select>
+```
+
+## Create Hashes Using the `gather()` Method
+
+```php
+<?php
+...
+
+$aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
+
+$aValueLabel = $aVegs->gather( array( '##Value##' => '##Label##' ) );
+$aSlugId = $aVegs->gather( array( '##Slug##' => '##Id##' ) );
+
+```
+
+**Result:**
+
+```html
+
+// value of $aValueLabel
+Array (
+	[101] => Cabbage
+	[102] => Spinach
+	[103] => Asparagus
+	[104] => Broccoli
+)
+
+// value of $aSlugId
+Array (
+	[cabbage] => 4
+	[spinach] => 5
+	[asparagus] => 6
+	[broccoli] => 7
+)
+
 ```
 
 ## Converting Field Values Using `get*From*()` Methods
