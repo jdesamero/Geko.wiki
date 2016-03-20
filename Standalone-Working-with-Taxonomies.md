@@ -99,6 +99,8 @@ $aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
 
 ## Create Hashes Using the `gather()` Method
 
+You can easily create key/value pair hashes out of the taxonomy items using the [`gather()` method](Class-Reference-Query-Object-Methods#gather-method).
+
 ```php
 <?php
 ...
