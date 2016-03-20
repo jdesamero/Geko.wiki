@@ -4,14 +4,14 @@
 
 Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions.
 
-**Sample `{pfx}taxonomy` Data:**
+**Sample `{pfx}taxonomy` Table Data:**
 
 | `id` | `label` | `slug` | `rel_type_id` | `lang_id` | `is_system` |
 | --- |  --- |  --- |  --- |  --- |  --- |
 | `1` |  `Fruits` | `fruit` | `13` | `NULL` | `NULL` |
 | `2` |  `Vegetables` | `vegetable` | `13` | `NULL` | `NULL` |
 
-**Sample `{pfx}taxonomy_item` Data:**
+**Sample `{pfx}taxonomy_item` Table Data:**
 
 | `id` | `taxonomy_id` | `label` | `slug` | `value` | `parent_id` |
 | --- |  --- |  --- |  --- |  --- |  --- |
@@ -23,7 +23,12 @@ Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database ta
 | `6` | `2` |  `Asparagus` | `asparagus` | `103` | `NULL` |
 | `4` | `2` |  `Broccoli` | `broccoli` | `104` | `NULL` |
 
+**Sample `{pfx}entity_type` Table Data:**
 
+| `id` | `name` | `slug` | `description` |
+| --- |  --- |  --- |  --- |
+| ... | ... | ... | ... |
+| `13` | `Thing` | `thing` | `NULL` |
 
 
 <table><tr><td>
