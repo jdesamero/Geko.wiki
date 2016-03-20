@@ -1,8 +1,15 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development)
 
+## Introduction
+
+The Geko Framework provides taxonomy functionality that allows you to define relationships such enumerations, categories, tags, etc. in a standardized manner, rather than creating a bunch of ad-hoc classes (and hence database tables) that can pollute your database. There are two classes that handle this:
+
+1. `Geko_App_Taxonomy` which defines the taxonomy
+2. `Geko_App_Taxonomy_Item` which defines the items that belong to the taxonomy
+
 ## Sample Taxonomy and Taxonomy Item Data
 
-Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions. For more information about the table schema, please see the [database schema documentation](Standalone-Geko-Framework-Database-Schema#pfxtaxonomy-and-pfxtaxonomy_item-table).
+Before we begin, let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions. For more information about the table schema, please see the [database schema documentation](Standalone-Geko-Framework-Database-Schema#pfxtaxonomy-and-pfxtaxonomy_item-table).
 
 **Sample `{pfx}taxonomy` Table Data:**
 
@@ -30,6 +37,33 @@ Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database ta
 | ... | ... | ... | ... |
 | `13` | `Thing` | `thing` | `NULL` |
 
+## Get a Taxonomy's Items
+
+Instead of manually querying for taxonomy items (e.g. `new Geko_App_Taxonomy_Query( array( 'taxonomy_id' => ... ) )`), we can use the `Geko_App_Taxonomy::getItems()` static method. We can provide either the `slug` or `id` of the taxonomy we want to retrieve. All taxonomy items are cached, so repeated calls to the `getItems()` method should have no additional performance penalties.
+
+```php
+<?php
+
+<?php
+
+class Tmpl_Thing extends Gloc_Layout
+{
+
+	public function echoContent() {
+		
+		$aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );		// use taxonomy slug
+
+		// $aVegs is an instance of Geko_App_Taxonomy_Item, which has
+		// taxonomy items with id 4 to 6
+
+		$aVegs2 = Geko_App_Taxonomy::getItems( 2 );			// use taxonomy id
+		
+		// so $aVegs === $aVegs2
+	}
+
+}
+
+```
 
 <table><tr><td>
 <b>Previous Topic:</b> [[6.3. Confirm Metadata is Being Saved|Standalone-Confirm-Metadata-is-Being-Saved]]
