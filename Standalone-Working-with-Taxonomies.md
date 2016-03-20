@@ -56,7 +56,7 @@ class Tmpl_Thing extends Gloc_Layout
 		// $aVegs is an instance of Geko_App_Taxonomy_Item, which has
 		// taxonomy items with id 4 to 6
 
-		$aVegs2 = Geko_App_Taxonomy::getItems( 2 );				// use taxonomy id
+		$aVegs2 = Geko_App_Taxonomy::getItems( 2 );					// use taxonomy id
 		
 		// so $aVegs === $aVegs2
 	}
