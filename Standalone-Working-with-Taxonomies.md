@@ -44,8 +44,6 @@ Instead of manually querying for taxonomy items (e.g. `new Geko_App_Taxonomy_Que
 ```php
 <?php
 
-<?php
-
 class Tmpl_Thing extends Gloc_Layout
 {
 
