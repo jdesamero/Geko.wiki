@@ -99,7 +99,7 @@ $aVegs = Geko_App_Taxonomy::getItems( 'vegetable' );
 
 ## Converting Field Values Using `get*From*()` Methods
 
-We can also make use of the [ `get*From*()` methods](Class-Reference-Query-Object-Methods#getfrom-methods) to convert certain unique item values to some other equivalent value (e.g. numerical index to string key). For instance, we may have the `slug` of a taxonomy item, and we may want to get it's equivalent `value` or `id`, we can do the following:
+We can also make use of the [ `get*From*()` methods](Class-Reference-Query-Object-Methods#getfrom-methods) to convert certain unique item values to some other equivalent value (e.g. numerical index to string key and vice-versa). For instance, we may have the `slug` of a taxonomy item, and we may want to get it's equivalent `value` or `id`, we can do the following:
 
 ```php
 <?php
