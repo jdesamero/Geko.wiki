@@ -70,11 +70,11 @@ Array (
 
 ### `gather()` Method
 
-The `gather()` method is a concrete method that takes a string argument that can contain [placeholders](Geko-Framework-Features#placeholders). The placeholders in the string are evaluated an the results are gathered into an array.
+The `gather()` method is a concrete method that can take string argument that contains [placeholders](Geko-Framework-Features#placeholders). The placeholders in the string are evaluated an the results are gathered into an array.
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$sOutputFormat` | String (required) | A string containing valid placeholders. | `##Id##: ##Name## (##TypeThing##)` |
+| `$sOutputFormat` | String | A string containing valid placeholders. | `##Id##: ##Name## (##TypeThing##)` |
 
 **Example:**
 
@@ -96,6 +96,35 @@ Array (
     [1] => 2: beef_jerky (meat)
     [2] => 3: cinnamon_rolls (pastry)
     [3] => 4: banana (fruit)
+)
+```
+
+You can also provide as an argument, an associative array with one member. The key is a string with placeholders, which will be used as the key in the gathered array. The value is also string with placeholders which in turn is used as the value. This essentially allows us to easily create a key/value pair hash out of a result set.
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$aKeyValueFormat` | Array | An associative array with a single key/value pair member. | `array( '##Name##' => '##Id##' )` |
+
+**Example:**
+
+```php
+<?php
+
+$aThings = new Gloc_Thing_Query();
+
+// This does the same thing as above
+$aData = $aItemTypes->gather( array( '##Name##' => '##Id##' ) );
+
+```
+**Result:**
+
+```
+// value of $aData
+Array (
+    [apple] => 1
+    [beef_jerky] => 2
+    [cinnamon_rolls] => 3
+    [banana] => 4
 )
 ```
 
