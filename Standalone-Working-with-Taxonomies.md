@@ -2,7 +2,7 @@
 
 ## Sample Taxonomy and Taxonomy Item Data
 
-Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions.
+Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions. For more information about the table schema, please see the (database schema documentation)[https://github.com/jdesamero/Geko/wiki/Standalone-Geko-Framework-Database-Schema#pfxtaxonomy-and-pfxtaxonomy_item-table].
 
 **Sample `{pfx}taxonomy` Table Data:**
 
