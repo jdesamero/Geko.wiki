@@ -4,10 +4,14 @@
 
 Let's manually populate the `{pfx}taxonomy` and `{pfx}taxonomy_item` database tables with some dummy values before proceeding with the next series of actions.
 
+**Sample `{pfx}taxonomy` Data:**
+
 | `id` | `label` | `slug` | `rel_type_id` | `lang_id` | `is_system` |
 | --- |  --- |  --- |  --- |  --- |  --- |
 | `1` |  `Fruits` | `fruit` | `13` | `NULL` | `NULL` |
 | `2` |  `Vegetables` | `vegetable` | `13` | `NULL` | `NULL` |
+
+**Sample `{pfx}taxonomy_item` Data:**
 
 | `id` | `taxonomy_id` | `label` | `slug` | `value` | `parent_id` |
 | --- |  --- |  --- |  --- |  --- |  --- |
