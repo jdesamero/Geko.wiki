@@ -2,7 +2,7 @@
 
 ## Add Dummy Data
 
-> **Important:** Please manually populate the database table with some dummy values before proceeding with the next series of actions.
+> **Important:** Please manually populate the `{pfx}thing` database table with some dummy values before proceeding with the next series of actions.
 
 | `id` | `name` | `label` | `description` | `thing_type` | `date_created` | `date_modified` |
 | --- |  --- |  --- |  --- |  --- |  --- | --- |
