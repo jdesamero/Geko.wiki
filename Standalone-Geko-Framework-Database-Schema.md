@@ -107,9 +107,9 @@ For an illustration of how this works, see the diagram below:
 | :---: |
 | __`{pfx}language` Table Example__ |
 
-## `{pfx}role` Table
+## `{pfx}entity_role` Table
 
-The `{pfx}role` table instantiated in the class `Geko_App_Role_Manage`. This table allows you to define roles for certain entity types (such as contacts, companies, etc.) which can then serve as a basis for custom views, permissions, and other functionality. Only certain entities, we can call them "roled entities" would have the appropriate roles defined in this table.
+The `{pfx}entity_role` table instantiated in the class `Geko_App_Entity_Role_Manage`. This table allows you to define roles for certain entity types (such as contacts, companies, etc.) which can then serve as a basis for custom views, permissions, and other functionality. Only certain entities, we can call them "roled entities" would have the appropriate roles defined in this table.
 
 **Fields:**
 
@@ -124,7 +124,7 @@ For an illustration of how this works, see the diagram below:
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_role_diagram.png" width="277" /></a> |
 | :---: |
-| __`{pfx}role` Table Example__ |
+| __`{pfx}entity_role` Table Example__ |
 
 ## `{pfx}entity_rel` Table
 
@@ -137,7 +137,7 @@ The `{pfx}entity_rel` table is instantiated in the class `Geko_App_Entity_Rel_Ma
 | `entity_rel_id` | Bigint | Corresponds to a unique id to any of the records in the tables registered in `{pfx}entity_type` |
 | `entity_rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
 | `subject_rel_id` | Bigint | Corresponds to a unique id to any of the records that are "roled entities" |
-| `subject_role_id` | Smallint | Corresponds to a `{pfx}role` id |
+| `subject_role_id` | Smallint | Corresponds to a `{pfx}entity_role` id |
 
 For an illustration of how this works, see the diagram below:
 
