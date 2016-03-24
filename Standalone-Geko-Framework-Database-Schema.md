@@ -46,6 +46,21 @@ For an illustration of how this works, see the diagram below:
 | :---: |
 | __`{pfx}meta_key` Table Example__ |
 
+## Meta-data Tables
+
+Meta-data tables essentially follows the same structure. Say you have a hypothetical entity table `{pfx}thing`, it's corresponding meta-data table would be `{pfx}thing_meta`.
+
+**`{pfx}thing_meta` Fields:**
+
+| Field Name | Type | Description |
+| --- | --- | --- |
+| `id` | Bigint | Primary key |
+| `thing_id` | Bigint | |
+| `meta_key_id` | Int | |
+| `value` | Longtext | |
+| `sub_key` | Longtext | |
+| `sub_key_order` | Int | |
+
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
 
 The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively. This allows for enumerations, categories, tags, and other various taxonomic structures to be assigned to an entity.
