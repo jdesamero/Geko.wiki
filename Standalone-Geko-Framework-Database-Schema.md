@@ -96,7 +96,7 @@ The `{pfx}language` table instantiated in the class `Geko_App_Langauge_Manage`. 
 | `slug` | Varchar (255) | Text identifier for taxonomy. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `is_default` | Tinyint | Boolean flag that indicates if the language is the default language. Only one language should have this flag set. |
 
-The records in the `{pfx}language` correspond to the `lang_id` fields of the `{pfx}meta_key` and `{pfx}taxonomy` tables, and may be utilized by other tables.
+The records in the `{pfx}language` correspond to the `lang_id` field of the `{pfx}meta_key` table, and may be utilized by other tables.
 
 > **Tip:** If the `lang_id` is left as empty, it would typically mean that the record would use the default language (indicated by the `is_default` field).
 
