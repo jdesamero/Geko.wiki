@@ -22,7 +22,6 @@ The Meta Manage class defines a table to store meta-data information which is al
 class Gloc_Thing_Meta_Manage extends Geko_App_Entity_Manage
 {
 	
-	
 	protected $_sEntityIdVarName = 'id';
 	
 	
