@@ -61,6 +61,8 @@ Meta-data tables essentially follows the same structure. Say you have a hypothet
 | `sub_key` | Longtext | |
 | `sub_key_order` | Int | |
 
+> **Important:** The `thing_id` field in the above example is contextual to the `{pfx}thing` table and will be different for other tables. So, for something like the `{pfx}taxonomy` table, this field would be `{pfx}taxonomy_id`.
+
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
 
 The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively. This allows for enumerations, categories, tags, and other various taxonomic structures to be assigned to an entity.
