@@ -52,7 +52,7 @@ The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_
 
 The `{pfx}taxonomy` table defines a taxonomy. As with the `{pfx}meta_key` table, you can assign it to an entity type, via the `rel_type_id`, and a language, via the `lang_id` field.
 
-> **Tip:** The combination of `slug`, `rel_type_id`, and `lang_id` should be unique for each taxonomy.
+> **Tip:** The combination of `slug` and `rel_type_id` should be unique for each taxonomy.
 
 **`{pfx}taxonomy` Fields:**
 
@@ -62,7 +62,6 @@ The `{pfx}taxonomy` table defines a taxonomy. As with the `{pfx}meta_key` table,
 | `label` | Longtext | Human-readable label for entity |
 | `slug` | Varchar (255) | Text identifier for taxonomy. Must only contain lowercase letters (`a-z`), possibly numbers (`0-9`), or underscores (`_`). |
 | `rel_type_id` | Smallint | Corresponds to a `{pfx}entity_type` id |
-| `lang_id` | Smallint | Corresponds to a `{pfx}language` id |
 | `is_system` | Tinyint | Boolean flag that indicates if taxonomy is system level, which means it's used by the Geko Framework and should not be modified |
 
 The `{pfx}taxonomy_item` table defines the items belonging to a taxonomy. The `slug` should be unique for a particular taxonomic grouping (items that have the same `taxonomy_id`), as should the `value`. Items can be organized in a hierarchical structure via the `parent_id` field.
