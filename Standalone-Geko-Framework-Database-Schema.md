@@ -50,12 +50,12 @@ For an illustration of how this works, see the diagram below:
 
 Meta-data tables essentially follows the same structure. Say you have a hypothetical entity table `{pfx}thing`, it's corresponding meta-data table would be `{pfx}thing_meta`.
 
-**`{pfx}thing_meta` Fields:**
+**(Hypothetical) `{pfx}thing_meta` Fields:**
 
 | Field Name | Type | Description |
 | --- | --- | --- |
 | `id` | Bigint | Primary key |
-| `thing_id` | Bigint | |
+| `thing_id` | Bigint | This is a foreign key to the primary key field of the hypothetical `{pfx}thing` table. |
 | `meta_key_id` | Int | |
 | `value` | Longtext | |
 | `sub_key` | Longtext | |
