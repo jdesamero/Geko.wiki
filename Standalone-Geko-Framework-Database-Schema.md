@@ -143,4 +143,4 @@ For an illustration of how this works, see the diagram below:
 
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/table_entity_rel_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_entity_rel_diagram.png" width="277" /></a> |
 | :---: |
-| __`{pfx}role` Table Example__ |
+| __`{pfx}entity_rel` Table Example__ |
