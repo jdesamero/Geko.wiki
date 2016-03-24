@@ -63,6 +63,12 @@ Meta-data tables essentially follows the same structure. Say you have a hypothet
 
 > **Important:** The `thing_id` field in the above example is contextual to the `{pfx}thing` table and will be different for other tables. So, for something like the `{pfx}taxonomy` table, this field would be `{pfx}taxonomy_id`.
 
+For an illustration of how this works, see the diagram below:
+
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/table_metadata_handling_diagram.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/table_metadata_handling_diagram.png" width="277" /></a> |
+| :---: |
+| __Meta-data Table Example__ |
+
 ## `{pfx}taxonomy` and `{pfx}taxonomy_item` Table
 
 The `{pfx}taxonomy` and `{pfx}taxonomy_item` tables are referenced in the `Geko_App_Taxonomy_Manage` and `Geko_App_Taxonomy_Item_Manage` classes respectively. This allows for enumerations, categories, tags, and other various taxonomic structures to be assigned to an entity.
