@@ -13,6 +13,8 @@ So, go ahead and create the necessary files. We'll go in the same order as we di
 
 ## Define the Meta Manage Class
 
+The Meta Manage class defines a table to store meta-data information which is always in a [standard format](Standalone-Geko-Framework-Database-Schema#meta-data-tables) (same set of fields).
+
 ```php
 <?php
 
@@ -51,9 +53,6 @@ class Gloc_Thing_Meta_Manage extends Geko_App_Entity_Manage
 		return $this;
 		
 	}
-	
-	
-	
 	
 }
 ```
