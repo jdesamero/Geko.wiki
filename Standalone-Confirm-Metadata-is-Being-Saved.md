@@ -1,5 +1,9 @@
 [Main](/jdesamero/Geko/wiki) → [Standalone Development](Standalone-Development) → [Metadata Handling](Standalone-Metadata-Handling)
 
+Now that we've done all that work, we should now be able to save arbitrary meta-data for our entity (using `set*()` and `save()` methods).
+
+> **Tip:** The data should be saved to the [meta-data table](Standalone-Geko-Framework-Database-Schema#meta-data-tables) of the entity.
+
 ```php
 <?php
 
@@ -19,6 +23,8 @@ class Tmpl_Thing extends Gloc_Layout
 	
 }
 ```
+
+Okay, so run the script above once. Next, we comment the code that saves the data. We then call the appropriate `get*()` method to confirm that we're able to retrieve the saved meta-data.
 
 ```php
 <?php
