@@ -45,6 +45,9 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 
 ## `Geko_App_Meta_Plugin_Entity` Plugin Class
 
+* `constructEnd( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
+* `getRawMeta( ... )`
+
 ```php
 <?php
 
@@ -69,6 +72,9 @@ class Gloc_Thing extends Geko_App_Entity
 ```
 
 ## `Geko_App_Meta_Plugin_Record` Plugin Class
+
+* `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
+* `beforeDelete( ... )`
 
 ```php
 <?php
