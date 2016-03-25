@@ -10,14 +10,9 @@ After defining the Meta classes in the [previous section](Standalone-Define-Enti
 
 > **Tip:** We can, for the most part, utilize the classes above directly without the need to sub-class.
 
-## `Geko_App_Meta_Plugin_Query` Plugin Class
+## Add Query Plugin Class
 
-The `Geko_App_Meta_Plugin_Query` class implements a number of hook methods that queries the necessary meta-data records in conjunction with the main entity query.
-
-* `setupEntityQuery( ... )`
-* `setRawEntities( ... )` - Retrieves all metadata that corresponds to an **entire** query. This is pretty key as we only do one query for an entire result set, rather than for each record, which would be super inefficient.
-
-In our Query class, we call `addPlugin( ... )` in the `init()` method declaration. We need to supply the `entity_key` for the meta-data table which will allow for the correct records to be retrieved.
+In our Query class, we call `addPlugin( ... )` in the `init()` method declaration. We supply name of the plugin class [`Geko_App_Meta_Plugin_Query`](Class-Reference-Standalone-Entity-Metadata-System#geko_app_meta_plugin_query-class) as the first argument. For the second argument, we supply an associative array with an `entity_key` parameter, which will allow for the correct records to be retrieved from the meta-data table.
 
 ```php
 <?php
