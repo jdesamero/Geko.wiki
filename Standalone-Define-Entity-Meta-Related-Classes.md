@@ -131,6 +131,8 @@ class Gloc_Thing_Meta_Record extends Geko_App_Meta_Delegate_Record
 }
 ```
 
+> **Tip:** The `Geko_App_Meta_Delegate_Record` class is a sub-class of `Geko_Entity_Record`, which has specific functionality for committing changes to the meta-data to the database.
+
 <table><tr><td>
 <b>Previous Topic:</b> [[6. Metadata Handling|Standalone-Metadata-Handling]]
 </td><td>
