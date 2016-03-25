@@ -16,11 +16,11 @@ The `Geko_Entity_Plugin` class...
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
 | `$oEntity` | `Geko_Entity` | | |
-| `$oRawEntity` | Array | Associative array | |
-| `$oQuery` | Array | Associative array | |
+| `$oRawEntity` | `StdClass` | | |
+| `$oQuery` | `Geko_Entity` | | |
 | `$aData` | Array | Associative array | |
 | `$aQueryParams` | Array | Associative array | |
-| `$oPrimaryTable` | Array | Associative array | |
+| `$oPrimaryTable` | `Geko_Sql_Table` | | |
 
 ## `getEntityPropertyValue()` Method
 
