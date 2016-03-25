@@ -10,8 +10,8 @@ A number of [plugin classes](Geko-Framework-Features#plugin-classes) acts as hel
 
 The `Geko_App_Meta_Plugin_Query` class (sub-class of [`Geko_Entity_Query_Plugin`](Class-Reference-Entity-Query-Plugin)) implements a number of hook methods that queries the necessary meta-data records in conjunction with the main entity query.
 
-* `setupEntityQuery( ... )` - The entity key is passed to the Main Query object
-* `setRawEntities( ... )` - Retrieves all metadata that corresponds to an **entire** query. This is pretty key as we only do one query for an entire result set, rather than for each record, which would be super inefficient.
+* [`setupEntityQuery( ... )`](Class-Reference-Entity-Query-Plugin#setupentityquery-method) - The entity key is passed to the Main Query object
+* [`setRawEntities( ... )`](Class-Reference-Entity-Query-Plugin#setrawentities-method) - Retrieves all metadata that corresponds to an **entire** query. This is pretty key as we only do one query for an entire result set, rather than for each record, which would be super inefficient.
 
 ## `Geko_App_Meta_Plugin_Entity` Class
 
