@@ -40,9 +40,17 @@ $oThing
 /* */
 
 $oThing->echoMessage();
-// result should be "I am a tasty banana!"
+
+// we can also do 
+// $sMsg = $oThing->getMessage();
 
 ...
+```
+
+**Result:**
+
+```
+I am a tasty banana!
 ```
 
 <table><tr><td>
