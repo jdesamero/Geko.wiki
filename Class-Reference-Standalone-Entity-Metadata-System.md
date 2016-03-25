@@ -1,10 +1,8 @@
 [Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference)
 
-[Meta-data Table Schema](Standalone-Geko-Framework-Database-Schema#meta-data-tables)
+## Theory of Operation
 
-* `Geko_App_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
-* `Geko_App_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
-* `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
+Meta-data handling on the Geko Framework is accomplished by defining related classes ([Entity/Query](Class-Reference-Entity-and-Query#standalone-deployment)/Manage/Record) for meta-data entities.
 
 ## `Geko_App_Meta_Plugin_Query` Plugin Class
 
@@ -28,3 +26,11 @@ The `Geko_App_Meta_Plugin_Record` class implements a number of hook methods that
 
 * `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
 * `beforeDelete( ... )`
+
+## Foo Bar Baz
+
+[Meta-data Table Schema](Standalone-Geko-Framework-Database-Schema#meta-data-tables)
+
+* `Geko_App_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
+* `Geko_App_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
+* `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
