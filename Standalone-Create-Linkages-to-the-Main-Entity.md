@@ -11,7 +11,7 @@ The Meta Entity (`Gloc_Thing_Meta`) is bound to the the Main Entity (`Gloc_Thing
 	* `constructEnd( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
 	* `getRawMeta( ... )`
 * `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
-	* `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entities keys.
+	* `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
 	* `beforeDelete( ... )`
 
 **TO DO:** What is a [plugin class](Geko-Framework-Features#plugin-classes)? What is `Geko_App_Meta_Plugin_Entity`, `Geko_App_Meta_Plugin_Query`, and `Geko_App_Meta_Plugin_Record`
