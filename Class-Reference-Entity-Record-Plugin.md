@@ -1,4 +1,4 @@
-[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference) → [Entity Record Plugin Class](Class-Reference-Entity-Record-Plugin)
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference) → [Entity Record Class](Class-Reference-Entity-Record)
 
 ## Theory of Operation
 
