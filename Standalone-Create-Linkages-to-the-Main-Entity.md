@@ -4,9 +4,9 @@
 
 After defining the Meta classes in the [previous section](Standalone-Define-Entity-Meta-Related-Classes), we now need to make slight modifications to the Main Entity classes so that the meta-data handling functionality can be delegated automatically. For this, we need to be aware of a few meta data [plugin classes](Geko-Framework-Features#plugin-classes):
 
-* `Geko_App_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
-* `Geko_App_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
-* `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
+* [`Geko_App_Meta_Plugin_Query`](Class-Reference-Standalone-Entity-Metadata-System#geko_app_meta_plugin_query-class) (extends [`Geko_Entity_Query_Plugin`](Class-Reference-Entity-Query-Plugin))
+* [`Geko_App_Meta_Plugin_Entity`](Class-Reference-Standalone-Entity-Metadata-System#geko_app_meta_plugin_entity-class) (extends [`Geko_Entity_Plugin`](Class-Reference-Entity-Plugin))
+* [`Geko_App_Meta_Plugin_Record`](Class-Reference-Standalone-Entity-Metadata-System#geko_app_meta_plugin_record-class) (extends [`Geko_Entity_Record_Plugin`](Class-Reference-Entity-Record-Plugin))
 
 > **Tip:** We can, for the most part, utilize the classes above directly without the need to sub-class.
 
