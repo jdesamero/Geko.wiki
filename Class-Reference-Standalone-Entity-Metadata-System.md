@@ -2,7 +2,7 @@
 
 ## Theory of Operation
 
-Meta-data handling on the Geko Framework is accomplished by defining related classes ([Entity/Query](Class-Reference-Entity-and-Query#standalone-deployment)/Manage/Record) for meta-data entities.
+Meta-data handling on the Geko Framework is accomplished by defining related classes ([Entity/Query](Class-Reference-Entity-and-Query#standalone-deployment)/[Manage](Class-Reference-Standalone-Management)/[Record](Class-Reference-Entity-Record)) for meta-data entities.
 
 ## `Geko_App_Meta_Plugin_Query` Plugin Class
 
