@@ -1,47 +1,57 @@
+[Main](/jdesamero/Geko/wiki) → [Geko Class Reference](Geko-Class-Reference) → [Entity Record Plugin Class](Class-Reference-Entity-Record-Plugin)
+
 ## Theory of Operation
 
-The `Geko_Entity_Plugin` class...
+The `Geko_Entity_Record` class...
 
-## `setupEntity()` Method
+## `setupDelegate()` Method
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$oEntity` | `Geko_Entity` | | |
+| `$oDelegate` | `Geko_Entity` | | |
 | `$aParams` | Array | Associative array | |
 
 ## `constructEnd()` Method
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$oEntity` | `Geko_Entity` | | |
-| `$oRawEntity` | `StdClass` | | |
-| `$oQuery` | `Geko_Entity` | | |
-| `$aData` | Array | Associative array | |
-| `$aQueryParams` | Array | Associative array | |
-| `$oPrimaryTable` | `Geko_Sql_Table` | | |
+| `$oRecordException` | `Geko_Entity` | | |
+| `$aErrors` | `StdClass` | | |
+| `$aValues` | `Geko_Entity` | | |
+| `$sMode` | Array | Associative array | |
+| `$oSubject` | Array | Associative array | |
+| `$oRecord` | `Geko_Sql_Table` | | |
 
-## `getEntityPropertyValue()` Method
+Return value is `$oRecordException`.
 
-| Argument | Type | Description | Example Values |
-| --- | --- | --- | --- |
-| `$mValue` | Mixed | | |
-| `$sProperty` | String | | |
-| `$sIndex` | String | | |
-| `$oEntity` | `Geko_Entity` | | |
-
-Return value is `$mValue`.
-
-## `getRawMeta()` Method
+## `throwValidate()` Method
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$mValue` | Mixed | | |
-| `$sMetaKey` | String | | |
-| `$oRawEntity` | `StdClass` | | |
-| `$oQuery` | `Geko_Entity_Query` | | |
-| `$aData` | Array | Associative array | |
-| `$aQueryParams` | Array | Associative array | |
-| `$oPrimaryTable` | `Geko_Sql_Table` | | |
-| `$oEntity` | `Geko_Entity` | | |
+| `$aValues` | Mixed | | |
+| `$sMode` | String | | |
+| `$oSubject` | String | | |
+| `$oRecord` | `Geko_Entity` | | |
 
-Return value is `$mValue`.
+## `handleOtherValues()` Method
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$aValues` | Mixed | | |
+| `$sMode` | String | | |
+| `$oSubject` | `StdClass` | | |
+| `$oRecord` | `Geko_Entity_Query` | | |
+
+## `beforeDelete()` Method
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$oSubject` | Mixed | | |
+| `$oRecord` | String | | |
+
+## `afterDelete()` Method
+
+| Argument | Type | Description | Example Values |
+| --- | --- | --- | --- |
+| `$oSubject` | Mixed | | |
+| `$oRecord` | String | | |
