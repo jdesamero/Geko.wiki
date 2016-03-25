@@ -25,19 +25,19 @@ Return value is `$oQuery`.
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$aEntities` | Mixed | | |
-| `$aParams` | String | | |
-| `$aData` | String | | |
-| `$oPrimaryTable` | `Geko_Entity` | | |
-| `$oEntityQuery` | `Geko_Entity` | | |
+| `$aEntities` | Array | Basic array | |
+| `$aParams` | Array | Associative array | |
+| `$aData` | Array | Associative array | |
+| `$oPrimaryTable` | `Geko_Sql_Table` | | |
+| `$oEntityQuery` | `Geko_Entity_Query` | | |
 
 ## `addRawEntities()` Method
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$aNewEntities` | Mixed | | |
-| `$aAllEntities` | String | | |
-| `$aParams` | `StdClass` | | |
-| `$aData` | `Geko_Entity_Query` | | |
-| `$oPrimaryTable` | Array | Associative array | |
-| `$oEntityQuery` | Array | Associative array | |
+| `$aNewEntities` | Array | Basic array | |
+| `$aAllEntities` | Array | Basic array | |
+| `$aParams` | Array | Associative array | |
+| `$aData` | Array | Associative array | |
+| `$oPrimaryTable` | `Geko_Sql_Table` | | |
+| `$oEntityQuery` | `Geko_Entity_Query` | | |
