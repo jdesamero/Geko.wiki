@@ -8,45 +8,16 @@ After defining the Meta classes in the [previous section](Standalone-Define-Enti
 * `Geko_App_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
 * `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
 
+> **Tip:** We can, for the most part, utilize the classes above directly without the need to sub-class.
 
+## `Geko_App_Meta_Plugin_Query` Plugin Class
 
+The `Geko_App_Meta_Plugin_Query` class implements a number of hook methods that queries the necessary meta-data records in conjunction with the main entity query.
 
-The Meta Entity (`Gloc_Thing_Meta`) is bound to the the Main Entity (`Gloc_Thing`) via a number of plugins.
+* `setupEntityQuery( ... )`
+* `setRawEntities( ... )` - Retrieves all metadata that corresponds to an **entire** query. This is pretty key as we only do one query for an entire result set, rather than for each record, which would be super inefficient.
 
-* `Geko_App_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
-	* `setupEntityQuery( ... )`
-	* `setRawEntities( ... )` - Retrieves all metadata that corresponds to an **entire** query. This is pretty key as we only do one query for an entire result set, rather than for each record, which would be super inefficient.
-* `Geko_App_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
-	* `constructEnd( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
-	* `getRawMeta( ... )`
-* `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
-	* `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
-	* `beforeDelete( ... )`
-
-**TO DO:** What is a [plugin class](Geko-Framework-Features#plugin-classes)? What is `Geko_App_Meta_Plugin_Entity`, `Geko_App_Meta_Plugin_Query`, and `Geko_App_Meta_Plugin_Record`
-
-```php
-<?php
-
-class Gloc_Thing extends Geko_App_Entity
-{
-	...
-	
-	public function init() {
-		
-		parent::init();
-		...
-
-		$this->addPlugin( 'Geko_App_Meta_Plugin_Entity' );
-		...
-		
-		return $this;
-	}
-	
-	...
-}
-
-```
+In our Query class, we call `addPlugin( ... )` in the `init()` method declaration. We need to supply the `entity_key` for the meta-data table which will allow for the correct records to be retrieved.
 
 ```php
 <?php
@@ -71,6 +42,34 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 	...
 }
 ```
+
+
+
+## Foo Bar Baz
+
+```php
+<?php
+
+class Gloc_Thing extends Geko_App_Entity
+{
+	...
+	
+	public function init() {
+		
+		parent::init();
+		...
+
+		$this->addPlugin( 'Geko_App_Meta_Plugin_Entity' );
+		...
+		
+		return $this;
+	}
+	
+	...
+}
+
+```
+
 
 ```php
 <?php
