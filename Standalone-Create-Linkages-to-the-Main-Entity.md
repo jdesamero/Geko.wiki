@@ -43,9 +43,7 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 }
 ```
 
-
-
-## Foo Bar Baz
+## `Geko_App_Meta_Plugin_Entity` Plugin Class
 
 ```php
 <?php
@@ -70,6 +68,7 @@ class Gloc_Thing extends Geko_App_Entity
 
 ```
 
+## `Geko_App_Meta_Plugin_Record` Plugin Class
 
 ```php
 <?php
@@ -81,7 +80,7 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 	public function init() {
 		...
 		
-		$this->addPlugin( 'Gloc_Thing_Record_Meta' );
+		$this->addPlugin( 'Geko_App_Meta_Plugin_Record' );
 		
 		parent::init();
 		...
@@ -93,20 +92,6 @@ class Gloc_Thing_Record extends Geko_Entity_Record
 	...
 }
 ```
-
-This is a new class file that needs to be defined (`.../library/Gloc/Thing/Record/Meta.php`)
-
-```php
-<?php
-
-//
-class Gloc_Thing_Record_Meta extends Geko_App_Meta_Plugin_Record
-{
-
-
-}
-```
-
 
 <table><tr><td>
 <b>Previous Topic:</b> [[6.1. Define Entity Meta Related Classes|Standalone-Define-Entity-Meta-Related-Classes]]
