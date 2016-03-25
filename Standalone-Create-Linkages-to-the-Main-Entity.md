@@ -2,6 +2,15 @@
 
 ## Create Linkages to the Main Entity
 
+After defining the Meta classes in the [previous section](Standalone-Define-Entity-Meta-Related-Classes), we now need to make slight modifications to the Main Entity classes so that the meta-data handling functionality can be delegated automatically. For this, we need to be aware of a few meta data [plugin classes](Geko-Framework-Features#plugin-classes):
+
+* `Geko_App_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
+* `Geko_App_Meta_Plugin_Entity` (extends `Geko_Entity_Plugin`)
+* `Geko_App_Meta_Plugin_Record` (extends `Geko_Entity_Record_Plugin`)
+
+
+
+
 The Meta Entity (`Gloc_Thing_Meta`) is bound to the the Main Entity (`Gloc_Thing`) via a number of plugins.
 
 * `Geko_App_Meta_Plugin_Query` (extends `Geko_Entity_Query_Plugin`)
