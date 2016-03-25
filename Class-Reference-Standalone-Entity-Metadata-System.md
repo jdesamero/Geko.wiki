@@ -17,12 +17,12 @@ The `Geko_App_Meta_Plugin_Query` class (sub-class of [`Geko_Entity_Query_Plugin`
 
 The `Geko_App_Meta_Plugin_Entity` class (sub-class of [`Geko_Entity_Plugin`](Class-Reference-Entity-Plugin)) implements a number of hook methods that binds the meta-data items that correspond specifically to the entity.
 
-* `constructEnd( ... )` - Assigns the set of meta-data that belongs to the entity.
-* `getRawMeta( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
+* [`constructEnd( ... )`](Class-Reference-Entity-Plugin#constructend-method) - Assigns the set of meta-data that belongs to the entity.
+* [`getRawMeta( ... )`](Class-Reference-Entity-Plugin#getrawmeta-method) - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
 
 ## `Geko_App_Meta_Plugin_Record` Class
 
 The `Geko_App_Meta_Plugin_Record` class (sub-class of [`Geko_Entity_Record_Plugin`](Class-Reference-Entity-Record-Plugin)) implements a number of hook methods that handles the saving of meta-data. This is accomplished by determining the values that are not native to an entity, and it is then automatically assumed that this is a meta-data value.
 
-* `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
-* `beforeDelete( ... )` - Deletes the meta-data entries associated to an entity if the entity itself is destroyed
+* [`handleOtherValues( ... )`](Class-Reference-Entity-Record-Plugin#handleothervalues-method) - A hook method that handles values that **don't** match an entity's keys.
+* [`beforeDelete( ... )`](Class-Reference-Entity-Record-Plugin#beforedelete-method) - Deletes the meta-data entries associated to an entity if the entity itself is destroyed
