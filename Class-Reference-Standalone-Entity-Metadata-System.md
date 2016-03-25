@@ -6,23 +6,23 @@ Meta-data handling on the Geko Framework is accomplished by defining related cla
 
 A number of [plugin classes](Geko-Framework-Features#plugin-classes) acts as helpers to bind the meta-data entities to the main entity.
 
-## `Geko_App_Meta_Plugin_Query` Plugin Class
+## `Geko_App_Meta_Plugin_Query` Class
 
-The `Geko_App_Meta_Plugin_Query` class implements a number of hook methods that queries the necessary meta-data records in conjunction with the main entity query.
+The `Geko_App_Meta_Plugin_Query` class (sub-class of `Geko_Entity_Query_Plugin`) implements a number of hook methods that queries the necessary meta-data records in conjunction with the main entity query.
 
 * `setupEntityQuery( ... )` - The entity key is passed to the Main Query object
 * `setRawEntities( ... )` - Retrieves all metadata that corresponds to an **entire** query. This is pretty key as we only do one query for an entire result set, rather than for each record, which would be super inefficient.
 
-## `Geko_App_Meta_Plugin_Entity` Plugin Class
+## `Geko_App_Meta_Plugin_Entity` Class
 
-The `Geko_App_Meta_Plugin_Entity` class implements a number of hook methods that binds the meta-data items that correspond specifically to the entity.
+The `Geko_App_Meta_Plugin_Entity` class (sub-class of `Geko_Entity_Plugin`) implements a number of hook methods that binds the meta-data items that correspond specifically to the entity.
 
 * `constructEnd( ... )` - Assigns the set of meta-data that belongs to the entity.
 * `getRawMeta( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
 
-## `Geko_App_Meta_Plugin_Record` Plugin Class
+## `Geko_App_Meta_Plugin_Record` Class
 
-The `Geko_App_Meta_Plugin_Record` class implements a number of hook methods that handles the saving of meta-data. This is accomplished by determining the values that are not native to an entity, and it is then automatically assumed that this is a meta-data value.
+The `Geko_App_Meta_Plugin_Record` class (sub-class of `Geko_Entity_Record_Plugin`) implements a number of hook methods that handles the saving of meta-data. This is accomplished by determining the values that are not native to an entity, and it is then automatically assumed that this is a meta-data value.
 
 * `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
 * `beforeDelete( ... )` - Deletes the meta-data entries associated to an entity if the entity itself is destroyed
