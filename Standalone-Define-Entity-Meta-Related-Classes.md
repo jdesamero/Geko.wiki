@@ -58,6 +58,10 @@ class Gloc_Thing_Meta_Manage extends Geko_App_Entity_Manage
 
 ## Define the Meta Query Class
 
+In the Meta Query class, we need to do two things. First, we do a join with the `{pfx}meta_key` table, which includes the meta key `slug` in each record, which is used by the Geko Framework to resolve values accordingly.
+
+Second, and this is pretty important, we need to implement a query parameter that allows us to retrieve records belonging to the parent entity table. So, when the main entity query is executed, we will then know which specific meta-data items will have to be retrieved, which minimizes the number of actual queries to be performed.
+
 ```php
 <?php
 
@@ -98,8 +102,9 @@ class Gloc_Thing_Meta_Query extends Geko_App_Entity_Query
 }
 ```
 
-## Define the Meta Entity Class
+## Define the Meta Entity and Record Classes
 
+Not much action needs to happen in the Meta Entity and Record classes, just standard boilerplate code.
 
 ```php
 <?php
@@ -115,16 +120,12 @@ class Gloc_Thing_Meta extends Geko_App_Entity
 }
 ```
 
-## Define the Meta Record Class
-
-
 ```php
 <?php
 
 // this is a Geko_Entity_Record → Geko_Delegate
 class Gloc_Thing_Meta_Record extends Geko_App_Meta_Delegate_Record
 {
-
 
 
 }
