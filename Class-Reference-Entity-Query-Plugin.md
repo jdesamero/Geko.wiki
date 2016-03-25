@@ -15,9 +15,9 @@ The `Geko_Entity_Query_Plugin` class...
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$oQuery` | `Geko_Entity` | | |
+| `$oQuery` | `Geko_Entity_Query` | | |
 | `$aParams` | `StdClass` | | |
-| `$oEntityQuery` | `Geko_Entity` | | |
+| `$oEntityQuery` | `Geko_Entity_Query` | | |
 
 Return value is `$oQuery`.
 
