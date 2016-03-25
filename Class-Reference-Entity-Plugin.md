@@ -26,9 +26,9 @@ The `Geko_Entity_Plugin` class...
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$mValue` | `Geko_Entity` | | |
-| `$sProperty` | `Geko_Entity` | | |
-| `$sIndex` | `Geko_Entity` | | |
+| `$mValue` | Mixed | | |
+| `$sProperty` | String | | |
+| `$sIndex` | String | | |
 | `$oEntity` | `Geko_Entity` | | |
 
 Return value is `$mValue`.
@@ -37,13 +37,13 @@ Return value is `$mValue`.
 
 | Argument | Type | Description | Example Values |
 | --- | --- | --- | --- |
-| `$mValue` | `Geko_Entity` | | |
-| `$sMetaKey` | `Geko_Entity` | | |
-| `$oRawEntity` | `Geko_Entity` | | |
-| `$oQuery` | `Geko_Entity` | | |
-| `$aData` | `Geko_Entity` | | |
-| `$aQueryParams` | `Geko_Entity` | | |
-| `$oPrimaryTable` | `Geko_Entity` | | |
+| `$mValue` | Mixed | | |
+| `$sMetaKey` | String | | |
+| `$oRawEntity` | `StdClass` | | |
+| `$oQuery` | `Geko_Entity_Query` | | |
+| `$aData` | Array | Associative array | |
+| `$aQueryParams` | Array | Associative array | |
+| `$oPrimaryTable` | `Geko_Sql_Table` | | |
 | `$oEntity` | `Geko_Entity` | | |
 
 Return value is `$mValue`.
