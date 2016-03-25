@@ -50,7 +50,7 @@ The `Geko_App_Meta_Plugin_Entity` class implements a number of hook methods that
 * `constructEnd( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
 * `getRawMeta( ... )`
 
-In our Entity class, we call addPlugin( ... ) in the init() method declaration.
+In our Entity class, we call `addPlugin( ... )` in the `init()` method declaration.
 
 ```php
 <?php
@@ -82,7 +82,7 @@ The `Geko_App_Meta_Plugin_Record` class implements a number of hook methods that
 * `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
 * `beforeDelete( ... )`
 
-In our Record class, we call addPlugin( ... ) in the init() method declaration.
+In our Record class, we call `addPlugin( ... )` in the `init()` method declaration.
 
 ```php
 <?php
