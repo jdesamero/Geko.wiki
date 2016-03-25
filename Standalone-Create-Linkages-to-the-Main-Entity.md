@@ -45,8 +45,12 @@ class Gloc_Thing_Query extends Geko_App_Entity_Query
 
 ## `Geko_App_Meta_Plugin_Entity` Plugin Class
 
+The `Geko_App_Meta_Plugin_Entity` class implements a number of hook methods that binds the meta-data items that correspond specifically to the entity.
+
 * `constructEnd( ... )` - Retrieves metadata for a particular entity. Basically, we "subset" the results from `Geko_App_Meta_Plugin_Query::setRawEntities()`.
 * `getRawMeta( ... )`
+
+In our Entity class, we call addPlugin( ... ) in the init() method declaration.
 
 ```php
 <?php
@@ -73,8 +77,12 @@ class Gloc_Thing extends Geko_App_Entity
 
 ## `Geko_App_Meta_Plugin_Record` Plugin Class
 
+The `Geko_App_Meta_Plugin_Record` class implements a number of hook methods that handles the saving of meta-data. This is accomplished by determining the values that are not native to an entity, and it is then automatically assumed that this is a meta-data value.
+
 * `handleOtherValues( ... )` - A hook method that handles values that **don't** match an entity's keys.
 * `beforeDelete( ... )`
+
+In our Record class, we call addPlugin( ... ) in the init() method declaration.
 
 ```php
 <?php
