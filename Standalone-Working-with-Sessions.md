@@ -43,6 +43,8 @@ $oSess
 
 ```
 
+> **Tip:** Limit setting values such as scalars, arrays, and simple objects. Serialization is ultimately handled by [`Zend_Json::encode()`](http://framework.zend.com/manual/1.12/en/zend.json.basics.html) an may not be suitable for complex full blown object instances.
+
 ## Get a Session Value
 
 ```php
