@@ -4,10 +4,26 @@ The global session singleton (`Geko_App_Session`) can be accessed via `$this->re
 
 It's fairly simple to use. Use the `set()` method to set a value, and use the `get*()` method to retrieve a value.
 
+## Obtaining the Global Session Instance
+
 ```php
 <?php
+...
 
+// in a Layout or Service Class
 $oSess = $this->regGet( 'sess' );
+
+// anywhere else
+$oSess = Geko_App::get( 'sess' );
+
+...
+```
+
+## Set a Session Value
+
+```php
+<?php
+...
 
 $oSess->set( 'simple', 'Simple Value' );
 $oSess->set( 'array', array( 1, 2, 3 ) );
@@ -27,3 +43,15 @@ $oSess
 
 ```
 
+## Get a Session Value
+
+```php
+<?php
+...
+
+$sSimple = $oSess->get( 'simple' );
+$aArray = $oSess->get( 'array' );
+$oObj = $oSess->get( 'obj' );
+
+...
+```
