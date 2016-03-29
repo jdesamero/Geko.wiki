@@ -21,6 +21,8 @@ $oSess = Geko_App::get( 'sess' );
 
 ## Set a Session Value
 
+Use the `set()` method to set a session value.
+
 ```php
 <?php
 ...
@@ -47,6 +49,8 @@ $oSess
 
 ## Get a Session Value
 
+Use the `get()` method to retrieve a session value.
+
 ```php
 <?php
 ...
@@ -54,6 +58,39 @@ $oSess
 $sSimple = $oSess->get( 'simple' );
 $aArray = $oSess->get( 'array' );
 $oObj = $oSess->get( 'obj' );
+
+...
+```
+
+## Delete a Session Value
+
+Use the `delete()` method to remove a session value.
+
+```php
+<?php
+...
+
+$oSess->delete( 'simple' );
+$oSess->delete( 'array' );
+$oSess->delete( 'obj' );
+
+...
+```
+
+Use the `pluck()` method to retrieve a session value and delete it immediately.
+
+```php
+<?php
+...
+
+$sSimple = $oSess->pluck( 'simple' );
+$aArray = $oSess->pluck( 'array' );
+$oObj = $oSess->pluck( 'obj' );
+
+// $sSimple, $aArray, and $oObj will be populated
+
+// Performing a subsequent get() or pluck() using any of 
+// the above keys will yield a NULL value
 
 ...
 ```
