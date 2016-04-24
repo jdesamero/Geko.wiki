@@ -35,3 +35,7 @@ $oRouter
 | `$oRoute` | `Geko_Router_Route` (required) | The Route object instance. | |
 | `$iPriority` | Integer (optional, default value: `1000`) | Determines the execution priority of the route, in ascending order. | |
 | `$sKey` | String (optional, default value: `NULL`) | String identifier for the route. If not supplied, the class of the Route object is used. | |
+
+## `getPath()` Method
+
+This method has no arguments. Returns an instance of `Geko_Router_Path`.
