@@ -92,9 +92,11 @@ Tmpl.setNamespace( 'Thing.Listing', Backstab.family( {
 After new sub-entity model is created, it now needs to be added to two collections. The original "flat" collection, and the parted "subset" collection.
 
 ```javascript
+
 // add thing main flat collection
 oThingAllSubs.add( oThingSub );
 
+// add to the parted subset collection
 var oThingSubsParted = ...;
 var oThingSubs = oThingSubsParted.getThingSubPart( iThingId );
 
