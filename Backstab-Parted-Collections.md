@@ -1,6 +1,6 @@
 | <a href="http://dev.geekoracle.com/wiki_images/Geko/parted_collection_data.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/parted_collection_data.png" width="800" /></a> |
 | :---: |
-| __Form Populated with Associative Array__ |
+| __Sample Data for an Entity with Sub-Entities__ |
 
 ```javascript
 var oThings = new Tmpl.Thing.Listing.Collection( oParams.things );
