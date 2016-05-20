@@ -35,6 +35,10 @@ The `set*Part()` method initializes the subset collection and returns it. If the
 var oThingSubs = oThingSubsParted.setThingSubPart( 6 );
 ```
 
+| <a href="http://dev.geekoracle.com/wiki_images/Geko/parted_collection_subset.png" target="_blank"><img src="http://dev.geekoracle.com/wiki_images/Geko/parted_collection_subset.png" width="600" /></a> |
+| :---: |
+| __Sample Data for an Entity with Sub-Entities__ |
+
 The `get*Part()` method method retrieves a subset collection. This method can then be utilized multiple times within your code to obtain a particular subset.
 
 
