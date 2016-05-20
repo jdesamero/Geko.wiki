@@ -20,11 +20,11 @@ The `createParted()` method takes two arguments, a camel-cased noun used that wi
 
 ```javascript
 var oThings = new Tmpl.Thing.Listing.Collection( oParams.things );
-var oThingSubs = new Tmpl.Thing.Sub.Collection( oParams.thing_subs );
+var oThingAllSubs = new Tmpl.Thing.Sub.Collection( oParams.thing_subs );
 			
 // generates a "parted" collection with the following methods:
 // setThingSubPart(), getThingSubPart(), destroyThingSubPart()
-var oThingSubsParted = oThingSubs.createParted( 'ThingSub', {
+var oThingSubsParted = oThingAllSubs.createParted( 'ThingSub', {
 	'thing_id': 0
 } );
 ```
@@ -51,3 +51,53 @@ var oThingSubs = oThingSubsParted.getThingSubPart( 6 );
 ```javascript
 oThingSubsParted.destroyThingSubPart( 6 );
 ```
+
+The subset collections can then be independently associated to their respective list and item views. In the code snippet below, we're instantiating the "nested" list view from the "parent" item view.
+
+```javascript
+Tmpl.setNamespace( 'Thing.Listing', Backstab.family( {
+	
+	...
+	
+	itemView: {
+		
+		params: {
+			
+			postInit: function() {
+				
+				var oModel = this.model;
+				var iThingId = oModel.get( 'id' );
+				
+				//// initialize nested items
+				
+				// get thing subs
+				
+				var oThingSubsParted = this.family.data.thingSubsParted;
+				
+				var oThingSubs = oThingSubsParted.setThingSubPart( iThingId );
+				
+				var oThingSubListView = new Tmpl.Thing.Sub.ListView( {
+					collection: oThingSubs,
+					el: this.$( 'div.subs_container' ),
+				} );
+				
+				...
+			}
+			
+		},
+	
+	...
+```
+
+After new sub-entity model is created, it now needs to be added to two collections. The original "flat" collection, and the parted "subset" collection.
+
+```javascript
+// add thing main flat collection
+oThingAllSubs.add( oThingSub );
+
+var oThingSubsParted = ...;
+var oThingSubs = oThingSubsParted.getThingSubPart( iThingId );
+
+oThingSubs.add( oThingSub );
+```
+
