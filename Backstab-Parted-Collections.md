@@ -15,9 +15,7 @@ The `createParted()` method returns an object that can be used to retrieve colle
 The `createParted()` method takes two arguments, a camel-cased noun used that will generate `set*Part()`, `get*Part()`, and `destroy*Part()` methods. The second parameter is an object that defines which fields will be used to group elements together.
 
 > Why go through the trouble of creating dynamically named, get/set/destroy methods? We do it for readability of the code, so that we know what types of entities we are working with.
-
-&nbsp;
-
+<br />
 > For the second parameter, use zero (`0`) to identify if the field is an integer, or an empty string (`''`) to identify this as a string. Multiple fields can be specified if groupings rely on more just one field.
 
 ```javascript
