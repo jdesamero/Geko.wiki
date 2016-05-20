@@ -9,3 +9,16 @@ var oThingSubsParted = oThingSubs.createParted( 'ThingSub', {
 	'thing_id': 0
 } );
 ```
+
+```javascript
+var oThingSubs = oThingSubsParted.setThingSubPart( 6 );
+```
+
+```javascript
+var oThingSubs = oThingSubsParted.getThingSubPart( 6 );
+```
+
+```javascript
+oThingSubsParted.destroyThingSubPart( 6 );
+```
+
